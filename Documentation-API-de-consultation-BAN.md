@@ -9,6 +9,8 @@
 - /lookup/{id}
 - /api/communes-summary
 - /api/communes-summary.csv
+- /ban/communes/{codeCommune}/download/csv-legacy/adresses
+- /ban/communes/{codeCommune}/download/csv-legacy/lieux-dits
 
 ### /tiles/ban/{z}/{x}/{y}.pbf 
 > retourne la tuile au format PBF permettant l'affichage des données
@@ -73,4 +75,8 @@ Liste des champs présents
 
 L'analyse de l'adressage est là pour aider les chefs de file territoriaux et les acteurs nationaux à identifier les communes les plus "en retard" en terme d'adressage. Il s'agit d'estimations basées sur le jeu de données du Nombre de locaux adressables par commune. Cette approximation n'est pertinente que pour les petites communes essentiellement résidentielles et pavillonnaires. 
 
+### /ban/communes/{codeCommune}/download/csv-legacy/adresses
+> Renvoie les adresses de la commune en CSV au format BAN historique
 
+### /ban/communes/{codeCommune}/download/csv-legacy/lieux-dits
+> Renvoie les lieux-dits de la commune en CSV au format BAN historique
