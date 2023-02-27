@@ -1,0 +1,1 @@
+![Architecture des APIs BAN-Platform - Draft 27/02/2023](https://docs.google.com/drawings/d/e/2PACX-1vQes2MgdRyAW6M2FQVDrG7Tv_5KnLfJmlmyn6alZNuV0AXgMq5aUoLXuE62kz_Shx1Wxxoidna1cdLh/pub?w=1096&h=794)
