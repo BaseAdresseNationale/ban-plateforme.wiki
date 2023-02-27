@@ -1,1 +1,1 @@
-![Schéma général d’architecture BAN/BAL (5 janvier 2022)](https://docs.google.com/drawings/d/e/2PACX-1vSbVwtjOHl1OTzuUHelpqGCOZfiAJDLzhKYAnmcQCb8wp0fBZKMbSCgfXDyP09BH-SAkyEANn8HlC1S/pub?w=1561&h=1672&v1)
+![Schéma général d’architecture BAN/BAL (5 janvier 2022)](https://docs.google.com/drawings/d/e/2PACX-1vSexgwRXPH9jb8pkTj3RSwMSGc8iA-_oeGkOG-qI_c6z65ug_utBZXU3eUod7bEzekqyx8gyZnGeGvR/pub?w=1592&h=1772)
