@@ -19,6 +19,7 @@ Les id sont des id sont des uuid format v4.
 - GET /job-status/{idJob} 
 
 ### GET /address/{idAdresse}
+> Permet de consulter les informations d'une adresse à partir de son identifiant
 exemple de résultat avec code de retour 200 : 
 ```sh
 {
@@ -38,7 +39,8 @@ exemple de résultat avec code de retour 200 :
 }
 ```
 ### POST /address/
-exemple de body :
+> Permet de créer une nouvelle adresse. L'identifiant de la voie fournie doit exister en base.
+Exemple de body :
 ```sh
 [
     [
@@ -55,7 +57,7 @@ exemple de body :
   }
 ]
 ```
-exemple de retour avec code 200 : 
+Exemple de retour avec code 200 : 
 ```sh
 {
     "date": "2023-04-19T09:28:37.917Z",
@@ -71,7 +73,7 @@ exemple de retour avec code 200 :
 Les champs attendus sont les mêmes que pour le POST
 
 ### DELETE /address/{idAddress}
-> permet de supprimer une adresse
+> permet de supprimer une adresse à partir de son identifiant
 exemple de retour avec code 200
 ```sh
 {
