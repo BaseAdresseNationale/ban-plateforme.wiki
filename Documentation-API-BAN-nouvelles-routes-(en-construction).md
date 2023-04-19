@@ -6,15 +6,39 @@ Les id sont des id sont des uuid format v4.
 
 ### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr
 
-- GET /road/{idRoad} 
-- POST /road (token needed)
-- PUT /road (token needed)
-- DELETE /road/{idRoad} (token needed)
 - GET /address/{idAdresse}
 - POST /address (token needed)
 - PUT /address (token needed)
 - DELETE /address/{idAddress} (token needed)
+
+- GET /road/{idRoad} 
+- POST /road (token needed)
+- PUT /road (token needed)
+- DELETE /road/{idRoad} (token needed)
+
 - GET /job-status/{idJob} 
+
+### POST /address/
+exemple de body :
+```sh
+[
+    {
+    "id": "00000000-0000-4fff-9fff-00000000000a",
+    "codeCommune": "12345",
+    "voieLabel": "Rue de la baleine",
+    "numero": 1
+    }
+]
+```
+exemple de retour avec code 200 : 
+{
+    "date": "2023-04-19T09:28:37.917Z",
+    "status": "success",
+    "message": "Check the status of your request : https://plateforme.adresse.data.gouv.fr/job-status/5E7KYK35R",
+    "response": {
+        "statusID": "5E7KYK35R"
+    }
+}
 
 ### GET /road/{idRoad} 
 > retourne la voie au format json
@@ -70,7 +94,7 @@ exemple de body :
     }
 ]
 ```
-exemple de retour avec code 500:
+exemple de retour avec code 200:
 ```sh
 {
     "date": "2023-04-19T09:13:03.225Z",
