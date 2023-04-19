@@ -18,19 +18,45 @@ Les id sont des id sont des uuid format v4.
 
 - GET /job-status/{idJob} 
 
+### GET /address/{idAdresse}
+exemple de résultat avec code de retour 200 : 
+```sh
+{
+    "date": "2023-04-19T14:35:44.214Z",
+    "status": "success",
+    "response": {
+        "id": "d42915d0-ccda-4e95-869d-00000000000a",
+        "codeCommune": "12345",
+        "idVoie": "d42915d0-ccda-4e95-869d-9063a53e8afe",
+        "numero": 1,
+        "lon": 1.23,
+        "lat": 2.34,
+        "x": 394632.55,
+        "y": 6272813.4,
+        "dateMAJ": "2023-04-12"
+    }
+}
+```
 ### POST /address/
 exemple de body :
 ```sh
 [
+    [
     {
-    "id": "00000000-0000-4fff-9fff-00000000000a",
+    "id": "d42915d0-ccda-4e95-869d-00000000000a",
     "codeCommune": "12345",
-    "voieLabel": "Rue de la baleine",
-    "numero": 1
-    }
+    "idVoie": "d42915d0-ccda-4e95-869d-9063a53e8afe",
+    "numero": 1,
+    "lon": 1.23,
+    "lat": 2.34,
+    "x": 394632.55,
+    "y": 6272813.4,
+    "dateMAJ": "2023-04-12"
+  }
 ]
 ```
 exemple de retour avec code 200 : 
+```sh
 {
     "date": "2023-04-19T09:28:37.917Z",
     "status": "success",
@@ -39,6 +65,21 @@ exemple de retour avec code 200 :
         "statusID": "5E7KYK35R"
     }
 }
+```
+### PUT /address (token needed)
+> permet de modifier des adresses
+Les champs attendus sont les mêmes que pour le POST
+
+### DELETE /address/{idAddress}
+> permet de supprimer une adresse
+exemple de retour avec code 200
+```sh
+{
+    "date": "2023-04-19T14:42:10.012Z",
+    "status": "success",
+    "response": {}
+}
+```
 
 ### GET /road/{idRoad} 
 > retourne la voie au format json
