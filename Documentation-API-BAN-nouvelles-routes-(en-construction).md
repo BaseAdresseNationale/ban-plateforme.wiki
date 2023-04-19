@@ -38,7 +38,7 @@ exemple de résultat avec code de retour 200 :
     }
 }
 ```
-### POST /address/
+### POST /address/ (token needed)
 > Permet de créer une nouvelle adresse. L'identifiant de la voie fournie doit exister en base.
 Exemple de body :
 ```sh
@@ -72,7 +72,7 @@ Exemple de retour avec code 200 :
 > permet de modifier des adresses
 Les champs attendus sont les mêmes que pour le POST
 
-### DELETE /address/{idAddress}
+### DELETE /address/{idAddress} (token needed)
 > permet de supprimer une adresse à partir de son identifiant
 exemple de retour avec code 200
 ```sh
