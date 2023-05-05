@@ -1,6 +1,6 @@
 **Cette page est en cours de construction.**
 Les routes ne sont pas stabilisées.
-Les id sont des id sont des uuid format v4.
+Les id sont des uuid format v4.
 
 ## _Description des routes disponibles_
 
@@ -10,31 +10,41 @@ Les id sont des id sont des uuid format v4.
 - POST /address (token needed)
 - PUT /address (token needed)
 - DELETE /address/{idAddress} (token needed)
+- POST /address/delete (token needed)
 
-- GET /road/{idRoad} 
-- POST /road (token needed)
-- PUT /road (token needed)
-- DELETE /road/{idRoad} (token needed)
+- GET /commonToponym/{idCommonToponym} 
+- POST /commonToponym (token needed)
+- PUT /commonToponym (token needed)
+- DELETE /commonToponym/{idCommonToponym} (token needed)
+- POST /commonToponym/delete (token needed)
 
-- GET /job-status/{idJob} 
+- GET /job-status/{idJob}
 
 ### GET /address/{idAdresse}
 > Permet de consulter les informations d'une adresse à partir de son identifiant
 exemple de résultat avec code de retour 200 : 
 ```sh
 {
-    "date": "2023-04-19T14:35:44.214Z",
+    "date": "2023-05-05T12:56:40.644Z",
     "status": "success",
     "response": {
-        "id": "d42915d0-ccda-4e95-869d-00000000000a",
-        "codeCommune": "12345",
-        "idVoie": "d42915d0-ccda-4e95-869d-9063a53e8afe",
+        "id": "93b746df-63a1-4904-88c1-2850bcbd9840",
+        "codeCommune": "77138",
+        "idVoie": "afac015e-5be2-46fe-9abb-e2f50e05587b",
         "numero": 1,
-        "lon": 1.23,
-        "lat": 2.34,
-        "x": 394632.55,
-        "y": 6272813.4,
-        "dateMAJ": "2023-04-12"
+        "positions": [
+            {
+                "type": null,
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        2.884949,
+                        48.662475
+                    ]
+                }
+            }
+        ],
+        "dateMAJ": "2022-01-18"
     }
 }
 ```
@@ -43,16 +53,18 @@ exemple de résultat avec code de retour 200 :
 Exemple de body :
 ```sh
 [
-    [
-    {
-    "id": "d42915d0-ccda-4e95-869d-00000000000a",
+   {
+    "id": "00000000-0000-4fff-9fff-00000000000a",
     "codeCommune": "12345",
-    "idVoie": "d42915d0-ccda-4e95-869d-9063a53e8afe",
+    "idVoie": "00000000-0000-4fff-9fff-00000000001a",
     "numero": 1,
-    "lon": 1.23,
-    "lat": 2.34,
-    "x": 394632.55,
-    "y": 6272813.4,
+    "positions": [{
+      "type": "entrée",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.23, 2.34]
+      }
+    }],
     "dateMAJ": "2023-04-12"
   }
 ]
@@ -83,32 +95,62 @@ exemple de retour avec code 200
 }
 ```
 
-### GET /road/{idRoad} 
-> retourne la voie au format json
+### GET /commonToponym/{idCommonToponym} 
+> retourne le toponyme commun au format json
 exemple de retour avec code 200 :
 ```sh
 {
-    "date": "2023-04-19T09:11:19.544Z",
+    "date": "2023-05-05T12:58:33.871Z",
     "status": "success",
     "response": {
-        "id": "00000000-0000-4fff-9fff-00000000000e",
-        "codeCommune": "12345",
-        "voieLabel": "Rue de la Bossette",
-        "type": "voie"
+        "id": "afac015e-5be2-46fe-9abb-e2f50e05587b",
+        "codeCommune": "77138",
+        "label": [
+            {
+                "isoCode": "fr",
+                "value": "Chemin des Marnières"
+            }
+        ],
+        "type": {
+            "value": "voie"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                2.884949,
+                48.662475
+            ]
+        },
+        "dateMAJ": "2022-01-18"
     }
 }
 ```
 
-### POST /road (token needed)
-> Retourne l'id de job créé pour l'ajout de la voie, on peut créer plusieurs voies/lieu-dit dans le même appel
-Exemple de body de post pour une seule voie de type voie (le type lieu-dit est possible) : 
+### POST /commonToponym (token needed)
+> Retourne l'id de job créé pour l'ajout du toponyme commun, on peut créer plusieurs toponymes communs dans le même appel
+Exemple de body de post pour un seul toponyme commun de type voie : 
 ```sh
 [
     {
-        "id": "d42915d0-ccda-4e95-869d-9063a53e8afe",
-        "codeCommune": "12345",
-        "voieLabel": "Rue de la Bossette",
-        "type":"voie"
+        "id": "00000000-0000-4fff-9fff-00000000003a",
+        "codeCommune": "77138",
+        "label": [
+            {
+                "isoCode": "fr",
+                "value": "Rue de la baleine"
+            }
+        ],
+        "type": {
+            "value": "voie"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                1.2345,
+                2.3456
+            ]
+        },
+        "dateMAJ": "2023-04-24"
     }
 ]
 ```
@@ -124,32 +166,11 @@ exemple de réponse avec code 200 :
 }
 ```
 
-### PUT /road (token needed)
-> Retourne l'id de job créé pour la modification de la voie, on peut modifier plusieurs voies/lieu-dit dans le même appel
-exemple de body : 
-```sh
-[
-    {
-        "id": "d42915d0-ccda-4e95-869d-9063a53e8afe",
-        "codeCommune": "12345",
-        "voieLabel": "Rue de la Bosse",
-        "type":"voie"
-    }
-]
-```
-exemple de retour avec code 200:
-```sh
-{
-    "date": "2023-04-19T09:13:03.225Z",
-    "status": "success",
-    "message": "Check the status of your request : https://plateforme.adresse.data.gouv.fr/job-status/AC95534YY",
-    "response": {
-        "statusID": "AC95534YY"
-    }
-}
-```
+### PUT /commonToponym (token needed)
+Les champs attendus sont les mêmes que pour le POST
+
 ### DELETE /road/{idRoad} (token needed)
-> supprime la voie en base
+> supprime le toponyme commun en base
 exemple de retour avec le code 200 : 
 ```sh
 {
@@ -164,9 +185,9 @@ exemple de réponse avec code 200 :
 ```sh
 {
     "status": "success",
-    "dataType": "road",
+    "dataType": "address",
     "jobType": "insert",
-    "count": 1,
-    "createdAt": "2023-04-19T09:15:37.498Z"
+    "count": 289,
+    "createdAt": "2023-05-05T12:47:43.213Z"
 }
 ```
