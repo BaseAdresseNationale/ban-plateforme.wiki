@@ -11,14 +11,19 @@ Les id sont des uuid format v4.
 - PUT /address (token needed)
 - DELETE /address/{idAddress} (token needed)
 - POST /address/delete (token needed)
+- POST /address/delta-report
 
 - GET /commonToponym/{idCommonToponym} 
 - POST /commonToponym (token needed)
 - PUT /commonToponym (token needed)
 - DELETE /commonToponym/{idCommonToponym} (token needed)
 - POST /commonToponym/delete (token needed)
+- POST /commonToponym/delta-report
 
 - GET /job-status/{idJob}
+
+
+
 
 ### GET /address/{idAdresse}
 > Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de résultat avec code de retour 200 : 
@@ -80,7 +85,7 @@ Exemple de retour avec code 200 :
 }
 ```
 ### PUT /address (token needed)
-> Permet de modifier des adresses. Les champs attendus sont les mêmes que pour le POST
+> Permet de modifier des adresses. Les champs attendus sont les mêmes que pour le POST.
 
 ### DELETE /address/{idAddress} (token needed)
 > Permet de supprimer une adresse à partir de son identifiant. Exemple de retour avec code 200
@@ -89,6 +94,41 @@ Exemple de retour avec code 200 :
     "date": "2023-04-19T14:42:10.012Z",
     "status": "success",
     "response": {}
+}
+```
+
+### POST /address/delete (token needed)
+> Permet de supprimer plusieurs adresses à partir d'un tableau d'identifiants. Exemple de body : 
+```sh
+["00000000-0000-4fff-9fff-00000000000a","00000000-0000-4fff-9fff-00000000000b"]
+```
+
+### POST /address/delta-report (token needed)
+> Permet d'obtenir un rapport d'adresse à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
+```sh 
+{
+    "codeCommune": "12345",
+    "addressIDs": [
+        "00000000-0000-4fff-9fff-00000000000a",
+        "00000000-0000-4fff-9fff-00000000000b"
+    ]
+}
+```
+Exemple de retour avec code 200 :
+```sh 
+{
+    "date": "2023-05-05T13:14:48.698Z",
+    "status": "success",
+    "response": {
+        "idsToCreate": [
+            "00000000-0000-4fff-9fff-00000000000a"
+        ],
+        "idsToUpdate": [
+            "00000000-0000-4fff-9fff-00000000000b"
+        ],
+        "idsToDelete": [],
+        "idsUnauthorized": []
+    }
 }
 ```
 
@@ -123,8 +163,7 @@ Exemple de retour avec code 200 :
 ```
 
 ### POST /commonToponym (token needed)
-> Retourne l'id de job créé pour l'ajout du toponyme commun, on peut créer plusieurs toponymes communs dans le même appel
-Exemple de body de post pour un seul toponyme commun de type voie : 
+> Retourne l'id de job créé pour l'ajout du toponyme commun, on peut créer plusieurs toponymes communs dans le même appel. Exemple de body de post pour un seul toponyme commun de type voie : 
 ```sh
 [
     {
@@ -163,7 +202,7 @@ exemple de réponse avec code 200 :
 ```
 
 ### PUT /commonToponym (token needed)
-Les champs attendus sont les mêmes que pour le POST
+Les champs attendus sont les mêmes que pour le POST.
 
 ### DELETE /road/{idRoad} (token needed)
 > Supprime le toponyme commun. Exemple de retour avec le code 200 : 
@@ -172,6 +211,40 @@ Les champs attendus sont les mêmes que pour le POST
     "date": "2023-04-19T09:22:56.252Z",
     "status": "success",
     "response": {}
+}
+```
+### POST /commonToponym/delete (token needed)
+> Permet de supprimer plusieurs toponymes communs à partir d'un tableau d'identifiants. Exemple de body : 
+```sh
+["00000000-0000-4fff-9fff-00000000000a","00000000-0000-4fff-9fff-00000000000b"]
+```
+
+### POST /commonToponym/delta-report (token needed)
+> Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
+```sh 
+{
+    "codeCommune": "12345",
+    "commonToponymIDs": [
+        "00000000-0000-4fff-9fff-00000000000a",
+        "00000000-0000-4fff-9fff-00000000000b"
+    ]
+}
+```
+Exemple de retour avec code 200 :
+```sh 
+{
+    "date": "2023-05-05T13:14:48.698Z",
+    "status": "success",
+    "response": {
+        "idsToCreate": [
+            "00000000-0000-4fff-9fff-00000000000a"
+        ],
+        "idsToUpdate": [
+            "00000000-0000-4fff-9fff-00000000000b"
+        ],
+        "idsToDelete": [],
+        "idsUnauthorized": []
+    }
 }
 ```
 
