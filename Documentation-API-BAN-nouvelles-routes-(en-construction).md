@@ -80,12 +80,10 @@ Exemple de retour avec code 200 :
 }
 ```
 ### PUT /address (token needed)
-> permet de modifier des adresses
-Les champs attendus sont les mêmes que pour le POST
+> Permet de modifier des adresses. Les champs attendus sont les mêmes que pour le POST
 
 ### DELETE /address/{idAddress} (token needed)
-> permet de supprimer une adresse à partir de son identifiant
-exemple de retour avec code 200
+> Permet de supprimer une adresse à partir de son identifiant. Exemple de retour avec code 200
 ```sh
 {
     "date": "2023-04-19T14:42:10.012Z",
@@ -95,8 +93,7 @@ exemple de retour avec code 200
 ```
 
 ### GET /commonToponym/{idCommonToponym} 
-> retourne le toponyme commun au format json
-exemple de retour avec code 200 :
+> Retourne le toponyme commun au format json. Exemple de retour avec code 200 :
 ```sh
 {
     "date": "2023-05-05T12:58:33.871Z",
@@ -169,8 +166,7 @@ exemple de réponse avec code 200 :
 Les champs attendus sont les mêmes que pour le POST
 
 ### DELETE /road/{idRoad} (token needed)
-> supprime le toponyme commun en base
-exemple de retour avec le code 200 : 
+> Supprime le toponyme commun. Exemple de retour avec le code 200 : 
 ```sh
 {
     "date": "2023-04-19T09:22:56.252Z",
@@ -180,7 +176,7 @@ exemple de retour avec le code 200 :
 ```
 
 ### GET /job-status/{idJob} 
-exemple de réponse avec code 200 : 
+Exemple de réponse avec code 200 : 
 ```sh
 {
     "status": "success",
