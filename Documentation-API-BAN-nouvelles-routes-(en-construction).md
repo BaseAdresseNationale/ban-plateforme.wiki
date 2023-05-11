@@ -6,17 +6,17 @@ Les id sont des uuid format v4.
 
 ### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr
 
-- GET /address/{idAdresse}
+- GET /address/{addressID}
 - POST /address (token needed)
 - PUT /address (token needed)
-- DELETE /address/{idAddress} (token needed)
+- DELETE /address/{addressID} (token needed)
 - POST /address/delete (token needed)
 - POST /address/delta-report
 
-- GET /commonToponym/{idCommonToponym} 
+- GET /commonToponym/{commonToponymID} 
 - POST /commonToponym (token needed)
 - PUT /commonToponym (token needed)
-- DELETE /commonToponym/{idCommonToponym} (token needed)
+- DELETE /commonToponym/{commonToponymID} (token needed)
 - POST /commonToponym/delete (token needed)
 - POST /commonToponym/delta-report
 
@@ -25,7 +25,7 @@ Les id sont des uuid format v4.
 
 
 
-### GET /address/{idAdresse}
+### GET /address/{addressID}
 > Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de résultat avec code de retour 200 : 
 ```sh
 {
@@ -87,7 +87,7 @@ Exemple de retour avec code 200 :
 ### PUT /address (token needed)
 > Permet de modifier des adresses. Les champs attendus sont les mêmes que pour le POST.
 
-### DELETE /address/{idAddress} (token needed)
+### DELETE /address/{addressID} (token needed)
 > Permet de supprimer une adresse à partir de son identifiant. Exemple de retour avec code 200
 ```sh
 {
@@ -132,7 +132,7 @@ Exemple de retour avec code 200 :
 }
 ```
 
-### GET /commonToponym/{idCommonToponym} 
+### GET /commonToponym/{commonToponymID} 
 > Retourne le toponyme commun au format json. Exemple de retour avec code 200 :
 ```sh
 {
@@ -204,7 +204,7 @@ exemple de réponse avec code 200 :
 ### PUT /commonToponym (token needed)
 Les champs attendus sont les mêmes que pour le POST.
 
-### DELETE /road/{idRoad} (token needed)
+### DELETE /commonToponym/{commonToponymID} (token needed)
 > Supprime le toponyme commun. Exemple de retour avec le code 200 : 
 ```sh
 {
