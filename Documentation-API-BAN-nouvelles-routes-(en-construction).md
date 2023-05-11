@@ -33,8 +33,8 @@ Les id sont des uuid format v4.
     "status": "success",
     "response": {
         "id": "93b746df-63a1-4904-88c1-2850bcbd9840",
-        "codeCommune": "77138",
-        "idVoie": "afac015e-5be2-46fe-9abb-e2f50e05587b",
+        "districtID": "77138",
+        "commonToponymID": "afac015e-5be2-46fe-9abb-e2f50e05587b",
         "numero": 1,
         "positions": [
             {
@@ -48,7 +48,7 @@ Les id sont des uuid format v4.
                 }
             }
         ],
-        "dateMAJ": "2022-01-18"
+        "updateDate": "2022-01-18"
     }
 }
 ```
@@ -59,8 +59,8 @@ Exemple de body :
 [
    {
     "id": "00000000-0000-4fff-9fff-00000000000a",
-    "codeCommune": "12345",
-    "idVoie": "00000000-0000-4fff-9fff-00000000001a",
+    "districtID": "12345",
+    "commonToponymID": "00000000-0000-4fff-9fff-00000000001a",
     "numero": 1,
     "positions": [{
       "type": "entrée",
@@ -69,7 +69,7 @@ Exemple de body :
         "coordinates": [1.23, 2.34]
       }
     }],
-    "dateMAJ": "2023-04-12"
+    "updateDate": "2023-04-12"
   }
 ]
 ```
@@ -107,7 +107,7 @@ Exemple de retour avec code 200 :
 > Permet d'obtenir un rapport d'adresse à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
 ```sh 
 {
-    "codeCommune": "12345",
+    "districtID": "12345",
     "addressIDs": [
         "00000000-0000-4fff-9fff-00000000000a",
         "00000000-0000-4fff-9fff-00000000000b"
@@ -140,7 +140,7 @@ Exemple de retour avec code 200 :
     "status": "success",
     "response": {
         "id": "afac015e-5be2-46fe-9abb-e2f50e05587b",
-        "codeCommune": "77138",
+        "districtID": "77138",
         "label": [
             {
                 "isoCode": "fr",
@@ -157,7 +157,7 @@ Exemple de retour avec code 200 :
                 48.662475
             ]
         },
-        "dateMAJ": "2022-01-18"
+        "updateDate": "2022-01-18"
     }
 }
 ```
@@ -168,7 +168,7 @@ Exemple de retour avec code 200 :
 [
     {
         "id": "00000000-0000-4fff-9fff-00000000003a",
-        "codeCommune": "77138",
+        "districtID": "77138",
         "label": [
             {
                 "isoCode": "fr",
@@ -185,7 +185,7 @@ Exemple de retour avec code 200 :
                 2.3456
             ]
         },
-        "dateMAJ": "2023-04-24"
+        "updateDate": "2023-04-24"
     }
 ]
 ```
@@ -223,7 +223,7 @@ Les champs attendus sont les mêmes que pour le POST.
 > Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
 ```sh 
 {
-    "codeCommune": "12345",
+    "districtID": "12345",
     "commonToponymIDs": [
         "00000000-0000-4fff-9fff-00000000000a",
         "00000000-0000-4fff-9fff-00000000000b"
