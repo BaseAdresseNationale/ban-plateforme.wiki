@@ -60,7 +60,7 @@ erDiagram
     District {
         id string(BanID-District) 
         label arrayOf(TYPE__labelSchema)
-        codeINSEE string
+        inseeCode string
     }
     District 1--1 Address : manage
     District 1--1 CommonToponym : manage
