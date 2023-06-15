@@ -4,10 +4,10 @@
 
 Ces types sont utilisés pour définir certaines valeurs d'entrées présentes dans la base de données.
 
-* **labelSchema** : Fournis un model permettant de stocker un label multilingue
-* **geometrySchema** : Modele de représentation géométrique semblable aux type de valeur attendu pour les éléments de clé `geometry` du format [GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON)
-* **positionSchema** : Représentation d'une position. *ℹ : La géométrie fournis et toujours de type 'Point'*
-* **CommonToponymType** : Définis le type de `CommonToponyme` (via `value`) et permet d'ajouter une niveau d'information (via `label`).
+- **labelSchema** : Fournis un modèle permettant de stocker un label multilingue
+- **geometrySchema** : Modèle de représentation géométrique semblable aux types de valeur attendu pour les éléments de clé `geometry` du format [GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON)
+- **positionSchema** : Représentation d'une position. *ℹ : La géométrie fournie et toujours de type 'Point'*
+- **CommonToponymType** : Définis le type de `CommonToponyme` (via `value`) et permets d'ajouter un niveau d'information (via `label`).
 
 ```mermaid
 erDiagram
@@ -28,12 +28,19 @@ erDiagram
     }
 
     TYPE__CommonToponymType {
-        label string
+        label OPT__string
         value string
     }
 ```
 
-### Schématisation de la base de donnée : 
+### Schématisation de la base de données
+
+La Base Adresse Nationale est constituée de 3 entités de type 'lieux' composant la donnée Adresse : 
+- **District** : Les entités administratives responsables de la gestion des adresses (les communes ou arrondissements)
+- **CommonToponym** : Les toponymes communs. Utilisé pour la partie littérale des adresses (rue, place, lieux-dits, etc.) sous la dénomination `mainCommonToponym`. Ils peuvent également être ajoutés en tant que lieux secondaires de l'adresse (certains usages de lieux-dits), sous la dénomination `secondaryCommonToponyms`. Les `CommonToponym` sont 'liés à' et 'administrés par’ un `District`.
+- **Address** : Les lieux adresses. Les adresses sont chacune 'liées à' et ‘administrée par’ un `District` et positionnés sur un `CommonToponym`.
+
+Chacune de ces entités possède un attribut `meta`, capable de portée des données additionnelles, externe au périmètre du `District`, mais d'utilité publique (par exemple, les codes INSEE, codes postaux, etc.).
 
 ```mermaid
 erDiagram
@@ -42,12 +49,13 @@ erDiagram
         id string(BanID-Address)
         districtID string(BanID-District)
         mainCommonToponymID string(BanID-CommonToponym)
-        secondaryCommonToponymID string(BanID-CommonToponym)
+        secondaryCommonToponymsID arrayOf(string(BanID-CommonToponym))
         number number
         suffix string
         parcels arrayOf(string)
         certified boolean
         positions arrayOf(TYPE__positionSchema)
+        meta JSONB
         updateDate date
     }
 
@@ -58,6 +66,7 @@ erDiagram
         type TYPE__CommonToponymType
         parcels arrayOf(string)
         geometry TYPE__geometrySchema
+        meta JSONB
         updateDate date
 
     }
@@ -67,7 +76,8 @@ erDiagram
     District {
         id string(BanID-District) 
         label arrayOf(TYPE__labelSchema)
-        inseeCode string
+        meta JSONB
+        updateDate date
     }
     District 1--1 Address : manage
     District 1--1 CommonToponym : manage
