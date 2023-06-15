@@ -1,18 +1,25 @@
 # Représentation des données au sein de la Base Adresse Nationale
 
-### Description des types génériques utilisés dans la base de données : 
+### Définition des types génériques utilisés dans la base de données.
+
+Ces types sont utilisés pour définir certaines valeurs d'entrées présentes dans la base de données.
+
+* **labelSchema** : Fournis un model permettant de stocker un label multilingue
+* **geometrySchema** : Modele de représentation géométrique semblable aux type de valeur attendu pour les éléments de clé `geometry` du format [GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON)
+* **positionSchema** : Représentation d'une position. *ℹ : La géométrie fournis et toujours de type 'Point'*
+* **CommonToponymType** : Définis le type de `CommonToponyme` (via `value`) et permet d'ajouter une niveau d'information (via `label`).
 
 ```mermaid
 erDiagram
     
     TYPE__labelSchema {
-        isoCode string(Code_LangISO639v3)
+        isoCode string "Code Lang au format ISO639v3"
         value string
     }
 
     TYPE__geometrySchema {
         type string
-        coordinates array(number__number)
+        coordinates array
     }
 
     TYPE__positionSchema {
