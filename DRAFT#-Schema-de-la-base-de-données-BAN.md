@@ -49,7 +49,7 @@ erDiagram
         id string(BanID-Address)
         districtID string(BanID-District)
         mainCommonToponymID string(BanID-CommonToponym)
-        secondaryCommonToponymsID arrayOf(string(BanID-CommonToponym))
+        secondaryCommonToponymIDs arrayOf(string(BanID-CommonToponym))
         number number
         suffix string
         parcels arrayOf(string)
