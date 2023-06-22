@@ -32,23 +32,19 @@ Les id sont des uuid format v4.
     "date": "2023-05-05T12:56:40.644Z",
     "status": "success",
     "response": {
-        "id": "93b746df-63a1-4904-88c1-2850bcbd9840",
-        "districtID": "77138",
-        "commonToponymID": "afac015e-5be2-46fe-9abb-e2f50e05587b",
-        "numero": 1,
-        "positions": [
-            {
-                "type": null,
-                "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        2.884949,
-                        48.662475
-                    ]
-                }
-            }
-        ],
-        "updateDate": "2022-01-18"
+        id: '00000000-0000-4fff-9fff-00000000000a',
+        mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
+        secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
+        districtID: '00000000-0000-4fff-9fff-00000000003a',
+        number: 1,
+        positions: [{
+          type: 'entrance',
+          geometry: {
+            type: 'Point',
+            coordinates: [1.23, 2.34]
+          }
+        }],
+        updateDate: '2023-04-12'
     }
 }
 ```
@@ -57,20 +53,21 @@ Les id sont des uuid format v4.
 Exemple de body :
 ```sh
 [
-   {
-    "id": "00000000-0000-4fff-9fff-00000000000a",
-    "districtID": "12345",
-    "commonToponymID": "00000000-0000-4fff-9fff-00000000001a",
-    "numero": 1,
-    "positions": [{
-      "type": "entrée",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [1.23, 2.34]
-      }
-    }],
-    "updateDate": "2023-04-12"
-  }
+    {
+    id: '00000000-0000-4fff-9fff-00000000000a',
+    mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
+    secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
+    districtID: '00000000-0000-4fff-9fff-00000000003a',
+    number: 1,
+    positions: [{
+        type: 'entrance',
+        geometry: {
+          type: 'Point',
+          coordinates: [1.23, 2.34]
+        }
+      }],
+      updateDate: '2023-04-12'
+    },
 ]
 ```
 Exemple de retour avec code 200 : 
@@ -107,7 +104,7 @@ Exemple de retour avec code 200 :
 > Permet d'obtenir un rapport d'adresse à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
 ```sh 
 {
-    "districtID": "12345",
+    "districtID": "00000000-0000-4fff-9fff-00000000003a",
     "addressIDs": [
         "00000000-0000-4fff-9fff-00000000000a",
         "00000000-0000-4fff-9fff-00000000000b"
@@ -139,25 +136,18 @@ Exemple de retour avec code 200 :
     "date": "2023-05-05T12:58:33.871Z",
     "status": "success",
     "response": {
-        "id": "afac015e-5be2-46fe-9abb-e2f50e05587b",
-        "districtID": "77138",
-        "label": [
-            {
-                "isoCode": "fr",
-                "value": "Chemin des Marnières"
-            }
-        ],
-        "type": {
-            "value": "voie"
+        id: '00000000-0000-4fff-9fff-00000000000a',
+        districtID: '00000000-0000-4fff-9fff-00000000003a',
+        label: [{
+          isoCode: 'fra',
+          value: 'Rue de la baleine'
+        }],
+        type: {value: 'voie'},
+        geometry: {
+          type: 'Point',
+          coordinates: [1.2345, 2.3456]
         },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                2.884949,
-                48.662475
-            ]
-        },
-        "updateDate": "2022-01-18"
+        updateDate: '2023-04-24'
     }
 }
 ```
@@ -167,25 +157,18 @@ Exemple de retour avec code 200 :
 ```sh
 [
     {
-        "id": "00000000-0000-4fff-9fff-00000000003a",
-        "districtID": "77138",
-        "label": [
-            {
-                "isoCode": "fr",
-                "value": "Rue de la baleine"
-            }
-        ],
-        "type": {
-            "value": "voie"
+        id: '00000000-0000-4fff-9fff-00000000000a',
+        districtID: '00000000-0000-4fff-9fff-00000000003a',
+        label: [{
+          isoCode: 'fra',
+          value: 'Rue de la baleine'
+        }],
+        type: {value: 'voie'},
+        geometry: {
+          type: 'Point',
+          coordinates: [1.2345, 2.3456]
         },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                1.2345,
-                2.3456
-            ]
-        },
-        "updateDate": "2023-04-24"
+        updateDate: '2023-04-24'
     }
 ]
 ```
@@ -223,7 +206,7 @@ Les champs attendus sont les mêmes que pour le POST.
 > Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
 ```sh 
 {
-    "districtID": "12345",
+    "districtID": "00000000-0000-4fff-9fff-00000000003a",
     "commonToponymIDs": [
         "00000000-0000-4fff-9fff-00000000000a",
         "00000000-0000-4fff-9fff-00000000000b"
