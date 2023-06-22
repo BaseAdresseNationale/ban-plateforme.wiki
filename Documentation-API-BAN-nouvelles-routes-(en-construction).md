@@ -35,7 +35,7 @@ Les id sont des uuid format v4.
 
 
 ### GET /address/{addressID}
-> Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de résultat avec code de retour 200 : 
+> Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
     "date": "2023-05-05T12:56:40.644Z",
