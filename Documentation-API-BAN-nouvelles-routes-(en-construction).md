@@ -20,6 +20,11 @@ Les id sont des uuid format v4.
 - POST /commonToponym/delete (token needed)
 - POST /commonToponym/delta-report
 
+- GET /district/{commonToponymID} 
+- POST /district (token needed)
+- PUT /district (token needed)
+- DELETE /district/{districtID} (token needed)
+
 - GET /job-status/{idJob}
 
 
@@ -49,8 +54,7 @@ Les id sont des uuid format v4.
 }
 ```
 ### POST /address/ (token needed)
-> Permet de créer une nouvelle adresse. L'identifiant de la voie fournie doit exister en base.
-Exemple de body :
+> Permet de créer une nouvelle adresse. Exemple de body :
 ```sh
 [
     {
@@ -85,7 +89,7 @@ Exemple de retour avec code 200 :
 > Permet de modifier des adresses. Les champs attendus sont les mêmes que pour le POST.
 
 ### DELETE /address/{addressID} (token needed)
-> Permet de supprimer une adresse à partir de son identifiant. Exemple de retour avec code 200
+> Permet de supprimer une adresse à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
     "date": "2023-04-19T14:42:10.012Z",
@@ -111,7 +115,7 @@ Exemple de retour avec code 200 :
     ]
 }
 ```
-Exemple de retour avec code 200 :
+Exemple de réponse avec code 200 :
 ```sh 
 {
     "date": "2023-05-05T13:14:48.698Z",
@@ -130,13 +134,13 @@ Exemple de retour avec code 200 :
 ```
 
 ### GET /commonToponym/{commonToponymID} 
-> Retourne le toponyme commun au format json. Exemple de retour avec code 200 :
+> Permet de consulter les informations d'un toponym commun à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
     "date": "2023-05-05T12:58:33.871Z",
     "status": "success",
     "response": {
-        id: '00000000-0000-4fff-9fff-00000000000a',
+        id: '00000000-0000-4fff-9fff-00000000001a',
         districtID: '00000000-0000-4fff-9fff-00000000003a',
         label: [{
           isoCode: 'fra',
@@ -153,11 +157,111 @@ Exemple de retour avec code 200 :
 ```
 
 ### POST /commonToponym (token needed)
-> Retourne l'id de job créé pour l'ajout du toponyme commun, on peut créer plusieurs toponymes communs dans le même appel. Exemple de body de post pour un seul toponyme commun de type voie : 
+> Permet de créer un nouveau toponyme commun. Exemple de body :
 ```sh
 [
     {
-        id: '00000000-0000-4fff-9fff-00000000000a',
+        id: '00000000-0000-4fff-9fff-00000000001a',
+        districtID: '00000000-0000-4fff-9fff-00000000003a',
+        label: [{
+          isoCode: 'fra',
+          value: 'Rue de la baleine'
+        }],
+        type: {value: 'voie'},
+        geometry: {
+          type: 'Point',
+          coordinates: [1.2345, 2.3456]
+        },
+        updateDate: '2023-04-24'
+    }
+]
+```
+Exemple de réponse avec code 200 : 
+```sh
+{
+    "date": "2023-04-19T09:13:03.225Z",
+    "status": "success",
+    "message": "Check the status of your request : https://plateforme.adresse.data.gouv.fr/job-status/AC95534YY",
+    "response": {
+        "statusID": "AC95534YY"
+    }
+}
+```
+
+### PUT /commonToponym (token needed)
+> Permet de modifier des toponymes communs. Les champs attendus sont les mêmes que pour le POST.
+
+### DELETE /commonToponym/{commonToponymID} (token needed)
+> Permet de supprimer un toponyme commun à partir de son identifiant. Exemple de réponse avec code 200 : 
+```sh
+{
+    "date": "2023-04-19T09:22:56.252Z",
+    "status": "success",
+    "response": {}
+}
+```
+### POST /commonToponym/delete (token needed)
+> Permet de supprimer plusieurs toponymes communs à partir d'un tableau d'identifiants. Exemple de body : 
+```sh
+["00000000-0000-4fff-9fff-00000000001a","00000000-0000-4fff-9fff-00000000001b"]
+```
+
+### POST /commonToponym/delta-report (token needed)
+> Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
+```sh 
+{
+    "districtID": "00000000-0000-4fff-9fff-00000000003a",
+    "commonToponymIDs": [
+        "00000000-0000-4fff-9fff-00000000001a",
+        "00000000-0000-4fff-9fff-00000000001b"
+    ]
+}
+```
+Exemple de réponse avec code 200 :
+```sh 
+{
+    "date": "2023-05-05T13:14:48.698Z",
+    "status": "success",
+    "response": {
+        "idsToCreate": [
+            "00000000-0000-4fff-9fff-00000000001a"
+        ],
+        "idsToUpdate": [
+            "00000000-0000-4fff-9fff-00000000001b"
+        ],
+        "idsToDelete": [],
+        "idsUnauthorized": []
+    }
+}
+```
+
+### GET /district/{districtID} 
+> Permet de consulter les informations d'un district à partir de son identifiant. Exemple de réponse avec code 200 : 
+```sh
+{
+    "date": "2023-05-05T12:58:33.871Z",
+    "status": "success",
+    "response": {
+        "id": '00000000-0000-4fff-9fff-00000000000a',
+        "label": [{
+            "isoCode": "fra",
+            "value": "Commune A"
+        }],
+        "updateDate": "2023-06-22",
+        "meta": {
+            "insee": {
+              "cog": "12345"
+        }
+    }
+}
+```
+
+### POST /district (token needed)
+> Permet de créer un nouveau district. Exemple de body :
+```sh
+[
+    {
+        id: '00000000-0000-4fff-9fff-00000000001a',
         districtID: '00000000-0000-4fff-9fff-00000000003a',
         label: [{
           isoCode: 'fra',
@@ -185,49 +289,15 @@ exemple de réponse avec code 200 :
 ```
 
 ### PUT /commonToponym (token needed)
-Les champs attendus sont les mêmes que pour le POST.
+> Permet de modifier des districts. Les champs attendus sont les mêmes que pour le POST.
 
 ### DELETE /commonToponym/{commonToponymID} (token needed)
-> Supprime le toponyme commun. Exemple de retour avec le code 200 : 
+> Permet de supprimer un district à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
     "date": "2023-04-19T09:22:56.252Z",
     "status": "success",
     "response": {}
-}
-```
-### POST /commonToponym/delete (token needed)
-> Permet de supprimer plusieurs toponymes communs à partir d'un tableau d'identifiants. Exemple de body : 
-```sh
-["00000000-0000-4fff-9fff-00000000000a","00000000-0000-4fff-9fff-00000000000b"]
-```
-
-### POST /commonToponym/delta-report (token needed)
-> Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
-```sh 
-{
-    "districtID": "00000000-0000-4fff-9fff-00000000003a",
-    "commonToponymIDs": [
-        "00000000-0000-4fff-9fff-00000000000a",
-        "00000000-0000-4fff-9fff-00000000000b"
-    ]
-}
-```
-Exemple de retour avec code 200 :
-```sh 
-{
-    "date": "2023-05-05T13:14:48.698Z",
-    "status": "success",
-    "response": {
-        "idsToCreate": [
-            "00000000-0000-4fff-9fff-00000000000a"
-        ],
-        "idsToUpdate": [
-            "00000000-0000-4fff-9fff-00000000000b"
-        ],
-        "idsToDelete": [],
-        "idsUnauthorized": []
-    }
 }
 ```
 
