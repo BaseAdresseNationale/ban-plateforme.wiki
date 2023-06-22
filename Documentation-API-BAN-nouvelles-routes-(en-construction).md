@@ -6,6 +6,9 @@ Les id sont des uuid format v4.
 
 ### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr
 
+#### /ban-id
+- GET /ban-id
+
 #### /address
 - GET /address/{addressID}
 - POST /address (token needed)
@@ -32,7 +35,21 @@ Les id sont des uuid format v4.
 - GET /job-status/{idJob}
 
 
-
+### GET /ban-id/
+> Permet de créer des BAN-ID (qui ne sont pas déjà utilisé dans la BAN). Exemple de réponse avec code 200
+```sh
+{
+    "date": "2023-06-22T15:16:34.181Z",
+    "status": "success",
+    "response": [
+        "6f7cf7bb-3140-482f-acd6-c6aa1f1e382c"
+    ]
+}
+```
+Il y a une option "quantity" qui permet d'en récupérer plusieurs à la fois (limite = 100000)  : 
+```sh
+GET /ban-id/?quantity=100
+```
 
 ### GET /address/{addressID}
 > Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de réponse avec code 200 : 
