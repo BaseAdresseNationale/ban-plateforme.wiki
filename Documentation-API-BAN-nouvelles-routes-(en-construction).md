@@ -47,9 +47,9 @@ Les id sont des uuid format v4.
 }
 ```
 Il y a une option "quantity" qui permet d'en récupérer plusieurs à la fois (limite = 100000)  : 
-```sh
+
 GET /ban-id/?quantity=100
-```
+
 
 ### GET /address/{addressID}
 > Permet de consulter les informations d'une adresse à partir de son identifiant. Exemple de réponse avec code 200 : 
