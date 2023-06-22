@@ -52,8 +52,8 @@ erDiagram
         secondaryCommonToponymIDs arrayOf(string(BanID-CommonToponym))
         number number
         suffix string
-        certified boolean
         positions arrayOf(TYPE__positionSchema)
+        certified boolean
         meta JSONB
         updateDate date
     }
