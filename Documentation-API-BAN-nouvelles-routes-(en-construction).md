@@ -54,19 +54,19 @@ Exemple de body :
 ```sh
 [
     {
-    id: '00000000-0000-4fff-9fff-00000000000a',
-    mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
-    secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
-    districtID: '00000000-0000-4fff-9fff-00000000003a',
-    number: 1,
-    positions: [{
-        type: 'entrance',
-        geometry: {
-          type: 'Point',
-          coordinates: [1.23, 2.34]
-        }
-      }],
-      updateDate: '2023-04-12'
+        id: '00000000-0000-4fff-9fff-00000000000a',
+        mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
+        secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
+        districtID: '00000000-0000-4fff-9fff-00000000003a',
+        number: 1,
+        positions: [{
+            type: 'entrance',
+            geometry: {
+              type: 'Point',
+              coordinates: [1.23, 2.34]
+            }
+          }],
+        updateDate: '2023-04-12'
     },
 ]
 ```
