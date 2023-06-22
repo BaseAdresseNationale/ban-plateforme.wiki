@@ -23,7 +23,7 @@ Les id sont des uuid format v4.
 - POST /commonToponym/delta-report
 
 #### /district
-- GET /district/{commonToponymID} 
+- GET /district/{districtID} 
 - POST /district (token needed)
 - PUT /district (token needed)
 - DELETE /district/{districtID} (token needed)
