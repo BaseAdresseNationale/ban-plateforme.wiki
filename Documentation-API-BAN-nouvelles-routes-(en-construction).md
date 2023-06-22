@@ -41,19 +41,19 @@ Les id sont des uuid format v4.
     "date": "2023-05-05T12:56:40.644Z",
     "status": "success",
     "response": {
-        id: '00000000-0000-4fff-9fff-00000000000a',
-        mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
-        secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
-        districtID: '00000000-0000-4fff-9fff-00000000003a',
-        number: 1,
-        positions: [{
-          type: 'entrance',
-          geometry: {
-            type: 'Point',
-            coordinates: [1.23, 2.34]
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "mainCommonToponymID": '00000000-0000-4fff-9fff-00000000001a',
+        "secondaryCommonToponymIDs": ["00000000-0000-4fff-9fff-00000000002a"],
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "number": 1,
+        "positions": [{
+            "type": "entrance",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [1.23, 2.34]
           }
         }],
-        updateDate: '2023-04-12'
+        "updateDate": "2023-04-12"
     }
 }
 ```
@@ -62,20 +62,20 @@ Les id sont des uuid format v4.
 ```sh
 [
     {
-        id: '00000000-0000-4fff-9fff-00000000000a',
-        mainCommonToponymID: '00000000-0000-4fff-9fff-00000000001a',
-        secondaryCommonToponymIDs: ['00000000-0000-4fff-9fff-00000000002a'],
-        districtID: '00000000-0000-4fff-9fff-00000000003a',
-        number: 1,
-        positions: [{
-            type: 'entrance',
-            geometry: {
-              type: 'Point',
-              coordinates: [1.23, 2.34]
-            }
-          }],
-        updateDate: '2023-04-12'
-    },
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "mainCommonToponymID": '00000000-0000-4fff-9fff-00000000001a',
+        "secondaryCommonToponymIDs": ["00000000-0000-4fff-9fff-00000000002a"],
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "number": 1,
+        "positions": [{
+            "type": "entrance",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [1.23, 2.34]
+          }
+        }],
+        "updateDate": "2023-04-12"
+    }
 ]
 ```
 Exemple de retour avec code 200 : 
@@ -144,18 +144,18 @@ Exemple de réponse avec code 200 :
     "date": "2023-05-05T12:58:33.871Z",
     "status": "success",
     "response": {
-        id: '00000000-0000-4fff-9fff-00000000001a',
-        districtID: '00000000-0000-4fff-9fff-00000000003a',
-        label: [{
-          isoCode: 'fra',
-          value: 'Rue de la baleine'
+        "id": "00000000-0000-4fff-9fff-00000000001a",
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "label": [{
+            "isoCode": "fra",
+            "value": "Rue de la baleine"
         }],
-        type: {value: 'voie'},
-        geometry: {
-          type: 'Point',
-          coordinates: [1.2345, 2.3456]
+        "type": {"value": "voie"},
+        "geometry": {
+            "type": "Point",
+            "coordinates": [1.2345, 2.3456]
         },
-        updateDate: '2023-04-24'
+        "updateDate": "2023-04-24"
     }
 }
 ```
@@ -165,18 +165,18 @@ Exemple de réponse avec code 200 :
 ```sh
 [
     {
-        id: '00000000-0000-4fff-9fff-00000000001a',
-        districtID: '00000000-0000-4fff-9fff-00000000003a',
-        label: [{
-          isoCode: 'fra',
-          value: 'Rue de la baleine'
+        "id": "00000000-0000-4fff-9fff-00000000001a",
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "label": [{
+            "isoCode": "fra",
+            "value": "Rue de la baleine"
         }],
-        type: {value: 'voie'},
-        geometry: {
-          type: 'Point',
-          coordinates: [1.2345, 2.3456]
+        "type": {"value": "voie"},
+        "geometry": {
+            "type": "Point",
+            "coordinates": [1.2345, 2.3456]
         },
-        updateDate: '2023-04-24'
+        "updateDate": "2023-04-24"
     }
 ]
 ```
@@ -246,7 +246,7 @@ Exemple de réponse avec code 200 :
     "date": "2023-05-05T12:58:33.871Z",
     "status": "success",
     "response": {
-        "id": '00000000-0000-4fff-9fff-00000000000a',
+        "id": "00000000-0000-4fff-9fff-00000000000a",
         "label": [{
             "isoCode": "fra",
             "value": "Commune A"
@@ -265,18 +265,16 @@ Exemple de réponse avec code 200 :
 ```sh
 [
     {
-        id: '00000000-0000-4fff-9fff-00000000001a',
-        districtID: '00000000-0000-4fff-9fff-00000000003a',
-        label: [{
-          isoCode: 'fra',
-          value: 'Rue de la baleine'
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "label": [{
+            "isoCode": "fra",
+            "value": "Commune A"
         }],
-        type: {value: 'voie'},
-        geometry: {
-          type: 'Point',
-          coordinates: [1.2345, 2.3456]
-        },
-        updateDate: '2023-04-24'
+        "updateDate": "2023-06-22",
+        "meta": {
+            "insee": {
+              "cog": "12345"
+        }
     }
 ]
 ```
