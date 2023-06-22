@@ -6,6 +6,7 @@ Les id sont des uuid format v4.
 
 ### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr
 
+#### /address
 - GET /address/{addressID}
 - POST /address (token needed)
 - PUT /address (token needed)
@@ -13,6 +14,7 @@ Les id sont des uuid format v4.
 - POST /address/delete (token needed)
 - POST /address/delta-report
 
+#### /commonToponym
 - GET /commonToponym/{commonToponymID} 
 - POST /commonToponym (token needed)
 - PUT /commonToponym (token needed)
@@ -20,11 +22,13 @@ Les id sont des uuid format v4.
 - POST /commonToponym/delete (token needed)
 - POST /commonToponym/delta-report
 
+#### /district
 - GET /district/{commonToponymID} 
 - POST /district (token needed)
 - PUT /district (token needed)
 - DELETE /district/{districtID} (token needed)
 
+#### /job-status
 - GET /job-status/{idJob}
 
 
