@@ -6,7 +6,9 @@ Ces types sont utilisés pour définir certaines valeurs d'entrées présentes d
 
 - **labelSchema** : Fournis un modèle permettant de stocker un label multilingue
 - **geometrySchema** : Modèle de représentation géométrique semblable aux types de valeur attendu pour les éléments de clé `geometry` du format [GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON)
-- **positionSchema** : Représentation d'une position. *ℹ : La géométrie fournie et toujours de type 'Point'*
+- **positionSchema** : Représentation d'une position. 
+  - Le `type` de position est issue de la liste disponible dans la specification BAL : 
+  - *ℹ : La géométrie fournie et toujours de `type` 'Point'*
 - **CommonToponymType** : Définis le type de `CommonToponyme` (via `value`) et permets d'ajouter un niveau d'information (via `label`).
 
 ```mermaid
