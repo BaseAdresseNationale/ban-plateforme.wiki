@@ -14,7 +14,7 @@ De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disp
 Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
 
  > _Note :  
- > Tout objet dit ‘identifiable’ possède un ‘ID’ _
+ > Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’ _
 
 ## Les fichiers BAL
 Parmi les différentes méthodes d’alimentation de la BAN, l’une d’elles permet l’usage de fichiers BAL. Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité.  L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.  Au sein d’un fichier BAL, le fournisseur de données à la possibilité de fournir des identifiants (appelé identifiants BanID) spécifiques à chaque lieu constituant l’adresse. La présence de ces identifiants permet la gestion du cycle de vie des adresses et autres lieux présent dans la BAN. À l’inverse, en cas d’absence d’identifiant BanID, les lieux seront directement exposés aux usagés, sans aucun support du cycle de vie.  
