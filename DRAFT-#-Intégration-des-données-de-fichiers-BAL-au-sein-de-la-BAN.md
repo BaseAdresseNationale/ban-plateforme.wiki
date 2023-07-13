@@ -13,18 +13,24 @@ De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disp
 
 Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
 
- > _Note :  
- > Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’ _
+> ### Note :  
+> * voir [Le Schéma de la Base Adresse Local (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN).  
+> * Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’ 
 
 ## Les fichiers BAL
-Parmi les différentes méthodes d’alimentation de la BAN, l’une d’elles permet l’usage de fichiers BAL. Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité.  L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.  Au sein d’un fichier BAL, le fournisseur de données à la possibilité de fournir des identifiants (appelé identifiants BanID) spécifiques à chaque lieu constituant l’adresse. La présence de ces identifiants permet la gestion du cycle de vie des adresses et autres lieux présent dans la BAN. À l’inverse, en cas d’absence d’identifiant BanID, les lieux seront directement exposés aux usagés, sans aucun support du cycle de vie.  
+Parmi les différentes méthodes d’alimentation de la BAN, l’une d’elles permet l’usage de fichiers BAL.   
+Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité.   
+L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.  Au sein d’un fichier BAL, le fournisseur de données à la possibilité de fournir des identifiants (appelé identifiants BanID) spécifiques à chaque lieu constituant l’adresse. La présence de ces identifiants permet la gestion du cycle de vie des adresses et autres lieux présent dans la BAN.  
+À l’inverse, en cas d’absence d’identifiant BanID, les lieux seront directement exposés aux usagés, sans aucun support du cycle de vie.  
 
-Note : La gestion du cycle de vie permet d’assurer le suivi d’un lieu et donc d’une adresse, dans le temps, sans influence des évolutions administratives, comme la modification de son toponyme principale ou son rattachement à une nouvelle commune.
+> ### Note : 
+> La gestion du cycle de vie permet d’assurer le suivi d’un lieu et donc d’une adresse, dans le temps, sans influence des évolutions administratives, comme la modification de son toponyme principale ou son rattachement à une nouvelle commune.
 
-Le fournisseur de données portant la responsabilité des informations qu’il fournit, la BAN n’a pas vocation à les adapter/modifier/corriger. En ce sens, elle ne modifie jamais les informations issues d’un fichier BAL.  Pour autant, le format BAL étant particulièrement permissif, certaines incohérences peuvent apparaitre au sein des données fournies à la BAN.
+Le fournisseur de données portant la responsabilité des informations qu’il fournit, la BAN n’a pas vocation à les adapter/modifier/corriger.  
+En ce sens, elle ne modifie jamais les informations issues d’un fichier BAL.  Pour autant, le format BAL étant particulièrement permissif, certaines incohérences peuvent apparaitre au sein des données fournies à la BAN.
 
- > _Note :  
- > La suite de ce document a pour objectif d’expliquer le comportement adopté par la BAN lors de la digestion des données d’un fichier BAL._
+ > ### Note :  
+ > La suite de ce document a pour objectif d’expliquer le comportement adopté par la BAN lors de la digestion des données d’un fichier BAL.
 
 ## Gestion du cycle de vie des adresses
 Lors de l’intégration des données d’un fichier BAL au sein de la BAN, les adresses, voie, lieu-dit, ou autre toponyme et enfin communes ou arrondissement, suivent un cycle de vie différent selon la présence ou non d’identifiants BanID. 
@@ -41,8 +47,9 @@ Lors de l’intégration des données d’un fichier BAL au sein de la BAN, les 
     - Maintenance du cycle de vie : Chaque adresse est maintenue dans le temps et supporte les mises à jour de ses informations.
 
 ## Intégration des lieux dans la BAN et ordre des traitements.
-Lors de leur intégration, les données fournies par un fichier BAL ne sont pas réordonnées et sont traitées dans leur ordre de fourniture, soit dans un ordre descendant. Il est conseillé de fournir les données, trié par commune ou arrondissement (si nécessaire) dans l’ordre suivant : 
-1. Toponymes communs. 
+Lors de leur intégration, les données fournies par un fichier BAL ne sont pas réordonnées et sont traitées dans leur ordre de fourniture, soit dans un ordre descendant.  
+ Il est conseillé de fournir les données, trié par commune ou arrondissement (si nécessaire) dans l’ordre suivant : 
+1. Toponymes communs. (Les voies et/ou lieux-dit sans adresses)
 2. Adresses, ordonnées par positions. 
 
 ### Influence du traitement par ordre descendant 
@@ -78,19 +85,21 @@ Après digestion :
 L’ordre des attributs (colonnes) au sein des fichiers BAL n’a pas d’incidence sur l’intégration des données. Les attributs inconnus sont ignorés et ne sont pas enregistrés dans la BAN.
 
 ## Gestion multipositions
-Bien que chaque ligne du format BAL corresponde à une position, les objets stockés par la BAN sont des objets de type `Address`, `CommonToponym` ou `District` (voir la section `Structure de données au sein de la BAN’ ). Ce sont ces objets qui portent les positions. 
-Les objets `Address` peuvent porter plusieurs positions. Ces positions y sont donc stockées sous forme de liste.
-L’ordre des positions fournies dans le format BAL est conservé au sein de la BAN.  Par convention, la première position fournie sera considérée comme étant celle par défaut. C’est donc celle qui devra être utilisée par les systèmes exploitant les données de la BAN et se limitant à une unique position. 
-NB: API monoposition ? Si des positions sont nécessaires pour un usage métier, et que cette information est à la fois librement partageable et d’intérêt public, alors elle devrait se trouver au sein des données méta de l’adresse.
+Bien que chaque ligne du format BAL corresponde à une *position*, les objets stockés par la BAN sont des objets de type `Address`, `CommonToponym` ou `District` (voir la section `Structure de données au sein de la BAN’ ). Ce sont ces objets qui portent les *positions*. 
+Les objets `Address` peuvent porter plusieurs *positions*. Ces *positions* y sont donc stockées sous forme de liste.
+L’ordre des *positions* fournies dans le format BAL est conservé au sein de la BAN.  Par convention, la première *position* fournie sera considérée comme étant celle par défaut.
 
-> Notes :  
+Si des positions sont nécessaires pour un usage métier, et que cette information est à la fois librement partageable et d’intérêt public, alors elle devrait se trouver au sein des données méta de l’adresse.
+
+> ### Notes :  
 > - Les toponymes n’ont pas de gestion multiposition.
 > - Le format BAL 1.x actuel permet de ne spécifier qu’un choix restreint de données méta des communes/toponymes/adresses. À savoir : 
 >     - Commune : Code INSEE
 >     - Adresses : Codes de Parcelles cadastrales
-
-> Note pour les usagers de la BAN :  >  
-> Par convention, la première position fournie est considérée comme étant celle par défaut. C’est donc celle qui devra être utilisée par les systèmes exploitant les données de la BAN et se limitant à une unique position. (API monoposition ?)
+> 
+> ### Note pour les usagers de la BAN :  
+> Par convention, la première valeur de 'position' fournie est considérée comme étant celle par défaut.  
+> C’est donc cette première valeur qui devra être utilisée par les systèmes exploitant les données de la BAN et se limitant à une unique 'position'.
 
 ## Multilinguisme
 Au sein d’un fichier BAL, hormis les attributs spécifiques aux multilinguismes (attribut suffixé par le code de  la langue), les données sont fournies dans la langue par défaut. À moins d’indications spécifiques du fournisseur de données, la langue par défaut est le Français (code `FRA` dans la norme iso639-3).
@@ -100,11 +109,11 @@ S’ils sont présents, les attributs multilingues permettent de fournir une tra
 
 Dans le cas où la valeur d’un attribut multilingue est vide, alors cette donnée n’aura pas de valeur multilingue. (Dans ce cas, la valeur par défaut - sans multilinguisme - devra être exposée par les usagers)
 
->   Notes :  
+> ### Notes :  
 > - La BAN fournit une API permettant de spécifier la langue par défaut pour chaque fournisseur de données. 
 > - Le format BAL ne permet pas de spécifier une langue par adresse/voie/toponyme, mais uniquement de façon globale, sur l’ensemble des données fourni.
-
-> Note pour les usagers de la BAN :  
+> 
+> ### Note pour les usagers de la BAN :  
 >  En cas d’exposition de données dans une langue absente de la BAN, les données par défaut - sans multilinguisme - seront celle à privilégier.
 
 ## Incohérence des données au sein d’un fichier BAL.
@@ -119,17 +128,19 @@ En raison de la gestion Multiposition des objets de type `Address`, dans le cas 
 ### `Toponym` homographes
 Généralement rencontré lors de fusions de communes, un `toponym` homographe s’illustre par la présence,  dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL v1.x) ou `toponyme_principal` (format BAL v2.x) ciblant des lieux différents, mais à l’orthographe semblable, au sein d’une même commune.
 
-— Dans le cas d’absence d’identifiant BanID : La digestion des données aboutirait sur la constitution d’un unique `Toponym`, sur la base de l’orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL (en modifiant la valeur de l’attribue, pour distinguer chaque toponyme).
+#### Dans le cas d’absence d’identifiant BanID :   
+La digestion des données aboutirait sur la constitution d’un unique `Toponym`, sur la base de l’orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL (en modifiant la valeur de l’attribue, pour distinguer chaque toponyme).
 
-— Dans le cas de la présence d’identifiants BanID :
+#### Dans le cas de la présence d’identifiants BanID :
 La présence d’identifiant 'BanID toponym' distinct permettra au système d’identifier correctement les `Toponym`, indépendamment de leurs orthographes communes.
 
 ### `Toponym` hétérographes
 Un `toponyme` hétérographe s’illustre par la présence, dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL 1.x) ou `toponyme_principal` (format BAL 2.x) ciblant un même lieu, mais selon différentes orthographes, au sein d’une même commune.
 
-— Dans le cas d’absence d’identifiant BanID : La digestion des données aboutirait sur la constitution de plusieurs toponymes, chacun correspondant à une orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL.
+#### Dans le cas d’absence d’identifiant BanID :   
+La digestion des données aboutirait sur la constitution de plusieurs toponymes, chacun correspondant à une orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL.
 
-— Dans le cas de la présence d’identifiants BanID :
+#### Dans le cas de la présence d’identifiants BanID :
 La présence d’un même identifiant 'BanID toponym' permettra au système d’identifier correctement les toponymes, indépendamment de leurs orthographes.
 Cependant, en raison du traitement des données par ordre descendant, chaque ligne de toponyme mettra à jour le nom d’un objet `toponym` déjà traité. En conclusion, seule la dernière orthographe indiquée dans le fichier BAL sera conservée.
 
