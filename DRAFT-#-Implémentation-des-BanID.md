@@ -52,15 +52,30 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 - _BanID de Toponym_ via `ID_BAN_TOPONYME`
 - _BanID de District_ via `ID_BAN_COMMUNE`
 
-exemples :
-_Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
-|ID_BAN_COMMUNE|ID_BAN_TOPONYME|ID_BAN_ADRESSE|NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
-|          ---:|           ---:|          ---:|  ---:|:---   |:---    |:---       |
-|UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |2     |Bis    |Route des Prodiges|Cocorico|
-|UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |Route des Prodiges|Cocorico|
-|UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |Arbre Mojo|Cocorico|
+> exemples :
+> _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
+> |ID_BAN_COMMUNE|ID_BAN_TOPONYME|ID_BAN_ADRESSE|NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
+> |          ---:|           ---:|          ---:|  ---:|:---   |:---    |:---       |
+> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |2     |Bis    |Route des Prodiges|Cocorico|
+> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |Route des Prodiges|Cocorico|
+> |UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |Arbre Mojo|Cocorico|
 
 Pour en savoir plus sur les attribue disponibles, [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
 
 ### La fourniture aux sein des fichiers BAL 1.3
+Afin de communiquer les identifiants BanID, le format BAL 1.3 dispose de l'attribue `UID_ADRESSE`.
+Cet attribue unique devant, à lui seul, porter l'ensemble des BanID constituant les Adresses et Toponymes, un assemblage par prefix permettra de distinguer les différents type de BanID.
+- Prefix des _BanID de District_ : `@c:`
+- Prefix des _BanID de Toponym_ : `@v:`
+- Prefix des _BanID d'Address_ : `@a:`
+
+Les identifiant prefixés et séparé par des espaces, sont insérés, sans contrainte de trie, en tant qu'unique valeur de l'attribue `UID_ADRESSE`.
+
+> exemples :
+> _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
+> |UID_ADRESSE                                    |NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
+> |:---                                           |  ---:|:---   |:---    |:---       |
+> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |2     |Bis    |Route des Prodiges|Cocorico|
+> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |4     |       |Route des Prodiges|Cocorico|
+> |@c:UUIDv4-0003 @v:UUIDv4-0004                  |99999 |       |Arbre Mojo|Cocorico|
 
