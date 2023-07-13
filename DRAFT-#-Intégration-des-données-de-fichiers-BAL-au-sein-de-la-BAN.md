@@ -2,13 +2,13 @@
 
 ## Structure de données au sein de la BAN
 La Base Adresses Nationale (BAN) est une Base de données qui stocke différents objets.
-Tous ces objets sont des objets de ‘lieux’ (Emplacement identifiable et positionnable sur une surface géographique).
+Tous ces objets sont des objets de '_lieux_' (Emplacement identifiable et positionnable sur une surface géographique).
 Les objets de lieux sont de différent type : 
-* Les ’Toponym’ (tout `lieu` possédant une dénomination propre) 
-* Les ‘Address’ (les adresses elle-même, composées de plusieurs `toponyms` et autres informations), 
+* Les `Toponym` (tout '_lieu_' possédant une dénomination propre) 
+* Les `Address` (les adresses elle-même, composées de plusieurs `toponyms` et autres informations), 
 
 De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disposant de leurs propres caractéristiques :
-* Les ’CommonToponym’ (ou ‘Toponyme Commun’, à savoir, les voies, places, lieux-dits, ou autres toponymes du même ordre) 
+* Les `CommonToponym` (ou '_Toponyme Commun_', à savoir, les voies, places, lieux-dits, ou autres toponymes du même ordre) 
 * Les `District` (correspondant aux entités administratives responsables des adresses, à savoir, les communes ou arrondissements). 
 
 Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
