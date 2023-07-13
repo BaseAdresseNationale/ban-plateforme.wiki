@@ -24,19 +24,19 @@ Exemple d'identifiant _UUID v4_ : `123e4567-e89b-12d3-a456-426614174000`
 Chaque objet de lieu possède un BanID unique permettant de l'identifier de façon explicite et non ambiguë.
 Les BanID seront également utilisés pour indiquer un lien de dépendance entre différents lieux.
 
-> Exemples : 
-> - Un objet `District`(Une commune ou un arrondissement) : Commune de _Cocorico_
+### Exemples : 
+> - Un objet `District`(Une commune ou un arrondissement) : commune de _Cocorico_
 >   - disposera d'un _BanID de District_ `UUIDv4-0003`
 > 
-> - Un objet `Toponym` (Une voie ou un lieu-dit): Voie _Route des Prodiges, Cocorico_
+> - Un objet `Toponym` (Une voie ou un lieu-dit) : voie _route des Prodiges, Cocorico_
 >   - disposera d'un _BanID de Toponym_ `UUIDv4-0002`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0001`
 > 
-> - Un objet `Toponym` (Une voie ou un lieu-dit): Voie sans adresse _Arbre Mojo, Cocorico_
+> - Un objet `Toponym` (Une voie ou un lieu-dit) : voie sans adresse _chemin de l'Arbre Mojo, Cocorico_
 >   - disposera d'un _BanID de Toponym_ `UUIDv4-0004`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0001`
 > 
-> - Un objet `Address` (une adresse) _2bis Route des Prodiges_
+> - Un objet `Address` (une adresse) : _2bis Route des Prodiges_
 >   - disposera d'un _BanID d'Address_ `UUIDv4-0001`
 >   - contiendra une liaison vers un `Toponym` via un _BanID de Toponym_ `UUIDv4-0002`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0003`
@@ -52,13 +52,13 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 - _BanID de Toponym_ via `ID_BAN_TOPONYME`
 - _BanID de District_ via `ID_BAN_COMMUNE`
 
-> exemples :
+### Exemples :  
 > _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
 > |ID_BAN_COMMUNE|ID_BAN_TOPONYME|ID_BAN_ADRESSE|NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
 > |          ---:|           ---:|          ---:|  ---:|:---   |:---    |:---       |
-> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |2     |Bis    |Route des Prodiges|Cocorico|
-> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |Route des Prodiges|Cocorico|
-> |UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |Arbre Mojo|Cocorico|
+> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |2     |Bis    |route des Prodiges|Cocorico|
+> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |route des Prodiges|Cocorico|
+> |UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |chemin de l'Arbre Mojo|Cocorico|
 
 Pour en savoir plus sur les attribue disponibles, [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
 
@@ -71,11 +71,11 @@ Cet attribue unique devant, à lui seul, porter l'ensemble des BanID constituant
 
 Les identifiant prefixés et séparé par des espaces, sont insérés, sans contrainte de trie, en tant qu'unique valeur de l'attribue `UID_ADRESSE`.
 
-> exemples :
+### Exemples :  
 > _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
 > |UID_ADRESSE                                    |NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
 > |:---                                           |  ---:|:---   |:---    |:---       |
-> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |2     |Bis    |Route des Prodiges|Cocorico|
-> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |4     |       |Route des Prodiges|Cocorico|
-> |@c:UUIDv4-0003 @v:UUIDv4-0004                  |99999 |       |Arbre Mojo|Cocorico|
+> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |2     |Bis    |route des Prodiges|Cocorico|
+> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |4     |       |route des Prodiges|Cocorico|
+> |@c:UUIDv4-0003 @v:UUIDv4-0004                  |99999 |       |chemin de l'Arbre Mojo|Cocorico|
 
