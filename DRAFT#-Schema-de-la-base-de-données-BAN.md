@@ -1,6 +1,22 @@
 # Représentation des données au sein de la Base Adresse Nationale
 
-### Définition des types génériques utilisés dans la base de données.
+## Structure de données au sein de la BAN
+La Base Adresses Nationale (BAN) est une Base de données qui stocke différents objets.
+Tous ces objets sont des objets de ‘lieux’ (Emplacement identifiable et positionnable sur une surface géographique).
+Les objets de lieux sont de différent type : 
+* Les ’Toponym’ (tout `lieu` possédant une dénomination propre) 
+* Les ‘Address’ (les adresses elle-même, composées de plusieurs `toponyms` et autres informations), 
+
+De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disposant de leurs propres caractéristiques :
+* Les ’CommonToponym’ (ou ‘Toponyme Commun’, à savoir, les voies, places, lieux-dits, ou autres toponymes du même ordre) 
+* Les `District` (correspondant aux entités administratives responsables des adresses, à savoir, les communes ou arrondissements). 
+
+Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
+
+ > _Note :  
+ > Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’ _
+
+## Définition des types génériques utilisés dans la base de données.
 
 Ces types sont utilisés pour définir certaines valeurs d'entrées présentes dans la base de données.
 
@@ -35,7 +51,7 @@ erDiagram
     }
 ```
 
-### Schématisation de la base de données
+## Schématisation de la base de données
 
 La Base Adresse Nationale est constituée de 3 entités de type 'lieux' composant la donnée Adresse : 
 - **District** : Les entités administratives responsables de la gestion des adresses (les communes ou arrondissements)
