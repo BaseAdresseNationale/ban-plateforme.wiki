@@ -7,7 +7,7 @@ Les objets de lieux sont de différent type :
 * Les ’Toponym’ (tout `lieu` possédant une dénomination propre) 
 * Les ‘Address’ (les adresses elle-même, composées de plusieurs `toponyms` et autres informations), 
 
-Enfin, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disposant de leurs propres caractéristiques :
+De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disposant de leurs propres caractéristiques :
 * Les ’CommonToponym’ (ou ‘Toponyme Commun’, à savoir, les voies, places, lieux-dits, ou autres toponymes du même ordre) 
 * Les `District` (correspondant aux entités administratives responsables des adresses, à savoir, les communes ou arrondissements). 
 
