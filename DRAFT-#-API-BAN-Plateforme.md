@@ -9,40 +9,40 @@
 
 En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans cette documentation des TYPEs plus atypiques ou spécifiques à l'API :
 
-- **INT\_TIMESTAMP** : Timestamp valide
-- **TYPE\_ban\_id** : ID d'adresse valide
-- **TYPE\_csv\_address** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
-- **TYPE\_json\_address** : Représentation d'une adresse au format JSON, tel que décrit dans la documentation BAN (Base Adresse Nationale)
-- **TYPE\_ban\_status\_id** : ID de status valide
-- **TYPE\_status\_report** : Représentation JSON de l'état d'une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
+- **`INT_TIMESTAMP`** : Timestamp valide
+- **`TYPE_ban_id`** : ID d'adresse valide
+- **`TYPE_csv_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
+- **`TYPE_json_address`** : Représentation d'une adresse au format JSON, tel que décrit dans la documentation BAN (Base Adresse Nationale)
+- **`TYPE_ban_status_id`** : ID de status valide
+- **`TYPE_status_report`** : Représentation JSON de l'état d'une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
 
-
-_ **// TYPE\_status\_report :** _
- {
-**status** : ENUM('pending', 'success', 'error'),
-**count** : INT,
-**type** : ENUM('insert', 'edit', 'delete'),
-**failed** _?_: { **count** : INT, **listing** : ARR(ban\_id) },
-**successed** _?_: { **count** : INT, **listing** : ARR(ban\_id) },
-**details** _?_: ARR(TYPE\_status\_task\_report)
-
-}
-
-- **TYPE\_status\_task\_report** : Représentation JSON de l'état d'une tâche inclus dans une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
-
-
-_ **// TYPE\_status\_task\_report :** _
+```javascript
+// TYPE_status_report :
 {
-**id** : TYPE\_ban\_id,
-**type** : ENUM('insert', 'edit', 'delete'),
-**status** : ENUM('success', 'error'),
-**message** _?_: STR,
-
-**ids**?: ARR(TYPE\_ban\_id),
-**value** _?_: TYPE\_json\_address,
- **oldValue** _?_: TYPE\_json\_address,
-
+  status: ENUM('pending', 'success', 'error'),
+  count : INT,
+  type : ENUM('insert', 'edit', 'delete'),
+  failed ?: { count : INT, listing : ARR(ban_id) },
+  successed ?: { count : INT, listing : ARR(ban_id) },
+  details ?: ARR(TYPE_status_task_report)
 }
+```
+
+- **`TYPE_status_task_report`** : Représentation JSON de l'état d'une tâche inclus dans une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
+
+
+```javascript
+// TYPE_status_task_report :
+{
+  id : TYPE_ban_id,
+  type : ENUM('insert', 'edit', 'delete'),
+  status : ENUM('success', 'error'),
+  message ?: STR,
+  ids ?: ARR(TYPE_ban_id),
+  value ?: TYPE_json_address,
+  oldValue ?: TYPE_json_address,
+}
+```
 
 ## Authentification
 
@@ -56,12 +56,14 @@ _En-Tête a définir_
 
 Les réponses de l'API sont de type JSON. Le Header Content-Type dispose de la valeur JSON et sont corp (body) respecte le format suivant :
 
+```javascript
 {
-**date** : INT\_TIMESTAMP,
-**status** : ENUM(success, error),
-**message** _?_: STR,
-**response** _?_: /VALUE\_API\_RESPONSE/
+  date : INT_TIMESTAMP,
+  status : ENUM(success, error),
+  message ?: STR,
+  response ?: VALUE_API_RESPONSE
  }
+```
 
 La valeur _/VALUE\_API\_RESPONSE/_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la document de chaque API.
 
