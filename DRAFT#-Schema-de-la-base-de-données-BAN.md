@@ -79,7 +79,7 @@ erDiagram
     CommonToponym {
         id string(BanID-CommonToponym)
         districtID string
-        label arrayOf(TYPE__labelSchema)
+        labels arrayOf(TYPE__labelSchema)
         type TYPE__CommonToponymType
         geometry TYPE__geometrySchema
         meta JSONB
@@ -91,7 +91,7 @@ erDiagram
 
     District {
         id string(BanID-District) 
-        label arrayOf(TYPE__labelSchema)
+        labels arrayOf(TYPE__labelSchema)
         meta JSONB
         updateDate date
     }
