@@ -17,13 +17,13 @@ Les id sont des uuid format v4.
 - POST /address/delete (token needed)
 - POST /address/delta-report
 
-#### /commonToponym
-- GET /commonToponym/{commonToponymID} 
-- POST /commonToponym (token needed)
-- PUT /commonToponym (token needed)
-- DELETE /commonToponym/{commonToponymID} (token needed)
-- POST /commonToponym/delete (token needed)
-- POST /commonToponym/delta-report
+#### /common-toponym
+- GET /common-toponym/{commonToponymID} 
+- POST /common-toponym (token needed)
+- PUT /common-toponym (token needed)
+- DELETE /common-toponym/{commonToponymID} (token needed)
+- POST /common-toponym/delete (token needed)
+- POST /common-toponym/delta-report
 
 #### /district
 - GET /district/{districtID} 
@@ -154,7 +154,7 @@ Exemple de réponse avec code 200 :
 }
 ```
 
-### GET /commonToponym/{commonToponymID} 
+### GET /common-toponym/{commonToponymID} 
 > Permet de consulter les informations d'un toponym commun à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
@@ -177,7 +177,7 @@ Exemple de réponse avec code 200 :
 }
 ```
 
-### POST /commonToponym (token needed)
+### POST /common-toponym (token needed)
 > Permet de créer un nouveau toponyme commun. Exemple de body :
 ```sh
 [
@@ -209,10 +209,10 @@ Exemple de réponse avec code 200 :
 }
 ```
 
-### PUT /commonToponym (token needed)
+### PUT /common-toponym (token needed)
 > Permet de modifier des toponymes communs. Les champs attendus sont les mêmes que pour le POST.
 
-### DELETE /commonToponym/{commonToponymID} (token needed)
+### DELETE /common-toponym/{commonToponymID} (token needed)
 > Permet de supprimer un toponyme commun à partir de son identifiant. Exemple de réponse avec code 200 : 
 ```sh
 {
@@ -221,13 +221,13 @@ Exemple de réponse avec code 200 :
     "response": {}
 }
 ```
-### POST /commonToponym/delete (token needed)
+### POST /common-toponym/delete (token needed)
 > Permet de supprimer plusieurs toponymes communs à partir d'un tableau d'identifiants. Exemple de body : 
 ```sh
 ["00000000-0000-4fff-9fff-00000000001a","00000000-0000-4fff-9fff-00000000001b"]
 ```
 
-### POST /commonToponym/delta-report (token needed)
+### POST /common-toponym/delta-report (token needed)
 > Permet d'obtenir un rapport de toponymes communs à créer, modifier, supprimer par rapport à un set d'ID envoyé dans le body. Exemple de body :
 ```sh 
 {
@@ -307,7 +307,7 @@ exemple de réponse avec code 200 :
 }
 ```
 
-### PUT /commonToponym (token needed)
+### PUT /common-toponym (token needed)
 > Permet de modifier des districts. Les champs attendus sont les mêmes que pour le POST.
 
 ### DELETE /commonToponym/{commonToponymID} (token needed)
