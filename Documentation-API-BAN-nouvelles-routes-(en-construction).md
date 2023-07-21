@@ -4,7 +4,7 @@ Les id sont des uuid format v4.
 
 ## _Description des routes disponibles_
 
-### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr
+### Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr/api
 
 #### /ban-id
 - GET /ban-id
@@ -163,7 +163,7 @@ Exemple de réponse avec code 200 :
     "response": {
         "id": "00000000-0000-4fff-9fff-00000000001a",
         "districtID": "00000000-0000-4fff-9fff-00000000003a",
-        "label": [{
+        "labels": [{
             "isoCode": "fra",
             "value": "Rue de la baleine"
         }],
@@ -184,7 +184,7 @@ Exemple de réponse avec code 200 :
     {
         "id": "00000000-0000-4fff-9fff-00000000001a",
         "districtID": "00000000-0000-4fff-9fff-00000000003a",
-        "label": [{
+        "labels": [{
             "isoCode": "fra",
             "value": "Rue de la baleine"
         }],
@@ -264,7 +264,7 @@ Exemple de réponse avec code 200 :
     "status": "success",
     "response": {
         "id": "00000000-0000-4fff-9fff-00000000000a",
-        "label": [{
+        "labels": [{
             "isoCode": "fra",
             "value": "Commune A"
         }],
@@ -283,7 +283,7 @@ Exemple de réponse avec code 200 :
 [
     {
         "id": "00000000-0000-4fff-9fff-00000000000a",
-        "label": [{
+        "labels": [{
             "isoCode": "fra",
             "value": "Commune A"
         }],
