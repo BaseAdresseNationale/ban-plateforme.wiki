@@ -1,4 +1,4 @@
-# Intégration des BanID
+# Intégration des `BanID`
 
 Chaque objet de lieu présent dans la Base Adresse Nationale (BAN) (`District`, `CommonToponym` ou `Address` - voir [Le Schéma de la Base Adresse Local (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN)) peut disposer d'un identifiant. Cet identifiant est pérenne dans le temps. Une fois attribué, il n'est pas modifié, quelles que soient les évolutions de l'objet qu'il identifie.
 
@@ -41,7 +41,7 @@ Les BanID seront également utilisés pour indiquer un lien de dépendance entre
 >   - contiendra une liaison vers un `Toponym` via un _BanID de Toponym_ `UUIDv4-0002`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0003`
 
-## Fourniture des BanID
+## Fourniture des `BanID`
 Les BanID sont directement fournis par le Fournisseur de données, qui s'assure de leur maintenance.
 
 Afin d'assurer la cohérence et la maintenance des données, il est important de s'assurer la maintenance de l'ensemble des Identifiants BanID constituant d'un lieu.
