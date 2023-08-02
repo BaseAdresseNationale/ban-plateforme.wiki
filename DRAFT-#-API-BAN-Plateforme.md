@@ -32,8 +32,7 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
 }
 ```
 
-- **`TYPE_status_task_report`** : Représentation JSON de l'état d'une tâche inclus dans une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
-
+- **`TYPE_status_task_report`** : Représentation JSON de l'état d'une tâche inclus dans une demande asynchrone.
 
 ```javascript
 // TYPE_status_task_report :
