@@ -18,7 +18,7 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
 - **`TYPE_csv_bal`** : Représentation d'une ligne de données au format CSV, tel que décrit dans la spécification BAL
   - **`TYPE_csv_bal_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
 - **`TYPE_ban_status_id`** : ID de status valide
-- **`TYPE_status_report`** : Représentation JSON de l'état d'une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
+- **`TYPE_status_report`** : Représentation JSON de l'état d'une demande asynchrone.
 
 ```javascript
 // TYPE_status_report :
@@ -84,7 +84,6 @@ La valeur _VALUE\_API\_RESPONSE_ correspond au contenu de la réponse, tel qu'in
 
 Tout appel vers une route de l'API retourne un code de statut. 
 En cas d'erreur, la réponse contiendra également un code d'erreur dans le but de faciliter l'identification de cette dernière.
- ➜ Voir : [Liste des codes retours et erreurs](#_eqg6oxjl6ar2)
 
 ###  Route API utilitaire
 
