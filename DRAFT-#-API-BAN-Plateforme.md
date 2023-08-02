@@ -2,17 +2,21 @@
 
 ## _Documentation technique_
 
-###
-
-
 ### Définition des types génériques
 
 En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans cette documentation des TYPEs plus atypiques ou spécifiques à l'API :
 
 - **`INT_TIMESTAMP`** : Timestamp valide
-- **`TYPE_ban_id`** : ID d'adresse valide
-- **`TYPE_csv_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
-- **`TYPE_json_address`** : Représentation d'une adresse au format JSON, tel que décrit dans la documentation BAN (Base Adresse Nationale)
+- **`TYPE_ban_id`** : *Type générique* - ID d'Adresse, Toponyme Commun ou Découpage Administratif de  valide
+  - **`TYPE_ban_id_district`** : `TYPE_ban_id` d'Adresse
+  - **`TYPE_ban_id_common_toponym`** : `TYPE_ban_id` de Toponyme Commun
+  - **`TYPE_ban_id_address`** : `TYPE_ban_id` de Découpage Administratif
+- **`TYPE_json_ban`** : *Type générique* - Représentation d'un objet de données au format JSON
+  - **`TYPE_json_ban_district`** : `TYPE_json_ban` d'un objet représentant un Découpage Administratif , tel que décrit dans la documentation BAN (Base Adresse Nationale)
+   - **`TYPE_json_ban_common_toponyme`** : `TYPE_json_ban` d'un objet représentant un Toponyme Commun , tel que décrit dans la documentation BAN (Base Adresse Nationale)
+  - **`TYPE_json_ban_address`** : `TYPE_json_ban` d'un objet représentant une adresse, tel que décrit dans la documentation BAN (Base Adresse Nationale)
+- **`TYPE_csv_bal`** : Représentation d'une ligne de données au format CSV, tel que décrit dans la spécification BAL
+  - **`TYPE_csv_bal_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
 - **`TYPE_ban_status_id`** : ID de status valide
 - **`TYPE_status_report`** : Représentation JSON de l'état d'une demande asynchrone. (CF [/address/status/\*](#_5nzcoqdnwcmw))
 
@@ -39,12 +43,12 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
   status : ENUM('success', 'error'),
   message ?: STR,
   ids ?: ARR(TYPE_ban_id),
-  value ?: TYPE_json_address,
-  oldValue ?: TYPE_json_address,
+  value ?: TYPE_json_ban_address,
+  oldValue ?: TYPE_json_ban_address,
 }
 ```
 
-## Authentification
+### Authentification
 
 Dans certains cas, l'appel à une route spécifique de l'API peut nécessiter l'usage d'un token d'identification. Ce besoin est alors indiqué dans la documentation pour chacune des routes concernées.
 
@@ -52,7 +56,7 @@ Dans certains cas, l'appel à une route spécifique de l'API peut nécessiter l'
 
 _En-Tête a définir_
 
-## Format de réponse
+### Format de réponse
 
 Les réponses de l'API sont de type JSON. Le Header Content-Type dispose de la valeur JSON et sont corp (body) respecte le format suivant :
 
@@ -65,134 +69,278 @@ Les réponses de l'API sont de type JSON. Le Header Content-Type dispose de la v
  }
 ```
 
-La valeur _/VALUE\_API\_RESPONSE/_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la document de chaque API.
+La valeur _VALUE\_API\_RESPONSE_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la document de chaque API.
 
-## Liste des codes retours et erreurs
+### Liste des codes retours et erreurs
 
 | **Code** | **Statut** | **Message** |
 | ---: | ---: | :--- |
 | 200 | OK | undefined |
-| 400 | Bad request | _Erreur dans la demande. <br>Message à préciser pour chaque route:_ <br>- Missing required parameter [{paramName…}] (Fr Paramètre requis non renseigné <br>[{paramName…}]) <br>- Invalid ID (Fr - Identifiant invalide)<br> - ID not available (Fr - Identifiant non disponible) |
+| 400 | Bad request | _Erreur dans la demande. <br>Message à préciser pour chaque route:_ <br>- Missing required parameter [{paramName…}] (Fr Paramètre requis non renseigné <br>[{paramName…}]) <br>- Invalid ID (Fr - Identifiant invalide)<br> - Not available ID (Fr - Identifiant non disponible) |
 | 401 | Unauthorized | Authentication token not provided (Fr - Jeton d'authentification non fourni) |
 | 403 | Forbidden | Authentication token not authorized to access resource (Fr - Jeton d'authentification non autorisé à accéder à la ressource) |
 | 404 | Not Found | Data not found (Fr - Donnée introuvable) |
 
 ## Description des routes de l'API
 
-Tout appel vers une route de l'API retourne un code de statut. En cas d'erreur, la réponse contiendra également un message d'erreur devant faciliter l'identification de la source d'erreur.
+Tout appel vers une route de l'API retourne un code de statut. 
+En cas d'erreur, la réponse contiendra également un code d'erreur dans le but de faciliter l'identification de cette dernière.
  ➜ Voir : [Liste des codes retours et erreurs](#_eqg6oxjl6ar2)
 
-### GET : /address/ids
+###  Route API utilitaire
 
-_⚠ Identification requise_
+#### GET : `/ban-id`
 
-Réserve, pour une durée déterminée, une liste de BanID disponible.
-
- - Paramètres attendus :
+Extrait une liste de d'identifiants disponible.
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| nb | INT | Default = 1 <br>_Limit 5000 ?_ |
-| duration | INT | Default = 3 <br>Limit 90 |
-| format | ENUM('JSON', 'CSV') | Default = JSON |
+| quantity | TYPE_ban_id_address | Default = 1 _(Max 100000)_ |
 
-- Réponse :
- Renvois un tableau d'_addressIDs_ au format _TYPE\_ban\_id_.
+Retourne une liste de d'identifiant au format `TYPE_ban_id`.
+*Note : Les Identifiants retournés sont disponible au moment de la requête mais ne sont pas réservé. Cependant, l'usage de l'algorithme UUID-V4 pour produire ces identifiants suffit à assurer un risque de collision quasi-nul.*
 
-### GET : /address/{addressID}
+###  Route API de l'adresse : `/address`
 
-Extrait une adresse.
+#### GET : `/address/{addressID}`
 
-- Paramètres attendus :
+Extrait une Adresse.
+
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| **addressID** | TYPE\_ban\_id | Required |
+| **addressID** | TYPE_ban_id_address | Required |
 
 - Réponse : Renvois un objet adresse au format _TYPE\_json\_address_.
 
-### GET : /address
+> #### POST : `/address/get` (DRAFT - Implémentation a l'étude)
+> 
+> Extrait une liste d'adresses.
+> 
+> - Paramètre attendu :
+> 
+> | Attribut | type | Commentaire |
+>  |:---|:---|:---|
+>   | **ids** |ARR(TYPE_ban_id_address) | Required |
+> 
+> - Réponse : Renvois un tableau d'objet adresses au format _TYPE\_json\_address_ dans l'ordre des IDs fournis en entrée.
 
-Extrait une liste d'adresses.
-
-- Paramètres attendus :
-
-| Attribut | type | Commentaire |
-|:---|:---|:---|
-| **ids** | ARR(TYPE\_ban\_id) | Required <br>_Limit ?_ |
-
-- Réponse : Renvois un tableau d'objet adresses au format _TYPE\_json\_address_ dans l'ordre des IDs fournis en entrée.
-
-### POST : /address
+#### POST : `/address`
 
 ⚠ _Identification requise_
 
-Publication asynchrone d'une liste d'adresses.
+Publication asynchrone d'une liste d'Adresses.
 
-- Paramètres attendus :
-_⚠ Un des deux paramètres address\_bal ou address est requis._
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| address_bal | ARR(TYPE_csv_address)| NULL | Default = NULL |
-| address | ARR(TYPE_json_address)| NULL | Default = NULL |
+| **addresses** | ARR(TYPE_json_ban_address)| Required |
 
 - Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
 
-### PUT : /address
+#### PUT : `/address`
 
 ⚠ _Identification requise_
 
-Édition asynchrone d'une liste d'adresses.
+Édition asynchrone d'une liste d'Adresses.
 
-- Paramètres attendus :
-_⚠ Un des deux paramètres address\_bal ou address est requis._
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| address\_bal | ARR(TYPE\_csv\_address)| NULL | Default = NULL |
-| address | ARR(TYPE\_json\_address)| NULL | Default = NULL |
+| **addresses** | ARR(TYPE_json_address)| Required |
 
 - Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
 
-### DELETE : /address/{addressID}
+#### DELETE : `/address/{addressID}`
 
 ⚠ _Identification requise_
 
-Suppression d'une adresse.
+Suppression d'une Adresse.
 
-- Paramètres attendus :
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| **addressID** | TYPE\_ban\_id | Required |
+| **addressID** | TYPE_ban_id_address | Required |
 
 - Réponse : Envoie un rapport d'état au format _TYPE\_status\_report_.
 
-### POST : /address/delete
+#### POST : `/address/delete`
 
 ⚠ _Identification requise_
 
-Suppression asynchrone d'un ensemble d'adresses.
+Suppression asynchrone d'un ensemble d'Adresses.
 
-- Paramètres attendus :
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| **ids** | ARR(TYPE\_ban\_id) | Required |
+| **addressIDs** | ARR(TYPE_ban_id_address) | Required |
+
+- Réponse : Envoie un ID de status _statusID_ au format _TYPE\_ban\_status\_id_.
+
+#### POST: `/address/delta-report`
+
+⚠ _Identification requise_
+
+Extraction d'un rapport d'adresse à créer, modifier, supprimer à partir d'une liste d'adresse.
+
+- Paramètres attendus :
+
+| Attribut | type | Commentaire | 
+|:---|:---|:---| 
+| **addressIDs** | ARR(TYPE_ban_id_address) | Required | 
+| **districtID** | TYPE_ban_id_district | Required | 
+
+###  Route API des Toponymes Communs : `/common-toponym`
+
+#### GET: `/common-toponym/{commonToponymID}`
+
+Extrait un Toponyme Commun
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **commonToponymID** | TYPE_ban_id_common_toponym | Required |
+
+- Réponse : Renvois un objet `CommonToponym` au format _TYPE\_json\_ban\_common\_toponym_.
+
+#### POST: `/common-toponym`
+
+⚠ _Identification requise_
+
+Publication asynchrone d'une liste de Toponymes Communs.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **commonToponyms** | ARR(TYPE_json_ban_common_toponym)| Required |
 
 - Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
 
-### GET : /address/status/{statusID}
+#### PUT: `/common-toponym`
 
-Extrait le rapport d'état d'une demande asynchrone.
+⚠ _Identification requise_
 
-- Paramètres attendus :
+Édition asynchrone d'une liste de Toponymes Communs.
+
+- Paramètre attendu :
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
-| **statusID** | TYPE\_ban\_status\_id | Required |
-| filter\_status | ENUM('all', 'success', 'error') | default: all |
-| details | BOOL | default: 0 |
+| **commonToponyms** | ARR(TYPE_json_address)| Required |
 
-- Réponse : Envoie un rapport d'état au format _TYPE\_status\_report_
+- Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
+
+#### DELETE: `/common-toponym/{commonToponymID}`
+
+⚠ _Identification requise_
+
+Suppression d'un Toponyme Commun.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **commonToponymID** | TYPE_ban_id_common_toponyme | Required |
+
+- Réponse : Envoie un rapport d'état au format _TYPE\_status\_report_.
+
+#### POST: `/common-toponym/delete`
+
+⚠ _Identification requise_
+
+Suppression asynchrone d'un ensemble de Toponymes Communs.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **commonToponymIDs** | ARR(TYPE_ban_id_common_toponym) | Required |
+
+- Réponse : Envoie un ID de status _statusID_ au format _TYPE\_ban\_status\_id_.
+
+#### POST: `/common-toponym/delta-report`
+
+⚠ _Identification requise_
+
+Extraction d'un rapport d'adresse à créer, modifier, supprimer à partir d'une liste d'adresse.
+
+| Attribut | type | Commentaire | 
+|:---|:---|:---| 
+| **commonToponymIDs** | ARR(TYPE_ban_id_common_toponym) | Required | 
+| **districtID** | TYPE_ban_id_district | Required | 
+
+###  Route API des Divisions Administratives : `/district`
+
+#### GET: `/district/{districtID}` 
+
+Extrait une Division Administrative.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **districtID** | TYPE_ban_id_district | Required |
+
+- Réponse : Renvois un objet `District` au format _TYPE\_json\_ban\_district_.
+#### POST: `/district`
+
+⚠ _Identification requise_
+
+Publication asynchrone d'une liste de Divisions Administratives.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **districts** | ARR(TYPE_json_ban_district)| Required |
+
+- Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
+
+#### PUT: `/district`
+
+⚠ _Identification requise_
+
+Édition asynchrone d'une liste de Divisions Administratives.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **districts** | ARR(TYPE_json_ban_district)| Required |
+
+- Réponse : Envoie un ID de status (_statusID)_ au format _TYPE\_ban\_status\_id_.
+
+#### DELETE: `/district/{districtID}`
+
+⚠ _Identification requise_
+
+Suppression d'une Division Administrative.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **districtID** | TYPE_ban_id_district | Required |
+
+- Réponse : Envoie un rapport d'état au format _TYPE\_status\_report_.
+
+###  Route API des état de demandes asynchrones : `/job-status`
+
+#### GET: `/job-status/{idJob}`
+
+Extrait l'état d'une demande asynchrone.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **idJob** | TYPE_ban_status_id | Required |
+
+- Réponse : Renvois un objet représentant l'état d'une demande asynchrone au format _TYPE\_status\_report_.
