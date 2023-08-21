@@ -25,7 +25,6 @@ Ces types sont utilisés pour définir certaines valeurs d'entrées présentes d
 - **positionSchema** : Représentation d'une position. 
   - Le `type` de position est issue de la liste disponible dans la specification BAL : 
   - *ℹ : La géométrie fournie et toujours de `type` 'Point'*
-- **CommonToponymType** : Définis le type de `CommonToponyme` (via `value`) et permets d'ajouter un niveau d'information (via `label`).
 
 ```mermaid
 erDiagram
