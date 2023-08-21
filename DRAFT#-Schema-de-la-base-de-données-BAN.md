@@ -44,11 +44,6 @@ erDiagram
         type string
         geometry TYPE__geometrySchema
     }
-
-    TYPE__CommonToponymType {
-        label OPT__string
-        value string
-    }
 ```
 
 ## Schématisation de la base de données
@@ -80,7 +75,6 @@ erDiagram
         id string(BanID-CommonToponym)
         districtID string
         labels arrayOf(TYPE__labelSchema)
-        type TYPE__CommonToponymType
         geometry TYPE__geometrySchema
         meta JSONB
         updateDate date
