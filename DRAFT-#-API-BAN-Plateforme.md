@@ -41,13 +41,75 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
 
 - **`INT_TIMESTAMP`** : Timestamp valide
 - **`TYPE_ban_id`** : *Type générique* - Identifiant
-  - **`TYPE_ban_id_district`** : `TYPE_ban_id` d'Adresse
+  - **`TYPE_ban_id_address`** : `TYPE_ban_id` d'Adresse
   - **`TYPE_ban_id_common_toponym`** : `TYPE_ban_id` de Toponyme Commun
-  - **`TYPE_ban_id_address`** : `TYPE_ban_id` de Découpage Administratif
+  - **`TYPE_ban_id_district`** : `TYPE_ban_id` de Découpage Administratif
 - **`TYPE_json_ban`** : *Type générique* - Représentation d'un objet de données au format JSON
-  - **`TYPE_json_ban_district`** : `TYPE_json_ban` d'un objet représentant un Découpage Administratif , tel que décrit dans la documentation BAN (Base Adresse Nationale)
-   - **`TYPE_json_ban_common_toponyme`** : `TYPE_json_ban` d'un objet représentant un Toponyme Commun , tel que décrit dans la documentation BAN
-  - **`TYPE_json_ban_address`** : `TYPE_json_ban` d'un objet représentant une adresse, tel que décrit dans la documentation BAN
+  - **`TYPE_json_ban_district`** : `TYPE_json_ban` d'un objet représentant un Découpage Administratif 
+```javascript
+{
+    "date": "2023-05-05T12:58:33.871Z",
+    "status": "success",
+    "response": {
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "labels": [{
+            "isoCode": "fra",
+            "value": "Commune A"
+        }],
+        "updateDate": "2023-06-22",
+        "meta": {
+            "insee": {
+              "cog": "12345"
+        }
+    }
+}
+```
+   - **`TYPE_json_ban_common_toponym`** : `TYPE_json_ban` d'un objet représentant un Toponyme Commun
+```javascript
+// TYPE_json_ban_common_toponym :
+{
+    "date": "2023-05-05T12:58:33.871Z",
+    "status": "success",
+    "response": {
+        "id": "00000000-0000-4fff-9fff-00000000001a",
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "labels": [{
+            "isoCode": "fra",
+            "value": "Rue de la baleine"
+        }],
+        "type": {"value": "voie"},
+        "geometry": {
+            "type": "Point",
+            "coordinates": [1.2345, 2.3456]
+        },
+        "updateDate": "2023-04-24"
+    }
+}
+```
+  - **`TYPE_json_ban_address`** : `TYPE_json_ban` d'un objet représentant une adresse
+```javascript
+// TYPE_json_ban_address :
+{
+    "date": "2023-05-05T12:56:40.644Z",
+    "status": "success",
+    "response": {
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "mainCommonToponymID": '00000000-0000-4fff-9fff-00000000001a',
+        "secondaryCommonToponymIDs": ["00000000-0000-4fff-9fff-00000000002a"],
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "number": 1,
+        "positions": [{
+            "type": "entrance",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [1.23, 2.34]
+          }
+        }],
+        "updateDate": "2023-04-12"
+    }
+}
+```
+
 - **`TYPE_csv_bal`** : Représentation d'une ligne de données au format CSV, tel que décrit dans la spécification BAL
   - **`TYPE_csv_bal_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
 - **`TYPE_ban_status_id`** : ID de status valide
@@ -80,51 +142,9 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
 }
 ```
 
-```javascript
-// TYPE_json_ban_address :
-{
-    "date": "2023-05-05T12:56:40.644Z",
-    "status": "success",
-    "response": {
-        "id": "00000000-0000-4fff-9fff-00000000000a",
-        "mainCommonToponymID": '00000000-0000-4fff-9fff-00000000001a',
-        "secondaryCommonToponymIDs": ["00000000-0000-4fff-9fff-00000000002a"],
-        "districtID": "00000000-0000-4fff-9fff-00000000003a",
-        "number": 1,
-        "positions": [{
-            "type": "entrance",
-            "geometry": {
-              "type": "Point",
-              "coordinates": [1.23, 2.34]
-          }
-        }],
-        "updateDate": "2023-04-12"
-    }
-}
-```
 
 
-```javascript
-// TYPE_json_ban_common_toponym :
-{
-    "date": "2023-05-05T12:58:33.871Z",
-    "status": "success",
-    "response": {
-        "id": "00000000-0000-4fff-9fff-00000000001a",
-        "districtID": "00000000-0000-4fff-9fff-00000000003a",
-        "labels": [{
-            "isoCode": "fra",
-            "value": "Rue de la baleine"
-        }],
-        "type": {"value": "voie"},
-        "geometry": {
-            "type": "Point",
-            "coordinates": [1.2345, 2.3456]
-        },
-        "updateDate": "2023-04-24"
-    }
-}
-```
+
 
 
 ### Authentification
