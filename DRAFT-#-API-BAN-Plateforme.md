@@ -7,14 +7,14 @@
 En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans cette documentation des TYPEs plus atypiques ou spécifiques à l'API :
 
 - **`INT_TIMESTAMP`** : Timestamp valide
-- **`TYPE_ban_id`** : *Type générique* - ID d'Adresse, Toponyme Commun ou Découpage Administratif de  valide
+- **`TYPE_ban_id`** : *Type générique* - Identifiant
   - **`TYPE_ban_id_district`** : `TYPE_ban_id` d'Adresse
   - **`TYPE_ban_id_common_toponym`** : `TYPE_ban_id` de Toponyme Commun
   - **`TYPE_ban_id_address`** : `TYPE_ban_id` de Découpage Administratif
 - **`TYPE_json_ban`** : *Type générique* - Représentation d'un objet de données au format JSON
   - **`TYPE_json_ban_district`** : `TYPE_json_ban` d'un objet représentant un Découpage Administratif , tel que décrit dans la documentation BAN (Base Adresse Nationale)
-   - **`TYPE_json_ban_common_toponyme`** : `TYPE_json_ban` d'un objet représentant un Toponyme Commun , tel que décrit dans la documentation BAN (Base Adresse Nationale)
-  - **`TYPE_json_ban_address`** : `TYPE_json_ban` d'un objet représentant une adresse, tel que décrit dans la documentation BAN (Base Adresse Nationale)
+   - **`TYPE_json_ban_common_toponyme`** : `TYPE_json_ban` d'un objet représentant un Toponyme Commun , tel que décrit dans la documentation BAN
+  - **`TYPE_json_ban_address`** : `TYPE_json_ban` d'un objet représentant une adresse, tel que décrit dans la documentation BAN
 - **`TYPE_csv_bal`** : Représentation d'une ligne de données au format CSV, tel que décrit dans la spécification BAL
   - **`TYPE_csv_bal_address`** : Représentation d'une adresse au format CSV, tel que décrit dans la spécification BAL (Base Adresse Locale)
 - **`TYPE_ban_status_id`** : ID de status valide
@@ -68,7 +68,7 @@ Les réponses de l'API sont de type JSON. Le Header Content-Type dispose de la v
  }
 ```
 
-La valeur _VALUE\_API\_RESPONSE_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la document de chaque API.
+La valeur _VALUE\_API\_RESPONSE_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la documentation de chaque API.
 
 ### Liste des codes retours et erreurs
 
@@ -89,14 +89,14 @@ En cas d'erreur, la réponse contiendra également un code d'erreur dans le but 
 
 #### GET : `/ban-id`
 
-Extrait une liste de d'identifiants disponible.
+Extrait une liste de d'identifiants disponibles.
 
 | Attribut | type | Commentaire |
 |:---|:---|:---|
 | quantity | TYPE_ban_id_address | Default = 1 _(Max 100000)_ |
 
-Retourne une liste de d'identifiant au format `TYPE_ban_id`.
-*Note : Les Identifiants retournés sont disponible au moment de la requête mais ne sont pas réservé. Cependant, l'usage de l'algorithme UUID-V4 pour produire ces identifiants suffit à assurer un risque de collision quasi-nul.*
+Retourne une liste de d'identifiants au format `TYPE_ban_id`.
+*Note : Les Identifiants retournés sont disponibles au moment de la requête mais ne sont pas réservés. Cependant, l'usage de l'algorithme UUID-V4 pour produire ces identifiants suffit à assurer un risque de collision quasi-nul.*
 
 ###  Route API de l'adresse : `/address`
 
@@ -110,7 +110,7 @@ Extrait une Adresse.
 |:---|:---|:---|
 | **addressID** | TYPE_ban_id_address | Required |
 
-- Réponse : Renvois un objet adresse au format _TYPE\_json\_address_.
+- Réponse : Renvoie un objet adresse au format _TYPE\_json\_address_.
 
 > #### POST : `/address/get` (DRAFT - Implémentation a l'étude)
 > 
@@ -122,7 +122,7 @@ Extrait une Adresse.
 >  |:---|:---|:---|
 >   | **ids** |ARR(TYPE_ban_id_address) | Required |
 > 
-> - Réponse : Renvois un tableau d'objet adresses au format _TYPE\_json\_address_ dans l'ordre des IDs fournis en entrée.
+> - Réponse : Renvoie un tableau d'objet adresses au format _TYPE\_json\_address_ dans l'ordre des IDs fournis en entrée.
 
 #### POST : `/address`
 
@@ -184,7 +184,7 @@ Suppression asynchrone d'un ensemble d'Adresses.
 
 ⚠ _Identification requise_
 
-Extraction d'un rapport d'adresse à créer, modifier, supprimer à partir d'une liste d'adresse.
+Extraction d'un rapport d'adresse à créer, modifier, supprimer à partir d'une liste d'adresses.
 
 - Paramètres attendus :
 
@@ -205,7 +205,7 @@ Extrait un Toponyme Commun
 |:---|:---|:---|
 | **commonToponymID** | TYPE_ban_id_common_toponym | Required |
 
-- Réponse : Renvois un objet `CommonToponym` au format _TYPE\_json\_ban\_common\_toponym_.
+- Réponse : Renvoie un objet `CommonToponym` au format _TYPE\_json\_ban\_common\_toponym_.
 
 #### POST: `/common-toponym`
 
@@ -267,7 +267,7 @@ Suppression asynchrone d'un ensemble de Toponymes Communs.
 
 ⚠ _Identification requise_
 
-Extraction d'un rapport d'adresse à créer, modifier, supprimer à partir d'une liste d'adresse.
+Extraction d'un rapport d'adresses à créer, modifier, supprimer à partir d'une liste d'adresse.
 
 | Attribut | type | Commentaire | 
 |:---|:---|:---| 
@@ -341,4 +341,4 @@ Extrait l'état d'une demande asynchrone.
 |:---|:---|:---|
 | **idJob** | TYPE_ban_status_id | Required |
 
-- Réponse : Renvois un objet représentant l'état d'une demande asynchrone au format _TYPE\_status\_report_.
+- Réponse : Renvoie un objet représentant l'état d'une demande asynchrone au format _TYPE\_status\_report_.
