@@ -2,6 +2,39 @@
 
 ## _Documentation technique_
 
+### Vue rapide des routes disponibles
+
+Les routes sont accessibles avec la même url de base https://plateforme.adresse.data.gouv.fr/api
+
+#### /ban-id
+- GET /ban-id
+
+#### /address
+- GET /address/{addressID}
+- POST /address/get (DRAFT - Implémentation a l'étude)
+- POST /address (token needed)
+- PUT /address (token needed)
+- DELETE /address/{addressID} (token needed)
+- POST /address/delete (token needed)
+- POST /address/delta-report
+
+#### /common-toponym
+- GET /common-toponym/{commonToponymID} 
+- POST /common-toponym (token needed)
+- PUT /common-toponym (token needed)
+- DELETE /common-toponym/{commonToponymID} (token needed)
+- POST /common-toponym/delete (token needed)
+- POST /common-toponym/delta-report
+
+#### /district
+- GET /district/{districtID} 
+- POST /district (token needed)
+- PUT /district (token needed)
+- DELETE /district/{districtID} (token needed)
+
+#### /job-status
+- GET /job-status/{idJob}
+
 ### Définition des types génériques
 
 En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans cette documentation des TYPEs plus atypiques ou spécifiques à l'API :
@@ -47,6 +80,53 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
 }
 ```
 
+```javascript
+// TYPE_json_ban_address :
+{
+    "date": "2023-05-05T12:56:40.644Z",
+    "status": "success",
+    "response": {
+        "id": "00000000-0000-4fff-9fff-00000000000a",
+        "mainCommonToponymID": '00000000-0000-4fff-9fff-00000000001a',
+        "secondaryCommonToponymIDs": ["00000000-0000-4fff-9fff-00000000002a"],
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "number": 1,
+        "positions": [{
+            "type": "entrance",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [1.23, 2.34]
+          }
+        }],
+        "updateDate": "2023-04-12"
+    }
+}
+```
+
+
+```javascript
+// TYPE_json_ban_common_toponym :
+{
+    "date": "2023-05-05T12:58:33.871Z",
+    "status": "success",
+    "response": {
+        "id": "00000000-0000-4fff-9fff-00000000001a",
+        "districtID": "00000000-0000-4fff-9fff-00000000003a",
+        "labels": [{
+            "isoCode": "fra",
+            "value": "Rue de la baleine"
+        }],
+        "type": {"value": "voie"},
+        "geometry": {
+            "type": "Point",
+            "coordinates": [1.2345, 2.3456]
+        },
+        "updateDate": "2023-04-24"
+    }
+}
+```
+
+
 ### Authentification
 
 Dans certains cas, l'appel à une route spécifique de l'API peut nécessiter l'usage d'un token d'identification. Ce besoin est alors indiqué dans la documentation pour chacune des routes concernées.
@@ -67,6 +147,8 @@ Les réponses de l'API sont de type JSON. Le Header Content-Type dispose de la v
   response ?: VALUE_API_RESPONSE
  }
 ```
+
+
 
 La valeur _VALUE\_API\_RESPONSE_ correspond au contenu de la réponse, tel qu'indiqué ci-dessous, dans la documentation de chaque API.
 
