@@ -77,7 +77,6 @@ En plus des TYPEs habituels (STR, INT, ARR(), JSON) vous pouvez rencontrer dans 
             "isoCode": "fra",
             "value": "Rue de la baleine"
         }],
-        "type": {"value": "voie"},
         "geometry": {
             "type": "Point",
             "coordinates": [1.2345, 2.3456]
