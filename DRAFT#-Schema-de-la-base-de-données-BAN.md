@@ -62,6 +62,7 @@ erDiagram
         districtID string(BanID-District)
         mainCommonToponymID string(BanID-CommonToponym)
         secondaryCommonToponymIDs arrayOf(string(BanID-CommonToponym))
+        labels arrayOf(TYPE__labelSchema)
         number number
         suffix string
         positions arrayOf(TYPE__positionSchema)
