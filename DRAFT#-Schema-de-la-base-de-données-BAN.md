@@ -94,15 +94,33 @@ erDiagram
 ```
 
 <details>
+<summary>Description des champs des entités de lieux <b>District</b></summary>
+
+* __id__ : (___Obligatoire___) Identifiant unique d'entité administrative (Commune ou arrondissement) au sein de la BAN.
+* __labels__ : Liste multilingue de dénominations littérales de l'entité administrative.  
+
+  _Quelques exemples_ : 
+  * __`[{isoCode: 'fra', value: 'Versailles'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
+  * __`[{isoCode: 'fra', value: 'Bayonne'}, {isoCode: 'eus', value: 'Baiona'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
+
+  ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
+  ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs district._
+
+* __meta__ : Données additionnelles au format JSON.
+* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
+
+</details>
+
+<details>
 <summary>Description des champs des entités de lieux <b>CommonToponym</b></summary>
 
-* __id__ : (___Obligatoire___) Identifiant unique du toponyme au sein de la BAN.
+* __id__ : (___Obligatoire___) Identifiant unique de toponyme au sein de la BAN.
 * __districtID__ : (___Obligatoire___) Identifiant unique de l'entité administrative (Commune ou arrondissement) sur laquelle se trouve le toponyme.
 * __labels__ : Liste multilingue de dénominations littérales du toponyme.  
 
   _Quelques exemples_ : 
-  * __`[{isoCode: 'fra', value: 'place d'Armes'}]`__ pour _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
-  * __`[{isoCode: 'fra', value: 'avenue Maréchal Leclerc'}, {isoCode: 'eus', value: 'Leclerc Marexalaren etorbidea'}]`__ pour _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
+  * __`[{isoCode: 'fra', value: 'place d'Armes'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
+  * __`[{isoCode: 'fra', value: 'avenue Maréchal Leclerc'}, {isoCode: 'eus', value: 'Leclerc Marexalaren etorbidea'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
 
   ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
   ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs toponymes._
