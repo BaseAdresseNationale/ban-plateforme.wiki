@@ -94,6 +94,26 @@ erDiagram
 ```
 
 <details>
+<summary>Description des champs des entités de lieux <b>CommonToponym</b></summary>
+
+* __id__ : (___Obligatoire___) Identifiant unique du toponyme au sein de la BAN.
+* __districtID__ : (___Obligatoire___) Identifiant unique de l'entité administrative (Commune ou arrondissement) sur laquelle se trouve le toponyme.
+* __labels__ : Liste multilingue de dénominations littérales du toponyme.  
+
+  _Quelques exemples_ : 
+  * __`[{isoCode: 'fra', value: 'place d'Armes'}]`__ pour _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
+  * __`[{isoCode: 'fra', value: 'avenue Maréchal Leclerc'}, {isoCode: 'eus', value: 'Leclerc Marexalaren etorbidea'}]`__ pour _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
+
+  ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
+  ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs toponymes._
+
+* __geometry__ : Position du toponyme.
+* __meta__ : Données additionnelles au format JSON.
+* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
+
+</details>
+
+<details>
 <summary>Description des champs des entités de lieux <b>Address</b></summary>
 
 * __id__ : (___Obligatoire___) Identifiant unique de l'adresse au sein de la BAN.
@@ -103,11 +123,12 @@ erDiagram
 * __labels__ : Dénomination alternative de l'adresse, généralement reconnue comme un lieu-dit unique à une adresse.  
 
   _Quelques exemples_ : 
-  * __'Château du Clos Lucé'__ pour l'adresse _'Château du Clos Lucé, 2 rue du Clos Lucé, 37400 Amboise'_,
-  * __'Château de Versailles'__ pour _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
-  * __'La Ferme Du Buisson'__ pour _'La Ferme Du Buisson, allée de la Ferme, 77186 Noisiel'_  
+  * __`[{isoCode: 'fra', value: 'Château du Clos Lucé'}]`__ pour l'adresse _'Château du Clos Lucé, 2 rue du Clos Lucé, 37400 Amboise'_,
+  * __`[{isoCode: 'fra', value: 'Château de Versailles'}]`__ pour _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
+  * __`[{isoCode: 'fra', value: 'La Ferme Du Buisson'}]`__ pour _'La Ferme Du Buisson, allée de la Ferme, 77186 Noisiel'_  
 
-  ___Note__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs adresses._
+  ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
+  ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs adresses._
 * __number__ : Numéro de l'adresse, utilisé dans le littéral. (Exemple : _'2'_ pour l'adresse _'Château du Clos Lucé, 2 Rue du Clos Lucé, 37400 Amboise'_)
 * __suffix__ : Suffixe du numéro de l'adresse, utilisé dans le littéral. (Exemple : __'bis'__ pour l'adresse __'1 bis Rue de la Malonnière, 37400 Amboise'__)
 * __positions__ : (___Obligatoire___) Liste des positions de l'adresse. La première position fournie est considérée comme adresse par défaut. Cette première position sera fournie aux systèmes ne réclamant qu'une unique position sans préciser le type ou si le type demandé n'est pas présent (cas de nombreux GPS ou système de cartographie).
