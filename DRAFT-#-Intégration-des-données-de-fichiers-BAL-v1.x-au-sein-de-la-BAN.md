@@ -148,11 +148,15 @@ En raison de la gestion Multiposition des objets de type `Address`, dans le cas 
 
 ***DRAFT : Exemple a venir***
 
+### Dates de mise à jour incohérentes
+Les dates de mise à jours fournis au sein de la Ban sont uniques pour chaque objet de '_lieu_' (et non par position).
+Du fait de la gestion Multiposition des objets de type `Address` au sein d’un fichier BAL, deux lignes de positions d’une même adresse pourraient fournir des dates de mise à jour différentes. 
+En raison du traitement des données par ordre descendant, chaque ligne de position d'adresse mettra à jour les données d’adresses déjà traitées. En conclusion, pour chaque adresse, seule la dernière date de mise à jour indiquée dans le fichier BAL sera conservée. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL.
+
 ### `Toponym` homographes
 Généralement rencontré lors de fusions de communes, un `toponym` homographe s’illustre par la présence,  dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL v1.x) ou `toponyme_principal` (format BAL v2.x) ciblant des lieux différents, mais à l’orthographe semblable, au sein d’une même commune.
 
-#### Dans le cas d’absence d’identifiant BanID :
-  
+#### Dans le cas d’absence d’identifiant BanID : 
 La digestion des données aboutirait sur la constitution d’un unique `Toponym`, sur la base de l’orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL (en modifiant la valeur de l’attribue, pour distinguer chaque toponyme).
 
 ***DRAFT : Exemple a venir***
@@ -165,8 +169,7 @@ La présence d’identifiant 'BanID toponym' distinct permettra au système d’
 ### `Toponym` hétérographes
 Un `toponyme` hétérographe s’illustre par la présence, dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL 1.x) ou `toponyme_principal` (format BAL 2.x) ciblant un même lieu, mais selon différentes orthographes, au sein d’une même commune.
 
-#### Dans le cas d’absence d’identifiant BanID :
-  
+#### Dans le cas d’absence d’identifiant BanID : 
 La digestion des données aboutirait sur la constitution de plusieurs toponymes, chacun correspondant à une orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL.
 
 ***DRAFT : Exemple a venir***
