@@ -141,7 +141,8 @@ Si ces données sont issues d’un fichier BAL, que le fournisseur de données d
 Pour autant, un fichier BAL est un fichier CSV respectant un format déterminé et distribuant ses informations sous forme de lignes. Chacune de ces lignes représente une position d’adresse ou de voie et autre lieu-dit sans adresse d’une entité administrative (une commune ou un arrondissement). 
 Ce mode de diffusion nécessite la duplication d’un certain nombre d’informations (numéro d’adresse, nom des voies, etc.) qui peuvent alors présenter des incohérences ou ambiguïtés ayant une influence lors de la digestion des données. De plus, la digestion de ces incohérences se comportera différemment en fonction de la présence ou non d’identifiants BanID.
 
-_Note : Il revient au fournisseur de donnée de fournir des informations fiables et de qualités._
+> ### Note : 
+> Il revient au fournisseur de donnée de fournir des informations fiables et de qualités._
 
 ### Doublon de position d’adresse
 En raison de la gestion Multiposition des objets de type `Address`, dans le cas où, au sein d’un fichier BAL, deux lignes de positions d’une même adresse indiqueraient les mêmes positions, alors cette position serait enregistrée comme toutes les autres avant elle (et sera donc stockée en doublon). Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL. 
@@ -153,7 +154,10 @@ Les dates de mise à jours fournis au sein de la Ban sont uniques pour chaque ob
 Du fait de la gestion Multiposition des objets de type `Address` au sein d’un fichier BAL, deux lignes de positions d’une même adresse pourraient fournir des dates de mise à jour différentes. 
 En raison du traitement des données par ordre descendant, chaque ligne de position d'adresse mettra à jour les données d’adresses déjà traitées. En conclusion, pour chaque adresse, seule la dernière date de mise à jour indiquée dans le fichier BAL sera conservée. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL.
 
-_Note : On distingue la date de mise à jour fournie par le fichier BAL (dont il est ici question), correspondant à la date de mise à jour au sein du `district`, de la date de mise à jour au sein de la Base De Données BAN._
+> ### Note : 
+> On distingue la date de mise à jour fournie par le fichier BAL (dont il est ici question) de la date de mise à jour au sein de la Base De Données BAN.
+> La première (issue du fichier BAL) qui correspond à la date de mise à jour du lieu (toponyme ou adresse) administré et fourni par le `district` et stocké (comme les autres données du fichier) au sein de la BAN. 
+> La seconde (produite directement par la BAN) correspond à la date de mise à jour au sein de la Base De Données BAN. Bien qu'étant également disponible, elle est générée automatiquement lors de l'enregistrement en Base De Données et ne relève pas de la responsabilité du producteur de la donnée.
 
 ### `Toponym` homographes
 Généralement rencontré lors de fusions de communes, un `toponym` homographe s’illustre par la présence,  dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL v1.x) ou `toponyme_principal` (format BAL v2.x) ciblant des lieux différents, mais à l’orthographe semblable, au sein d’une même commune.
