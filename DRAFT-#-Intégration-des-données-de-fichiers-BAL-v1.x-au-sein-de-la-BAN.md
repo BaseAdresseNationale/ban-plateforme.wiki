@@ -142,7 +142,7 @@ Pour autant, un fichier BAL est un fichier CSV respectant un format déterminé 
 Ce mode de diffusion nécessite la duplication d’un certain nombre d’informations (numéro d’adresse, nom des voies, etc.) qui peuvent alors présenter des incohérences ou ambiguïtés ayant une influence lors de la digestion des données. De plus, la digestion de ces incohérences se comportera différemment en fonction de la présence ou non d’identifiants BanID.
 
 > ### Note : 
-> Il revient au fournisseur de donnée de fournir des informations fiables et de qualités._
+> Il revient au fournisseur de donnée de fournir des informations fiables et de qualités.
 
 ### Doublon de position d’adresse
 En raison de la gestion Multiposition des objets de type `Address`, dans le cas où, au sein d’un fichier BAL, deux lignes de positions d’une même adresse indiqueraient les mêmes positions, alors cette position serait enregistrée comme toutes les autres avant elle (et sera donc stockée en doublon). Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL. 
