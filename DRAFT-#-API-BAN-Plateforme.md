@@ -31,6 +31,7 @@ Les routes sont accessibles avec la même url de base https://plateforme.adresse
 - POST /district (token needed)
 - PUT /district (token needed)
 - DELETE /district/{districtID} (token needed)
+- GET /district/cog/{codeInsee}
 
 #### /job-status
 - GET /job-status/{idJob}
@@ -430,6 +431,17 @@ Suppression d'une Division Administrative.
 
 - Réponse : Envoie un rapport d'état au format _TYPE\_status\_report_.
 
+#### GET: `/district/cog/{codeInsee}`
+Permet de récupérer l'uuid V4 de la commune.
+
+- Paramètre attendu :
+
+| Attribut | type | Commentaire |
+|:---|:---|:---|
+| **codeInsee** | INT | Required |
+
+- Réponse : Envoie les informations du district pour le code INSEE fourni, dont l'uuid v4.
+
 ###  Route API des état de demandes asynchrones : `/job-status`
 
 #### GET: `/job-status/{idJob}`
@@ -443,3 +455,4 @@ Extrait l'état d'une demande asynchrone.
 | **idJob** | TYPE_ban_status_id | Required |
 
 - Réponse : Renvoie un objet représentant l'état d'une demande asynchrone au format _TYPE\_status\_report_.
+
