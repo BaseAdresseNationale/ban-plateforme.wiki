@@ -23,6 +23,9 @@ Ces entités rassemblent, l’ensemble des lieux et données constituant une adr
 Parmi les différentes méthodes d’alimentation de la BAN, l’une d’elles permet l’usage de fichiers BAL.
   
 Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité. 
+
+> ### Note :  
+> [Spécification du format BAL 1.4](https://aitf-sig-topo.github.io/voies-adresses/files/AITF_SIG_Topo_Format_Base_Adresse_Locale_v1.4.pdf)
  
 L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.
 
