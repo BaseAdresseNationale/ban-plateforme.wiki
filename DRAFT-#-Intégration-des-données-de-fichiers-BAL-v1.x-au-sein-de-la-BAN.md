@@ -163,7 +163,7 @@ En raison du traitement des données par ordre descendant, chaque ligne de posit
 > La seconde (produite directement par la BAN) correspond à la date de mise à jour au sein de la Base De Données BAN. Bien qu'étant également disponible, elle est générée automatiquement lors de l'enregistrement en Base De Données et ne relève pas de la responsabilité du producteur de la donnée.
 
 ### `Toponym` homographes
-Généralement rencontré lors de fusions de communes, un `toponym` homographe s’illustre par la présence,  dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL v1.x) ou `toponyme_principal` (format BAL v2.x) ciblant des lieux différents, mais à l’orthographe semblable, au sein d’une même commune.
+Généralement rencontré lors de fusions de communes, un `toponym` homographe s’illustre par la présence,  dans un fichier BAL, de plusieurs lieux `Address` aux attributs `voie_nom` (format BAL v1.x) ciblant des lieux différents, mais à l’orthographe semblable, au sein d’une même commune.
 
 #### Dans le cas d’absence d’identifiant BanID : 
 La digestion des données aboutirait sur la constitution d’un unique `Toponym`, sur la base de l’orthographe présente dans le fichier BAL. Il reviendra alors au fournisseur de données de corriger les informations de son fichier BAL (en modifiant la valeur de l’attribue, pour distinguer chaque toponyme).
