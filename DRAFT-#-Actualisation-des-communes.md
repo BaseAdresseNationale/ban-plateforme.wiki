@@ -1,19 +1,19 @@
 La reference est le COG de l’INSEE  
 https://www.insee.fr/fr/information/2560452
 
-Process actuel d’actualisation de la BAN sur les évolutions des communes : : 
+# Process actuel d’actualisation de la BAN sur les évolutions des communes : 
 publication annuelle du COG par l’INSEE en fev mars. 
 
 De nombreux prérequis et dépendances à d’autres fichiers pour que les différents services soient cohérents : 
 https://github.com/BaseAdresseNationale/ban-bal/issues/37
 
-Données externes :
+## Données externes :
 -	Actualisation du découpage administratif et des contours administratifs par Etalab
 -	Mise à jour de l’API Geo (Etalab)
 -	Mise à jour des contours de communes OSM (fonds carto)
 -	 puis mise à jour des tuiles vectorielles (Etalab) avec le nouveau découpage administratif
 
-BAL
+## BAL
 Actualisation sur le COG annuel de : 
 -	L’annuaire du service public (coordonnées des mairies)
 -	Validateur BAL
@@ -23,7 +23,7 @@ Actualisation sur le COG annuel de :
 Nécessite coordination entre les ex-communes concernées pour définir la nouvelle organisation de gestion de l’adresse. Accompagnement par l’ANCT.  
 Lorsque les BAL sont fusionnées --> etape Actualisation BAN Plateforme 
 
-BAN
+## BAN
 -	Mise à jour des librairies qui s’appuient sur les découpages administratifs
 o	Codes postaux
 o	Adresses ftth (pour l’assemblage)
@@ -37,7 +37,8 @@ Amélioration :voir la façon de les mettre à disposition :
 •	dans l'explorateur  : prévoir un moyen de remonter l'info ancienne commune dans le libellé (done)
 •	dans l'API Adresse utile de pouvoir rechercher sur le nom de l'ancienne commune
 
-Sont récupérées en communes anciennes uniquement les communes Déléguées identifiées comme telle dans le COG. (pas les communes associées, à faire évoluer) 
+Sont récupérées en communes anciennes uniquement les communes Déléguées identifiées comme telle dans le COG. 
+(manque les communes associées, à faire évoluer) 
 
 •	La ban-plateforme gère elle-même les fusions de commune.
 •	La ban-plateforme ne gère pas les scission de commune.
