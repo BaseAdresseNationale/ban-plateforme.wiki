@@ -20,15 +20,16 @@ Actualisation sur le COG annuel de :
 -	API-dépôt
 -	Mes Adresses
 -	Moissonneur BAL
+
 Nécessite coordination entre les ex-communes concernées pour définir la nouvelle organisation de gestion de l’adresse. Accompagnement par l’ANCT.  
-Lorsque les BAL sont fusionnées --> etape Actualisation BAN Plateforme 
+Lorsque les BAL sont fusionnées --> étape Actualisation BAN Plateforme pour les accueillir 
 
 ## BAN
 -	Mise à jour des librairies qui s’appuient sur les découpages administratifs
-o	Codes postaux
-o	Adresses ftth (pour l’assemblage)
-o	Adresses cadastre (pour l’assemblage)
-o	Fantoir
+* Codes postaux
+* Adresses ftth (pour l’assemblage)
+* Adresses cadastre (pour l’assemblage)
+* Fantoir
 -	Actualisation des liens qui récupèrent ces dépendances
 
 Les champs "Ancienne_commune_nom" et ancienne_commune_INSEE" sont remplis automatiquement lors de l'intégration du COG à partir des positions des adresses de l’ancienne commune. Ces champs ne sont pour l'instant pas mis à disposition des utilisateurs.
