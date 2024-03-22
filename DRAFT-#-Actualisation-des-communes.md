@@ -1,7 +1,7 @@
 La reference est le COG de l’INSEE  
 https://www.insee.fr/fr/information/2560452
 
-# Process actuel d’actualisation de la BAN sur les évolutions des communes : 
+# Process actuel (COG2023) d’actualisation de la BAN sur les évolutions des communes : 
 publication annuelle du COG par l’INSEE en fev mars. 
 
 De nombreux prérequis et dépendances à d’autres fichiers pour que les différents services soient cohérents : 
