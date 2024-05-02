@@ -1,6 +1,6 @@
 # Intégration des `BanID`
 
-Chaque objet de lieu présent dans la Base Adresse Nationale (BAN) (`District`, `CommonToponym` ou `Address` - voir [Le Schéma de la Base Adresse Local (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN)) peut disposer d'un identifiant. Cet identifiant est pérenne dans le temps. Une fois attribué, il n'est pas modifié, quelles que soient les évolutions de l'objet qu'il identifie.
+Chaque objet de lieu présent dans la Base Adresse Nationale (BAN) (`District`, `CommonToponym` ou `Address` - voir [Le Schéma de la Base Adresse Locale (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN)) peut disposer d'un identifiant. Cet identifiant est pérenne dans le temps. Une fois attribué, il n'est pas modifié, quelles que soient les évolutions de l'objet qu'il identifie.
 
 **L'ensemble des identifiants de la BAN sont appelés `BanID`.**
 
@@ -60,7 +60,7 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 > |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |route des Prodiges|Cocorico|
 > |UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |chemin de l'Arbre Mojo|Cocorico|
 
-Pour en savoir plus sur les attribue disponibles [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
+Pour en savoir plus sur les attributs disponibles [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
 
 ### Fourniture d'identifiants par le biais de fichiers BAL 1.3
 Afin de communiquer les identifiants BanID, le format BAL 1.3 dispose de l'attribue `UID_ADRESSE`.
