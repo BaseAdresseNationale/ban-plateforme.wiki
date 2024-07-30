@@ -1,3 +1,5 @@
+_A actualiser après stabilisation du schema de données_
+
 # Représentation des données au sein de la Base Adresse Nationale
 
 ## Structure de données au sein de la BAN
