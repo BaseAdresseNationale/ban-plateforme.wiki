@@ -1,7 +1,7 @@
 # Format BAN & Différentiel BAN
 
 
-### Prérequis
+### Pré-requis
 
 #### Public cible :
 Cette documentation s'adresse à un public ayant un niveau de compétence technique avancé dans les domaines suivants : programmation logicielle, utilisation d'API et manipulation de données au format JSON.
