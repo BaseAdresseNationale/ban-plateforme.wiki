@@ -53,7 +53,7 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 - _BanID de District_ via `ID_BAN_COMMUNE`
 
 ### Exemples :  
-> _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
+> _Afin de simplifier la lisibilité, seuls certains attributs du format BAL sont indiqués_
 > |ID_BAN_COMMUNE|ID_BAN_TOPONYME|ID_BAN_ADRESSE|NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
 > |          ---:|           ---:|          ---:|  ---:|:---   |:---    |:---       |
 > |UUIDv4-0001   |UUIDv4-0002    |UUIDv4-0004   |2     |Bis    |route des Prodiges|Cocorico|
