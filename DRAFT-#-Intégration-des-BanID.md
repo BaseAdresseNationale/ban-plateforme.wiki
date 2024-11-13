@@ -63,19 +63,19 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 Pour en savoir plus sur les attributs disponibles [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
 
 ### Fourniture d'identifiants par le biais de fichiers BAL 1.3
-Afin de communiquer les identifiants BanID, le format BAL 1.3 dispose de l'attribue `UID_ADRESSE`.
-Cet attribue unique devant, à lui seul, porter l'ensemble des BanID constituant les Adresses et Toponymes, un assemblage par préfix permettra de distinguer les différents types de BanID.
+Afin de communiquer les identifiants BanID, qui sont intégrés dans la spécification BAL à partir de la version 1.4, le format BAL 1.3 dispose de l'attribut `UID_ADRESSE`.
+Cet attribut unique devant, à lui seul, porter l'ensemble des BanID constituant les Adresses et Toponymes, un assemblage par préfixes permettra de distinguer les différents types de BanID.
 - Prefix des _BanID de District_ : `@c:`
 - Prefix des _BanID de Toponym_ : `@v:`
 - Prefix des _BanID d'Address_ : `@a:`
 
-Les identifiants préfixés et séparés par des espaces, sont insérés, sans contrainte de trie, en tant qu'unique valeur de l'attribue `UID_ADRESSE`.
+Les identifiants préfixés et séparés par des espaces, sont insérés, sans contrainte de tri, en tant qu'unique valeur de l'attribut `UID_ADRESSE`.
 
 ### Exemples :  
-> _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
+> _Afin de simplifier la lisibilité, seuls certains attributs du format BAL sont indiqués_
 > |UID_ADRESSE                                    |NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
 > |:---                                           |  ---:|:---   |:---    |:---       |
-> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |2     |Bis    |route des Prodiges|Cocorico|
-> |@c:UUIDv4-0003 @v:UUIDv4-0002 @a:UUIDv4-0001   |4     |       |route des Prodiges|Cocorico|
-> |@c:UUIDv4-0003 @v:UUIDv4-0004                  |99999 |       |chemin de l'Arbre Mojo|Cocorico|
+> |@c:UUIDv4-0001 @v:UUIDv4-0002 @a:UUIDv4-0004   |2     |Bis    |route des Prodiges|Cocorico|
+> |@c:UUIDv4-0001 @v:UUIDv4-0002 @a:UUIDv4-0005   |4     |       |route des Prodiges|Cocorico|
+> |@c:UUIDv4-0001 @v:UUIDv4-0003                  |99999 |       |chemin de l'Arbre Mojo|Cocorico|
 
