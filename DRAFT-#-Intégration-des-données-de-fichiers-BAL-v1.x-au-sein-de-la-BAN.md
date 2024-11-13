@@ -15,7 +15,7 @@ De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disp
 Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
 
 > ### Note :  
-> * voir [Le Schéma de la Base Adresse Local (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN).  
+> * voir [Le Schéma de la Base Adresse Locale (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN).  
 > * Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’
 
 
@@ -29,16 +29,16 @@ Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. U
  
 L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.
 
-Au sein d’un fichier BAL, le fournisseur de données à la possibilité de fournir des identifiants (appelé identifiants BanID) spécifiques à chaque lieu constituant l’adresse. La présence de ces identifiants permet la gestion du cycle de vie des adresses et autres lieux présent dans la BAN.  
-À l’inverse, en cas d’absence d’identifiant BanID, les lieux seront directement exposés aux usagés, sans aucun support du cycle de vie.  
+Au sein d’un fichier BAL, le fournisseur de données à la possibilité de fournir des identifiants (appelé identifiants BanID) spécifiques à chaque lieu constituant l’adresse. La présence de ces identifiants permet la gestion du cycle de vie des adresses et autres lieux présents dans la BAN.  
+À l’inverse, en cas d’absence d’identifiant BanID, les lieux seront mis à disposition des usages sans aucun support du cycle de vie.  
 
 > ### Note : 
-> La gestion du cycle de vie permet d’assurer le suivi d’un lieu et donc d’une adresse, dans le temps, sans influence des évolutions administratives, comme la modification de son toponyme principale ou son rattachement à une nouvelle commune.
+> La gestion du cycle de vie permet d’assurer le suivi d’un lieu et donc d’une adresse, dans le temps, sans influence des évolutions administratives, comme la modification de son toponyme principal ou son rattachement à une nouvelle commune.
 
 ***DRAFT : Etude en cours sur la possibilité d'utiliser des fichier hybride (lieu avec et sans banID au sein d'un même fichier BAL)***
 
 Le fournisseur de données portant la responsabilité des informations qu’il fournit, la BAN n’a pas vocation à les adapter/modifier/corriger. En ce sens, elle ne modifie jamais les informations issues d’un fichier BAL. 
-Pour autant, le format BAL étant particulièrement permissif, certaines incohérences (volontaire ou non) peuvent apparaitre au sein des données fournies à la BAN.
+Pour autant, le format BAL étant particulièrement permissif, certaines incohérences (volontaires ou non) peuvent apparaitre au sein des données fournies à la BAN.
 
 **La suite de ce document a pour objectif d’expliquer le comportement adopté par la BAN lors de la digestion des données d’un fichier BAL.**
 
