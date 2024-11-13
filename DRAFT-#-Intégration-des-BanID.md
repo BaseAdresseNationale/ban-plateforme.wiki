@@ -56,9 +56,9 @@ Les identifiants BanID seront fournis par l'usage des attributs suivant :
 > _Afin de simplifier la lisibilité, seul certain attribut du format BAL sont indiqué_
 > |ID_BAN_COMMUNE|ID_BAN_TOPONYME|ID_BAN_ADRESSE|NUMERO|SUFFIXE|VOIE_NOM|COMMUNE_NOM|
 > |          ---:|           ---:|          ---:|  ---:|:---   |:---    |:---       |
-> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |2     |Bis    |route des Prodiges|Cocorico|
-> |UUIDv4-0003   |UUIDv4-0002    |UUIDv4-0001   |4     |       |route des Prodiges|Cocorico|
-> |UUIDv4-0003   |UUIDv4-0004    |              |99999 |       |chemin de l'Arbre Mojo|Cocorico|
+> |UUIDv4-0001   |UUIDv4-0002    |UUIDv4-0004   |2     |Bis    |route des Prodiges|Cocorico|
+> |UUIDv4-0001   |UUIDv4-0002    |UUIDv4-0005   |4     |       |route des Prodiges|Cocorico|
+> |UUIDv4-0001   |UUIDv4-0003    |              |99999 |       |chemin de l'Arbre Mojo|Cocorico|
 
 Pour en savoir plus sur les attributs disponibles [consultez les spécifications du format BAL 1.4 ***brouillon***](https://docs.google.com/document/d/1a4dLn8SSm8MhuyR-9LC59xgvIqYpCGIspVXWiOBvmRk/)
 
