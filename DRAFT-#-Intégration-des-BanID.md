@@ -26,20 +26,20 @@ Les BanID seront également utilisés pour indiquer un lien de dépendance entre
 
 ### Exemples : 
 > - Un objet `District`(une commune ou un arrondissement) : commune de _Cocorico_
->   - disposera d'un _BanID de District_ `UUIDv4-0003`
+>   - disposera d'un _BanID de District_ `UUIDv4-0001`
 > 
 > - Un objet `Toponym` (une voie ou un lieu-dit) : voie _route des Prodiges, Cocorico_
 >   - disposera d'un _BanID de Toponym_ `UUIDv4-0002`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0001`
 > 
 > - Un objet `Toponym` (une voie ou un lieu-dit) : voie sans adresse _chemin de l'Arbre Mojo, Cocorico_
->   - disposera d'un _BanID de Toponym_ `UUIDv4-0004`
+>   - disposera d'un _BanID de Toponym_ `UUIDv4-0003`
 >   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0001`
 > 
 > - Un objet `Address` (une adresse) : _2bis route des Prodiges_
->   - disposera d'un _BanID d'Address_ `UUIDv4-0001`
+>   - disposera d'un _BanID d'Address_ `UUIDv4-0004`
 >   - contiendra une liaison vers un `Toponym` via un _BanID de Toponym_ `UUIDv4-0002`
->   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0003`
+>   - contiendra une liaison vers un `District` via un _BanID de District_ `UUIDv4-0001`
 
 ## Fourniture des `BanID`
 Les BanID sont directement fournis par le Fournisseur de données, qui s'assure de leur maintenance.
