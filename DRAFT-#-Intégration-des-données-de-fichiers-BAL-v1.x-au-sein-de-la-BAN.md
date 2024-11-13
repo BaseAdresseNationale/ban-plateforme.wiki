@@ -1,26 +1,13 @@
 
 # Intégration des données de fichiers BAL au sein de la BAN
 
-## Structure de données au sein de la BAN
-La Base Adresses Nationale (BAN) est une Base de données qui stocke différents objets.
-Tous ces objets sont des objets de '_lieux_' (Emplacement identifiable et positionnable sur une surface géographique).
-Les objets de lieux sont de différent type : 
-* Les `Toponym` (tout '_lieu_' possédant une dénomination propre) 
-* Les `Address` (les adresses elle-même, composées de plusieurs `toponyms` et autres informations), 
-
-De plus, les `Toponym` sont eux-mêmes séparés en plusieurs sous-groupes, disposant de leurs propres caractéristiques :
-* Les `CommonToponym` (ou '_Toponyme Commun_', à savoir, les voies, places, lieux-dits, ou autres toponymes du même ordre) 
-* Les `District` (correspondant aux entités administratives responsables des adresses, à savoir, les communes ou arrondissements). 
-
-Ces entités rassemblent, l’ensemble des lieux et données constituant une adresse.
-
 > ### Note :  
 > * voir [Le Schéma de la Base Adresse Locale (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN).  
 > * Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’
 
 
 ## Les fichiers BAL
-Parmi les différentes méthodes d’alimentation de la BAN, l’une d’elles permet l’usage de fichiers BAL.
+Les fichiers BAL sont la source d'alimentation primaire des adresses BAN. 
   
 Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité. 
 
@@ -49,7 +36,7 @@ Lors de l’intégration des données d’un fichier BAL au sein de la BAN, les 
     - Si elles sont présentes, l’ensemble des données préexistantes de l’entité administrative responsable (`District`) sont supprimées
     - L’ensemble des données du fichier BAL sont ajoutées à la BAN.
     - Aucun historique des données n’est conservé
-    - Absence de cycle de vie : Le suivie d’une adresse n’est pas garantie - pas de notion de mise à jour.
+    - Absence de cycle de vie : Le suivi d’une adresse ne peut pas être assuré - pas de notion de mise à jour, la nouvelle saisie écrase et remplace la précédente.
 - **Si les identifiants BanID sont fournis :**
     - Le système va identifier les ajouts, suppression et modification de données.
     - Les mises à jour sont effectuées de façon atomique (seules les opérations nécessaires sont effectuées) sous forme d’ajouts, suppressions ou modifications.
@@ -59,8 +46,8 @@ Lors de l’intégration des données d’un fichier BAL au sein de la BAN, les 
 ## Intégration des lieux dans la BAN et ordre des traitements.
 Lors de leur intégration, les données fournies par un fichier BAL ne sont pas réordonnées et sont traitées dans leur ordre de fourniture, soit dans un ordre descendant.  
 
-Il est conseillé de fournir les données, trié par commune ou arrondissement (si nécessaire) dans l’ordre suivant : 
-1. Toponymes communs. (Les voies et/ou lieux-dit sans adresses)
+Il est conseillé de fournir les données, triées par commune ou arrondissement (si nécessaire) dans l’ordre suivant : 
+1. Odonymes (voies et/ou lieux-dit) sans adresses
 2. Adresses, ordonnées par positions. 
 
 ### Influence du traitement par ordre descendant 
@@ -84,8 +71,8 @@ Le traitement par ordre descendant et la présence ou non d’identifiants BanID
 - Créer ou mettre à jour (après récupération dans la BAN) un objet `CommonToponym` identifié par son ‘BanID de toponyme principal’ indiqué sur la ligne en cours de lecture.
 - Si la ligne indique qu’il s’agit d’une position d’adresse (format BAL 2.x) ou bien qu’un numéro est présent et inférieur à 99999 (format BAL 1.x), créer ou mettre à jour (après récupération dans la BAN) un objet ‘Address’ identifiés par le ‘BanID d’adresse’ indiqué sur la ligne en cours de lecture.
 
-### Envoie des données digérées
-L'envoie des données de lieux vers la BAN est effectué après digestion et suit diverses étapes dans un ordre précis :
+### Envoi des données digérées
+L'envoi des données de lieux vers la BAN est effectué après digestion et suit diverses étapes dans un ordre précis :
 - Suppression, dans la BAN, de tous les objets de lieux non identifiés (sans BanID) et liés à ce `District`.
 - Ajout, dans la BAN, des nouveaux objets `CommonToponym` créés (avec ou sans BanID).
 - Modifications, dans la BAN, des objets `CommonToponym` (uniquement pour ceux avec BanID).
