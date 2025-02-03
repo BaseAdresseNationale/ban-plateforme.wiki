@@ -116,6 +116,7 @@ erDiagram
 
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
+* __config__ : Données de configuration de l'entité administrative
 
 </details>
 
