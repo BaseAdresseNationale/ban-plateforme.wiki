@@ -71,6 +71,8 @@ erDiagram
         certified boolean
         meta JSONB
         updateDate date
+        range_validity arrayOf(date)
+        isActive boolean
     }
 
     CommonToponym {
@@ -80,7 +82,8 @@ erDiagram
         geometry TYPE__geometrySchema
         meta JSONB
         updateDate date
-
+        range_validity arrayOf(date)
+        isActive boolean
     }
     CommonToponym 1--1 Address : main
     CommonToponym 1--0+ Address : secondarys
@@ -89,7 +92,10 @@ erDiagram
         id string(BanID-District) 
         labels arrayOf(TYPE__labelSchema)
         meta JSONB
+        config JSONB
         updateDate date
+        range_validity arrayOf(date)
+        isActive boolean
     }
     District 1--1 Address : manage
     District 1--1 CommonToponym : manage
