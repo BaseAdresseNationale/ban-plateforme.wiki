@@ -118,7 +118,7 @@ erDiagram
 * __config__ : Données de configuration de l'entité administrative.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
 * __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
-* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`). Attribue géré automatiquement par la base de données.
+* __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
 
@@ -140,7 +140,7 @@ erDiagram
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
 * __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
-* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`). Attribue géré automatiquement par la base de données.
+* __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
 
@@ -167,6 +167,6 @@ erDiagram
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
 * __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
-* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`). Attribue géré automatiquement par la base de données.
+* __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
