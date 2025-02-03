@@ -115,8 +115,9 @@ erDiagram
   ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs district._
 
 * __meta__ : Données additionnelles au format JSON.
-* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
-* __config__ : Données de configuration de l'entité administrative
+* __config__ : Données de configuration de l'entité administrative.
+* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
+
 
 </details>
 
@@ -136,7 +137,7 @@ erDiagram
 
 * __geometry__ : Position du toponyme.
 * __meta__ : Données additionnelles au format JSON.
-* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
+* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
 
 </details>
 
