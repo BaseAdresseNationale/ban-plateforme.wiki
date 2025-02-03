@@ -108,8 +108,8 @@ erDiagram
 * __labels__ : Liste multilingue de dénominations littérales de l'entité administrative.  
 
   _Quelques exemples_ : 
-  * __`[{isoCode: 'fra', value: 'Versailles'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
-  * __`[{isoCode: 'fra', value: 'Bayonne'}, {isoCode: 'eus', value: 'Baiona'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
+  * __`[{isoCode: 'fra', value: 'Versailles'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'._ 
+  * __`[{isoCode: 'fra', value: 'Bayonne'}, {isoCode: 'eus', value: 'Baiona'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'._  
 
   ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
   ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs district._
@@ -117,7 +117,8 @@ erDiagram
 * __meta__ : Données additionnelles au format JSON.
 * __config__ : Données de configuration de l'entité administrative.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
-
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`).
 
 </details>
 
@@ -129,8 +130,8 @@ erDiagram
 * __labels__ : Liste multilingue de dénominations littérales du toponyme.  
 
   _Quelques exemples_ : 
-  * __`[{isoCode: 'fra', value: 'place d'Armes'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'_ 
-  * __`[{isoCode: 'fra', value: 'avenue Maréchal Leclerc'}, {isoCode: 'eus', value: 'Leclerc Marexalaren etorbidea'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'_  
+  * __`[{isoCode: 'fra', value: 'place d'Armes'}]`__ utilisé sur l'adresse _'Château de Versailles, place d'Armes, 78000 Versailles'._ 
+  * __`[{isoCode: 'fra', value: 'avenue Maréchal Leclerc'}, {isoCode: 'eus', value: 'Leclerc Marexalaren etorbidea'}]`__ utilisé sur l'adresse _'1 avenue Maréchal Leclerc, 64100 Bayonne'._  
 
   ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
   ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs toponymes._
@@ -138,6 +139,8 @@ erDiagram
 * __geometry__ : Position du toponyme.
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`).
 
 </details>
 
@@ -157,11 +160,13 @@ erDiagram
 
   ___Note 1__: N'est mise à disposition qu'une unique valeur par la langue._  
   ___Note 2__: Bien que déconseillée, la BAN n'interdit pas l'usage d'une même dénomination sur plusieurs adresses._
-* __number__ : Numéro de l'adresse, utilisé dans le littéral. (Exemple : _'2'_ pour l'adresse _'Château du Clos Lucé, 2 Rue du Clos Lucé, 37400 Amboise'_)
-* __suffix__ : Suffixe du numéro de l'adresse, utilisé dans le littéral. (Exemple : __'bis'__ pour l'adresse __'1 bis Rue de la Malonnière, 37400 Amboise'__)
+* __number__ : Numéro de l'adresse, utilisé dans le littéral. (Exemple : _'2'_ pour l'adresse _'Château du Clos Lucé, 2 Rue du Clos Lucé, 37400 Amboise'_).
+* __suffix__ : Suffixe du numéro de l'adresse, utilisé dans le littéral. (Exemple : __'bis'__ pour l'adresse __'1 bis Rue de la Malonnière, 37400 Amboise'__).
 * __positions__ : (___Obligatoire___) Liste des positions de l'adresse. La première position fournie est considérée comme adresse par défaut. Cette première position sera fournie aux systèmes ne réclamant qu'une unique position sans préciser le type ou si le type demandé n'est pas présent (cas de nombreux GPS ou système de cartographie).
 * __certified__ : Si `vrai`, alors l'adresse est certifiée par l'entité administrative responsable de l'adresse (soit, le `district`).
 * __meta__ : Données additionnelles au format JSON.
-* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN)
+* __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __isActive__ : Attribut permettant de savoir si l'entité est actif (`vrai`) ou si elle a été supprimée (`faux`).
 
 </details>
