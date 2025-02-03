@@ -71,7 +71,7 @@ erDiagram
         certified boolean
         meta JSONB
         updateDate date
-        range_validity arrayOf(date)
+        range_validity range(date)
         isActive boolean
     }
 
@@ -82,7 +82,7 @@ erDiagram
         geometry TYPE__geometrySchema
         meta JSONB
         updateDate date
-        range_validity arrayOf(date)
+        range_validity range(date)
         isActive boolean
     }
     CommonToponym 1--1 Address : main
@@ -94,7 +94,7 @@ erDiagram
         meta JSONB
         config JSONB
         updateDate date
-        range_validity arrayOf(date)
+        range_validity range(date)
         isActive boolean
     }
     District 1--1 Address : manage
