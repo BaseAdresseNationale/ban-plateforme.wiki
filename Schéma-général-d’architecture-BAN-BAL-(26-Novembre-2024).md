@@ -1,0 +1,1 @@
+![Schéma général d’architecture BAN/BAL (26 Novembre 2024)](https://docs.google.com/drawings/d/17wVi_OOX5KIQeUiXItgmgDlZLPi-uhMwoLawmqonH-4/edit)
