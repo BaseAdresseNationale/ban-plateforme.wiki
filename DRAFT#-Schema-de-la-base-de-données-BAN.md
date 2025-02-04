@@ -1,5 +1,3 @@
-_A actualiser après stabilisation du schema de données_
-
 # Représentation des données au sein de la Base Adresse Nationale
 
 ## Structure de données au sein de la BAN
@@ -117,7 +115,7 @@ erDiagram
 * __meta__ : Données additionnelles au format JSON.
 * __config__ : Données de configuration de l'entité administrative.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
-* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données.
 * __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
@@ -139,7 +137,7 @@ erDiagram
 * __geometry__ : Position du toponyme.
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
-* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données.
 * __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
@@ -166,7 +164,7 @@ erDiagram
 * __certified__ : Si `vrai`, alors l'adresse est certifiée par l'entité administrative responsable de l'adresse (soit, le `district`).
 * __meta__ : Données additionnelles au format JSON.
 * __updateDate__ : Date de mise à jour de la donnée, telle qu’elle est renseignée par le fournisseur (généralement une date administrative, à différencier de la date de mise à jour technique au sein de la BAN).
-* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données pour l'historique.
+* __range_validity__ : Date de validité de l'entité. Attribut géré automatiquement par la base de données.
 * __isActive__ : Attribut permettant de savoir si l'entité est active (`vrai`) ou si elle a été supprimée (`faux`). Attribut géré automatiquement par la base de données.
 
 </details>
