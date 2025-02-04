@@ -54,6 +54,8 @@ La Base Adresse Nationale est constituée de 3 entités de type 'lieux' composan
 
 Chacune de ces entités possède un attribut `meta`, capable de portée des données additionnelles. Ces données sont de sources externes aux périmètre de l'Adresse, mais ouvertes et d'utilités publiques (par exemple, les codes INSEE, Identifiants de parcelles cadastrale, codes postaux, etc.).
 
+Chacune de ces entités possède une table historique associée qui est gérée automatiquement par le système. La base de données écoute chaque évènements (ajout, modification, suppression), ajoute à l'historique l'état de l'entité pré-évènement et rempli l'attribut `range_validity` avec la date de début et de fin de validité de l'entité.
+
 ```mermaid
 erDiagram
 
