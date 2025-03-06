@@ -11,5 +11,7 @@ Ce sont ces données qui sont utilisées dans l'[explorateur BAN](https://adress
 
 ## Caractéristiques
 
+Les coordonnées des positions utilisées lors de la génération des tuiles sont arrondies à la sixième décimale. 
+
 Format : MVT (Mapbox Vector Tiles)\
 URL XYZ : https://plateforme.adresse.data.gouv.fr/tiles/ban/{z}/{x}/{y}.pbf
