@@ -466,30 +466,30 @@ Le type `TYPE_ADDRESS` représente une adresse présent sur un `district`.
       "codePostal": "64100" 
     },
     "rnb": {
-	  "positions": [
+      "positions": [
         {
           "idRnb": "cdvxsakg9q5",
           "ban": {
-		    "type": "batiment",
-		    "nom": "Batiment A",
-		    "geometry": {
-		      "type": "Point",
-		      "coordinates": [-1.4670800, 43.4948072]
-		    }
-		  }
+            "type": "batiment",
+            "nom": "Batiment A",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [-1.4670800, 43.4948072]
+            }
+          }
         },
         {
           "idRnb": "6nftv426dp92",
           "ban": {
-		    "type": "batiment",
-		    "nom": "Batiment B",
-		    "geometry": {
-		      "type": "Point",
-		      "coordinates": [-1.4680800, 43.4958072]
-		    }
-		  }
+            "type": "batiment",
+            "nom": "Batiment B",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [-1.4680800, 43.4958072]
+            }
+          }
         }
-	  ]
+      ]
     }
   },
   "legalityDate": "2015-12-17",
