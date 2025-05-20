@@ -1,4 +1,4 @@
-# Format BAN & Différentiel BAN *--- BROUILLON ---*
+# Format BAN & Différentiel BAN *--- Work In Progress ---*
 
 
 ### Pré-requis
