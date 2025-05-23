@@ -1,6 +1,6 @@
 # Documentation – Embellissement des nom de voies (Fonction `beautify`)
 
-La fonction `beautify` est utilisée pour normaliser et améliorer la présentation des noms de voies dans la Base Adresse Locale (BAL).
+La fonction `beautify` est utilisée pour harmoniser et améliorer la présentation des noms de voies dans la Base Adresse Locale (BAL).
 
 ## 🔍 Objectifs
 
