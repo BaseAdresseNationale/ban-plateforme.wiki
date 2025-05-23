@@ -34,7 +34,7 @@ La fonction `beautify` est utilisée pour normaliser et améliorer la présentat
 
 ## 📋 Exemples
 
-| Entrée brute                          | Résultat beautifié                |
+| Entrée brute                          | Résultat embelli                |
 |--------------------------------------|-----------------------------------|
 | `"  RUE DE LA ZA du 8 mai 1945  "`   | `Rue de la ZA du 8 Mai 1945`      |
 | `"L AIGLE D OR"`                     | `L’Aigle d’Or`                    |
