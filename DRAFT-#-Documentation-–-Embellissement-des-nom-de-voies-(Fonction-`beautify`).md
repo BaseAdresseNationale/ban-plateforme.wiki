@@ -13,7 +13,7 @@ La fonction `beautify` est utilisée pour normaliser et améliorer la présentat
 
 1. **Nettoyage**
    - Suppression des espaces, tirets et apostrophes en début/fin de chaîne
-   - Remplacement des formes comme `D ` → `D’` (ex. *D ALEMAGNE* → *D’ALLEMAGNE*)
+   - Remplacement des formes comme `D ` → `D’` (ex. *D ALLEMAGNE* → *D’ALLEMAGNE*)
 
 2. **Typographie**
    - Passage en minuscules
