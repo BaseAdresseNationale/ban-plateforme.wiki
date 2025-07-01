@@ -1,12 +1,13 @@
 # Fonctionnement "legacy" 
 En l'absence de données de référence de la Poste, la correspondance s'effectue au mieux à l'aide du fichier FIMOCT de la DGFIP. 
-Ce FIMOCT est basé sur les codes Fantoir, et n'est plus maintenu depuis Juillet 2023. Ce processus est obsolète.  
+Ce FIMOCT est basé sur les codes Fantoir, et n'est plus maintenu depuis Juillet 2023. **Ce processus est obsolète**.  
 
 >[Schéma architecture BAN/Codes Postaux](https://docs.google.com/drawings/d/1fNpUWqr1oNK9eJ4CDy6lgewOl-nMABueatM7VGWLd-Q/edit?usp=sharing)
 
 
 # Evolution de la brique "Codes postaux" dans le nouveau socle
- Le nouveau dispositif d'affectation des codes postaux se base sur les capacités du nouveau socle technique et les fichiers de référence fournis par La Poste. Pré-requis : la BAL doit avoir généré les id-BAN. 
+ Le nouveau dispositif d'affectation des codes postaux se base sur les capacités du nouveau socle technique et les fichiers de référence fournis par La Poste. **Pré-requis : la BAL doit avoir généré les id-BAN**.
+
 
 ### Etape 1
 Correspondance avec le fichier Datanova (mise à jour semestrielle) https://datanova.laposte.fr/datasets/laposte-hexasmal
