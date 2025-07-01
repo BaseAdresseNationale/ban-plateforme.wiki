@@ -8,14 +8,14 @@ Ce FIMOCT est basé sur les codes Fantoir, et n'est plus maintenu depuis Juillet
 # Evolution de la brique "Codes postaux" dans le nouveau socle
  Le nouveau dispositif d'affectation des codes postaux se base sur les capacités du nouveau socle technique et les fichiers de référence fournis par La Poste. Pré-requis : la BAL doit avoir généré les id-BAN. 
 
-### Etape 1 : 
+### Etape 1
 Correspondance avec le fichier Datanova (mise à jour semestrielle) https://datanova.laposte.fr/datasets/laposte-hexasmal
 
-### Etape 2 : 
+### Etape 2 
 - Si la commune est mono-distribuée : affectation du code postal à toutes les adresses de la commune. 
 
 ### Etape 3
-- Si la commune est pluri-distribuée (plusieurs codes postaux sur la commune) : croisement spatial des adresses avec la couche de données "Contours postaux" fournie par La Poste. La version actuelle utilisée pour récupérer cette information est la V1 beta de Mars 2024. 
+- Si la commune est pluri-distribuée (plusieurs codes postaux sur la commune) : croisement spatial des adresses avec la couche de données "Contours postaux" fournie par La Poste. La version actuelle utilisée pour récupérer cette information est la V1beta de Mars 2024. 
 
 
 En cours : amélioration de la couche "Contours postaux" pour y intégrer les limites administratives des anciennes communes. 
