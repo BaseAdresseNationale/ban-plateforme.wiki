@@ -1,1 +1,0 @@
->[Schéma architecture BAN/Codes Postaux](https://docs.google.com/drawings/d/1fNpUWqr1oNK9eJ4CDy6lgewOl-nMABueatM7VGWLd-Q/edit?usp=sharing)
