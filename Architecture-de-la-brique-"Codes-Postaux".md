@@ -1,6 +1,7 @@
 # Fonctionnement "legacy" 
 En l'absence de données de référence de la Poste, la correspondance s'effectue au mieux à l'aide du fichier FIMOCT de la DGFIP. 
 Ce FIMOCT est basé sur les codes Fantoir, et n'est plus maintenu depuis Juillet 2023. **Ce processus est obsolète**.  
+Il reste en application dans la BAN pour toutes les communes qui n'ont pas mis à niveau leur BAL avec les identifiants BAN. 
 
 >[Schéma architecture BAN/Codes Postaux](https://docs.google.com/drawings/d/1fNpUWqr1oNK9eJ4CDy6lgewOl-nMABueatM7VGWLd-Q/edit?usp=sharing)
 
