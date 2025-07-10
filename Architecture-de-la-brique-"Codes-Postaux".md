@@ -13,10 +13,10 @@ Il reste en application dans la BAN pour toutes les communes qui n'ont pas mis �
 ### Etape 1
 Correspondance avec le fichier Datanova (mise à jour semestrielle) https://datanova.laposte.fr/datasets/laposte-hexasmal
 
-### Etape 2 
+### Cas 1  
 - Si la commune est mono-distribuée : affectation du code postal à toutes les adresses de la commune. 
 
-### Etape 3
+### Cas 2
 - Si la commune est pluri-distribuée (plusieurs codes postaux sur la commune) : croisement spatial des adresses avec la couche de données "Contours postaux" fournie par La Poste. La version actuelle utilisée pour récupérer cette information est la V1beta de Mars 2024. 
 
 
