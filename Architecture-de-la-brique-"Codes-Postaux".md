@@ -1,3 +1,5 @@
+Le code postal est une information de gestion de la mission de distribution du courrier postal. L'autorité de référence sur cette information est La Poste. 
+
 # Fonctionnement "legacy" 
 En l'absence de données de référence de la Poste, la correspondance s'effectue au mieux à l'aide du fichier FIMOCT de la DGFIP. 
 Ce FIMOCT est basé sur les codes Fantoir, et n'est plus maintenu depuis Juillet 2023. **Ce processus est obsolète**.  
@@ -20,7 +22,7 @@ Correspondance avec le fichier Datanova (mise à jour semestrielle) https://data
 - Si la commune est pluri-distribuée (plusieurs codes postaux sur la commune) : croisement spatial des adresses avec la couche de données "Contours postaux" fournie par La Poste. La version actuelle utilisée pour récupérer cette information est la V1beta de Mars 2024. 
 
 
-En cours : amélioration de la couche "Contours postaux" pour y intégrer les limites administratives des anciennes communes. 
+En cours : amélioration de la géométrie des "Contours postaux" en y incorporant les limites administratives des anciennes communes. 
 
 
 
