@@ -1,4 +1,4 @@
-Le code postal est une information de gestion de la mission de distribution du courrier postal. L'autorité de référence sur cette information est La Poste. 
+Le code postal est une information de gestion de la mission de distribution du courrier postal. L'autorité de référence sur cette information est **La Poste**. 
 
 # Fonctionnement "legacy" 
 En l'absence de données de référence de la Poste, la correspondance s'effectue au mieux à l'aide du fichier FIMOCT de la DGFIP. 
