@@ -9,7 +9,8 @@ Il reste en application dans la BAN pour toutes les communes qui n'ont pas mis �
 
 
 # Evolution de la brique "Codes postaux" dans le nouveau socle
- Le nouveau dispositif d'affectation des codes postaux se base sur les capacités du nouveau socle technique et les fichiers de référence fournis par La Poste. **Pré-requis : la BAL doit avoir généré les id-BAN**.
+Le nouveau dispositif d'affectation des codes postaux par commune se base sur les capacités de croisement spatial du nouveau socle technique, et les fichiers de référence fournis par La Poste. 
+**Pré-requis : la BAL doit avoir généré les id-BAN**.
 
 
 ### Etape 1
