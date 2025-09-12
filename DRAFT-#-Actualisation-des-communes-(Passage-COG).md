@@ -33,6 +33,7 @@ Lorsque les BAL sont fusionnées --> étape Actualisation BAN Plateforme pour le
 -	Actualisation des liens qui récupèrent ces dépendances - 2025  : déprécié
 
 Les champs "Ancienne_commune_nom" et ancienne_commune_INSEE" sont remplis automatiquement lors de l'intégration du COG à partir des positions des adresses de l’ancienne commune. (à partir du gazeteer)
+Nouveau socle? incapacité d'actualiser le gazeteer en 2025 (erreurs dans les fichiers source)
 Ces champs ne sont pour l'instant (2023) pas mis à disposition des utilisateurs.
 Amélioration :voir la façon de les mettre à disposition :
 •	dans les exports (à vérifier il sont sans doute dans l'export au format BAL)
