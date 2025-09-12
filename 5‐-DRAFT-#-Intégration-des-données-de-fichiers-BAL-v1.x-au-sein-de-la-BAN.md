@@ -3,16 +3,19 @@
 
 > ### Note :  
 > * voir [Le Schéma de la Base Adresse Locale (BAL)](https://github.com/BaseAdresseNationale/ban-plateforme/wiki/DRAFT%23-Schema-de-la-base-de-donn%C3%A9es-BAN).  
-> * Tout objet dit ‘identifiable’ possède un identifiant, dit ‘BanID’
+> * Tout objet de la base ‘identifiable’ possède un identifiant, dit ‘BanID’
 
 
 ## Les fichiers BAL
 Les fichiers BAL sont la source d'alimentation primaire des adresses BAN. 
+> ### Note :  
+**La version en vigueur du format BAL acceptée dans la BAN est la version BAL 1.4**. 
+La version antérieure est également acceptée dans la BAN, mais ne donne pas accès à l'ensemble des évolutions. 
+> [Spécification du format BAL 1.4](https://aitf-sig-topo.github.io/voies-adresses/files/AITF_SIG_Topo_Format_Base_Adresse_Locale_v1.4.pdf)
   
 Les fichiers BAL sont des fichiers CSV qui suivent la structure du Format BAL. Un fichier BAL contient l’ensemble des données d’adresses d’une commune. À chaque soumission de fichier BAL auprès de la BAN, le fichier est traité dans son intégralité. 
 
-> ### Note :  
-> [Spécification du format BAL 1.4](https://aitf-sig-topo.github.io/voies-adresses/files/AITF_SIG_Topo_Format_Base_Adresse_Locale_v1.4.pdf)
+
  
 L’étape de traitement permettant l’enregistrement des données issues de fichiers BAL vers la BAN est appelée ‘étape de digestion’.
 
