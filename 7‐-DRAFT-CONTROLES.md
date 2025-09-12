@@ -8,7 +8,12 @@ Le format BAL définit les règles de validation.
 
 Liste des contrôles effectués : 
 
+Rapport de validation
 
 
-Contrôles d'intégrité supplémentaires à la publication
+# Contrôles d'intégrité supplémentaires à la publication
+
+
+
+Rapport de publication
 
