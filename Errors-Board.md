@@ -1,49 +1,52 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour du markdown :** 29/09/2025 à 15:28:07 UTC
+**Dernière mise à jour :** 29/09/2025 à 15:36:50 UTC
+
+**Dernière mise à jour du markdown :** 29/09/2025 à 15:36:50 UTC
 
 **Total :** 27 erreurs
 
-| Commune | COG | District ID | Date | Message d'erreur |
-|---------|-----|-------------|------|------------------|
-| Eckwersheim | `67119` | `fd70831e...` | 2025-09-29 | 🟡 districtID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | `a037049d...` | 2025-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Livarot-Pays-d'Auge | `14371` | `5813d6c1...` | 2025-09-26 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Pont-l'Évêque | `14514` | `12191e71...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Tilly-sur-Seulles | `14692` | `0745fbf1...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Étretat | `76254` | `3abae039...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Saint-Romain-de-Colbosc | `76647` | `d0f096f9...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Sainneville | `76551` | `50bd4c77...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| La Poterie-Cap-d'Antifer | `76508` | `46c9d749...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Saint-Jouin-Bruneval | `76595` | `76c2bb88...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Villainville | `76741` | `25b86b5c...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Saint-Martin-du-Bec | `76615` | `22e000f2...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Vergetot | `76734` | `a4a1776d...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Sainte-Marie-au-Bosc | `76609` | `bf925ca7...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| La Remuée | `76522` | `4ee4fb69...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Beaurepaire | `76064` | `96af5787...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Étainhus | `76250` | `61c5f174...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Gommerville | `76303` | `9990fa10...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Graimbouville | `76314` | `4a716196...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Heuqueville | `76361` | `aa4fb3e2...` | 2025-09-25 | 🔴 Date mise à jour manquante |
-| Saint-Germain-le-Fouilloux | `53224` | `af292ac7...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Thénac | `24549` | `4e627891...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Sadillac | `24359` | `7ac26f99...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Pomport | `24331` | `c184f22f...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Cherval | `24119` | `45f5e49b...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| La Chapelle-Saint-Jean | `24113` | `bf4d2277...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
-| Bourrou | `24061` | `24ae6359...` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Commune | COG | Date | Message d'erreur |
+|---------|-----|------|------------------|
+| Eckwersheim | `67119` | 2025-09-29 | 🟡 districtID manquant - Consulter rapport de validation |
+| Bazouges Cré sur Loir | `72025` | 2025-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Livarot-Pays-d'Auge | `14371` | 2025-09-26 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Pont-l'Évêque | `14514` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Tilly-sur-Seulles | `14692` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Étretat | `76254` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Saint-Romain-de-Colbosc | `76647` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Sainneville | `76551` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| La Poterie-Cap-d'Antifer | `76508` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Saint-Jouin-Bruneval | `76595` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Villainville | `76741` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Saint-Martin-du-Bec | `76615` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Vergetot | `76734` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Sainte-Marie-au-Bosc | `76609` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| La Remuée | `76522` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Beaurepaire | `76064` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Étainhus | `76250` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Gommerville | `76303` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Graimbouville | `76314` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Heuqueville | `76361` | 2025-09-25 | 🔴 Date mise à jour manquante |
+| Saint-Germain-le-Fouilloux | `53224` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Thénac | `24549` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Sadillac | `24359` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Pomport | `24331` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Cherval | `24119` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| La Chapelle-Saint-Jean | `24113` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
+| Bourrou | `24061` | 2025-09-25 | 🟡 mainTopoID manquant - Consulter rapport de validation |
 
 ---
 
 ## Détails des erreurs
 
-<details>
-<summary><b>Eckwersheim (67119)</b></summary>
+### Eckwersheim (67119)
 
 **District ID :** `fd70831e-fa2f-4a8d-8632-f3d5ae3ac130`
 
 **Date :** 2025-09-29T13:04:59.292Z
+
+**Message complet :**
 
 ```
 Eckwersheim (67119 / fd70831e-fa2f-4a8d-8632-f3d5ae3ac130)
@@ -51,14 +54,16 @@ Eckwersheim (67119 / fd70831e-fa2f-4a8d-8632-f3d5ae3ac130)
  districtID manquant**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Bazouges Cré sur Loir (72025)</b></summary>
+
+### Bazouges Cré sur Loir (72025)
 
 **District ID :** `a037049d-79f5-4c17-8c10-0ad56af156dc`
 
 **Date :** 2025-09-28T18:54:30.953Z
+
+**Message complet :**
 
 ```
 Bazouges Cré sur Loir (72025 / a037049d-79f5-4c17-8c10-0ad56af156dc)
@@ -66,14 +71,16 @@ Bazouges Cré sur Loir (72025 / a037049d-79f5-4c17-8c10-0ad56af156dc)
 **Opération non autorisée -Les éléments font partie d'un district différent : Adresses non autorisées : `` - Toponymes non autorisés : `d6072df5-b74d-4a69-a95f-34aad28a2a36`- BAL du district ID : `a037049d-79f5-4c17-8c10-0ad56af156dc`**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Livarot-Pays-d'Auge (14371)</b></summary>
+
+### Livarot-Pays-d'Auge (14371)
 
 **District ID :** `5813d6c1-cebe-4b29-9e2a-429848fe6201`
 
 **Date :** 2025-09-26T21:46:25.691Z
+
+**Message complet :**
 
 ```
 Livarot-Pays-d'Auge (14371 / 5813d6c1-cebe-4b29-9e2a-429848fe6201)
@@ -108,14 +115,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Pont-l'Évêque (14514)</b></summary>
+
+### Pont-l'Évêque (14514)
 
 **District ID :** `12191e71-7c0f-4721-b23a-f54f1814124c`
 
 **Date :** 2025-09-25T21:35:02.161Z
+
+**Message complet :**
 
 ```
 Pont-l'Évêque (14514 / 12191e71-7c0f-4721-b23a-f54f1814124c)
@@ -150,14 +159,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Tilly-sur-Seulles (14692)</b></summary>
+
+### Tilly-sur-Seulles (14692)
 
 **District ID :** `0745fbf1-e201-42a6-92b3-a0a9e176cc3c`
 
 **Date :** 2025-09-25T15:19:33.959Z
+
+**Message complet :**
 
 ```
 Tilly-sur-Seulles (14692 / 0745fbf1-e201-42a6-92b3-a0a9e176cc3c)
@@ -192,14 +203,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Étretat (76254)</b></summary>
+
+### Étretat (76254)
 
 **District ID :** `3abae039-33ec-4450-9ee8-13a86b227936`
 
 **Date :** 2025-09-25T15:19:30.839Z
+
+**Message complet :**
 
 ```
 Étretat (76254 / 3abae039-33ec-4450-9ee8-13a86b227936)
@@ -207,14 +220,16 @@ Détail de la ligne d'adresse BAL :
 **Job NNGPC2BDP échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Saint-Romain-de-Colbosc (76647)</b></summary>
+
+### Saint-Romain-de-Colbosc (76647)
 
 **District ID :** `d0f096f9-95c0-4e48-9b9f-0b702705cf60`
 
 **Date :** 2025-09-25T15:19:29.878Z
+
+**Message complet :**
 
 ```
 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60)
@@ -222,14 +237,16 @@ Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60)
 **Job SAKZKK57G échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Sainneville (76551)</b></summary>
+
+### Sainneville (76551)
 
 **District ID :** `50bd4c77-f0c8-4138-8dcd-4e61b966064d`
 
 **Date :** 2025-09-25T15:19:28.597Z
+
+**Message complet :**
 
 ```
 Sainneville (76551 / 50bd4c77-f0c8-4138-8dcd-4e61b966064d)
@@ -237,14 +254,16 @@ Sainneville (76551 / 50bd4c77-f0c8-4138-8dcd-4e61b966064d)
 **Job KX51H3ANZ échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>La Poterie-Cap-d'Antifer (76508)</b></summary>
+
+### La Poterie-Cap-d'Antifer (76508)
 
 **District ID :** `46c9d749-69a0-4986-958c-c7451841def8`
 
 **Date :** 2025-09-25T15:19:27.893Z
+
+**Message complet :**
 
 ```
 La Poterie-Cap-d'Antifer (76508 / 46c9d749-69a0-4986-958c-c7451841def8)
@@ -252,14 +271,16 @@ La Poterie-Cap-d'Antifer (76508 / 46c9d749-69a0-4986-958c-c7451841def8)
 **Job W96GH188S échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Saint-Jouin-Bruneval (76595)</b></summary>
+
+### Saint-Jouin-Bruneval (76595)
 
 **District ID :** `76c2bb88-323d-4910-81d8-b46c6a2e7430`
 
 **Date :** 2025-09-25T15:19:27.057Z
+
+**Message complet :**
 
 ```
 Saint-Jouin-Bruneval (76595 / 76c2bb88-323d-4910-81d8-b46c6a2e7430)
@@ -267,14 +288,16 @@ Saint-Jouin-Bruneval (76595 / 76c2bb88-323d-4910-81d8-b46c6a2e7430)
 **Job HTGE89FGY échoué : addresses are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Villainville (76741)</b></summary>
+
+### Villainville (76741)
 
 **District ID :** `25b86b5c-07ee-44a4-95de-29ffbc9876ba`
 
 **Date :** 2025-09-25T15:19:21.008Z
+
+**Message complet :**
 
 ```
 Villainville (76741 / 25b86b5c-07ee-44a4-95de-29ffbc9876ba)
@@ -282,14 +305,16 @@ Villainville (76741 / 25b86b5c-07ee-44a4-95de-29ffbc9876ba)
 **Job 7BHZ85K5G échoué : addresses are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Saint-Martin-du-Bec (76615)</b></summary>
+
+### Saint-Martin-du-Bec (76615)
 
 **District ID :** `22e000f2-5d60-4c75-85e5-59b21ca127b8`
 
 **Date :** 2025-09-25T15:19:15.261Z
+
+**Message complet :**
 
 ```
 Saint-Martin-du-Bec (76615 / 22e000f2-5d60-4c75-85e5-59b21ca127b8)
@@ -297,14 +322,16 @@ Saint-Martin-du-Bec (76615 / 22e000f2-5d60-4c75-85e5-59b21ca127b8)
 **Job GKQDPBJ6E échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Vergetot (76734)</b></summary>
+
+### Vergetot (76734)
 
 **District ID :** `a4a1776d-205a-4592-a6b6-a9b18220c5f9`
 
 **Date :** 2025-09-25T15:19:09.273Z
+
+**Message complet :**
 
 ```
 Vergetot (76734 / a4a1776d-205a-4592-a6b6-a9b18220c5f9)
@@ -312,14 +339,16 @@ Vergetot (76734 / a4a1776d-205a-4592-a6b6-a9b18220c5f9)
 **Job SJH7X6EXF échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Sainte-Marie-au-Bosc (76609)</b></summary>
+
+### Sainte-Marie-au-Bosc (76609)
 
 **District ID :** `bf925ca7-54f0-4494-b2d1-e89caef97320`
 
 **Date :** 2025-09-25T15:19:08.365Z
+
+**Message complet :**
 
 ```
 Sainte-Marie-au-Bosc (76609 / bf925ca7-54f0-4494-b2d1-e89caef97320)
@@ -327,14 +356,16 @@ Sainte-Marie-au-Bosc (76609 / bf925ca7-54f0-4494-b2d1-e89caef97320)
 **Job EVM7MKFC1 échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>La Remuée (76522)</b></summary>
+
+### La Remuée (76522)
 
 **District ID :** `4ee4fb69-91b0-4131-9c85-cf94107263d2`
 
 **Date :** 2025-09-25T15:19:07.570Z
+
+**Message complet :**
 
 ```
 La Remuée (76522 / 4ee4fb69-91b0-4131-9c85-cf94107263d2)
@@ -342,14 +373,16 @@ La Remuée (76522 / 4ee4fb69-91b0-4131-9c85-cf94107263d2)
 **Job 34MQV127M échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Beaurepaire (76064)</b></summary>
+
+### Beaurepaire (76064)
 
 **District ID :** `96af5787-bb3e-454b-98a5-d6789ba6bd80`
 
 **Date :** 2025-09-25T15:19:05.802Z
+
+**Message complet :**
 
 ```
 Beaurepaire (76064 / 96af5787-bb3e-454b-98a5-d6789ba6bd80)
@@ -357,14 +390,16 @@ Beaurepaire (76064 / 96af5787-bb3e-454b-98a5-d6789ba6bd80)
 **Job TFQBHA744 échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Étainhus (76250)</b></summary>
+
+### Étainhus (76250)
 
 **District ID :** `61c5f174-ad0a-4fc2-a820-efa541657f1f`
 
 **Date :** 2025-09-25T15:19:04.933Z
+
+**Message complet :**
 
 ```
 Étainhus (76250 / 61c5f174-ad0a-4fc2-a820-efa541657f1f)
@@ -372,14 +407,16 @@ Beaurepaire (76064 / 96af5787-bb3e-454b-98a5-d6789ba6bd80)
 **Job FZ9E2AJB9 échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Gommerville (76303)</b></summary>
+
+### Gommerville (76303)
 
 **District ID :** `9990fa10-62a7-47f8-b6e3-f61d7d6e3426`
 
 **Date :** 2025-09-25T15:19:04.228Z
+
+**Message complet :**
 
 ```
 Gommerville (76303 / 9990fa10-62a7-47f8-b6e3-f61d7d6e3426)
@@ -387,14 +424,16 @@ Gommerville (76303 / 9990fa10-62a7-47f8-b6e3-f61d7d6e3426)
 **Job 47WMKXVP9 échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Graimbouville (76314)</b></summary>
+
+### Graimbouville (76314)
 
 **District ID :** `4a716196-b209-4c7e-8fe1-2c52aa34ad53`
 
 **Date :** 2025-09-25T15:19:03.479Z
+
+**Message complet :**
 
 ```
 Graimbouville (76314 / 4a716196-b209-4c7e-8fe1-2c52aa34ad53)
@@ -402,14 +441,16 @@ Graimbouville (76314 / 4a716196-b209-4c7e-8fe1-2c52aa34ad53)
 **Job 7X6TB2PHN échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Heuqueville (76361)</b></summary>
+
+### Heuqueville (76361)
 
 **District ID :** `aa4fb3e2-1d61-4319-bda3-b7e6941f90ba`
 
 **Date :** 2025-09-25T15:19:02.407Z
+
+**Message complet :**
 
 ```
 Heuqueville (76361 / aa4fb3e2-1d61-4319-bda3-b7e6941f90ba)
@@ -417,14 +458,16 @@ Heuqueville (76361 / aa4fb3e2-1d61-4319-bda3-b7e6941f90ba)
 **Job 4QHAPNEQ7 échoué : common toponyms are not valid - updateDate is a required field**
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Saint-Germain-le-Fouilloux (53224)</b></summary>
+
+### Saint-Germain-le-Fouilloux (53224)
 
 **District ID :** `af292ac7-1351-476a-8b9b-66c88105080a`
 
 **Date :** 2025-09-25T15:18:56.520Z
+
+**Message complet :**
 
 ```
 Saint-Germain-le-Fouilloux (53224 / af292ac7-1351-476a-8b9b-66c88105080a)
@@ -467,14 +510,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Thénac (24549)</b></summary>
+
+### Thénac (24549)
 
 **District ID :** `4e627891-e7cc-432d-b518-789166cfdc0b`
 
 **Date :** 2025-09-25T15:18:55.137Z
+
+**Message complet :**
 
 ```
 Thénac (24549 / 4e627891-e7cc-432d-b518-789166cfdc0b)
@@ -511,14 +556,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Sadillac (24359)</b></summary>
+
+### Sadillac (24359)
 
 **District ID :** `7ac26f99-f334-4433-a48e-0ba536ae914d`
 
 **Date :** 2025-09-25T15:18:54.519Z
+
+**Message complet :**
 
 ```
 Sadillac (24359 / 7ac26f99-f334-4433-a48e-0ba536ae914d)
@@ -555,14 +602,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Pomport (24331)</b></summary>
+
+### Pomport (24331)
 
 **District ID :** `c184f22f-478a-4751-a401-12ab79e316ea`
 
 **Date :** 2025-09-25T15:18:53.893Z
+
+**Message complet :**
 
 ```
 Pomport (24331 / c184f22f-478a-4751-a401-12ab79e316ea)
@@ -599,14 +648,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Cherval (24119)</b></summary>
+
+### Cherval (24119)
 
 **District ID :** `45f5e49b-3ca3-4f7b-9261-ecb6add19990`
 
 **Date :** 2025-09-25T15:18:53.250Z
+
+**Message complet :**
 
 ```
 Cherval (24119 / 45f5e49b-3ca3-4f7b-9261-ecb6add19990)
@@ -643,14 +694,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>La Chapelle-Saint-Jean (24113)</b></summary>
+
+### La Chapelle-Saint-Jean (24113)
 
 **District ID :** `bf4d2277-36e4-4dc3-a820-84af828cfa1f`
 
 **Date :** 2025-09-25T15:18:52.579Z
+
+**Message complet :**
 
 ```
 La Chapelle-Saint-Jean (24113 / bf4d2277-36e4-4dc3-a820-84af828cfa1f)
@@ -687,14 +740,16 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
 
-<details>
-<summary><b>Bourrou (24061)</b></summary>
+
+### Bourrou (24061)
 
 **District ID :** `24ae6359-277c-4b07-9a50-65734392aa02`
 
 **Date :** 2025-09-25T15:18:51.682Z
+
+**Message complet :**
 
 ```
 Bourrou (24061 / 24ae6359-277c-4b07-9a50-65734392aa02)
@@ -731,5 +786,6 @@ Détail de la ligne d'adresse BAL :
 ```
 ```
 
-</details>
+---
+
 
