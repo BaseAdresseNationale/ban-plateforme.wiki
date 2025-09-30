@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/09/2025 à 15:42:14 UTC
+**Dernière mise à jour :** 30/09/2025 à 06:58:39 UTC
 
-**Dernière mise à jour du markdown :** 29/09/2025 à 15:42:14 UTC
+**Dernière mise à jour du markdown :** 30/09/2025 à 06:58:39 UTC
 
 **Total :** 27 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Eckwersheim | `67119` | 2025-09-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
+| Bazouges Cré sur Loir | `72025` | 2025-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Livarot-Pays-d'Auge | `14371` | 2025-09-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Pont-l'Évêque | `14514` | 2025-09-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-09-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
