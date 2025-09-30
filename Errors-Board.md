@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/09/2025 à 18:26:40 UTC
+**Dernière mise à jour :** 30/09/2025 à 19:16:07 UTC
 
-**Dernière mise à jour du markdown :** 30/09/2025 à 18:26:40 UTC
+**Dernière mise à jour du markdown :** 30/09/2025 à 19:16:07 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
@@ -25,7 +26,6 @@
 | Blanquefort | `33056` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
 | Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Livarot-Pays-d'Auge | `14371` | 2025-09-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Pont-l'Évêque | `14514` | 2025-09-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-09-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
