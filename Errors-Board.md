@@ -1,13 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/09/2025 à 06:58:39 UTC
+**Dernière mise à jour :** 30/09/2025 à 08:08:35 UTC
 
-**Dernière mise à jour du markdown :** 30/09/2025 à 06:58:39 UTC
+**Dernière mise à jour du markdown :** 30/09/2025 à 08:08:35 UTC
 
-**Total :** 27 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Bruges | `33075` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Le Bouscat | `33069` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Ambarès-et-Lagrave | `33003` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Ambès | `33004` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Artigues-près-Bordeaux | `33013` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Bouliac | `33065` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Bassens | `33032` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Blanquefort | `33056` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
+| Carbon-Blanc | `33096` | 2025-09-30 | 🔴 Seuil de suppression dépassé |
 | Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Livarot-Pays-d'Auge | `14371` | 2025-09-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
