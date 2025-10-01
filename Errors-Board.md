@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/10/2025 à 18:29:07 UTC
+**Dernière mise à jour :** 01/10/2025 à 19:15:53 UTC
 
-**Dernière mise à jour du markdown :** 01/10/2025 à 18:29:07 UTC
+**Dernière mise à jour du markdown :** 01/10/2025 à 19:15:53 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-10-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-01 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-01 | 🔴 Date mise à jour manquante |
 | Étretat | `76254` | 2025-10-01 | 🔴 Date mise à jour manquante |
@@ -23,7 +24,6 @@
 | Ambarès-et-Lagrave | `33003` | 2025-10-01 | 🔴 Seuil de suppression dépassé |
 | Artigues-près-Bordeaux | `33013` | 2025-10-01 | 🔴 Seuil de suppression dépassé |
 | Cuverville | `14215` | 2025-09-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Criquetot-l'Esneval | `76196` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
