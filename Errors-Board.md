@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/10/2025 à 21:16:51 UTC
+**Dernière mise à jour :** 02/10/2025 à 22:17:53 UTC
 
-**Dernière mise à jour du markdown :** 02/10/2025 à 21:16:51 UTC
+**Dernière mise à jour du markdown :** 02/10/2025 à 22:17:53 UTC
 
-**Total :** 41 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bonnebosq | `14083` | 2025-10-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-02 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-02 | 🔴 Date mise à jour manquante |
