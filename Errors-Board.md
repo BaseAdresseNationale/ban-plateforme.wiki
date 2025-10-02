@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/10/2025 à 09:20:09 UTC
+**Dernière mise à jour :** 02/10/2025 à 10:19:38 UTC
 
-**Dernière mise à jour du markdown :** 02/10/2025 à 09:20:09 UTC
+**Dernière mise à jour du markdown :** 02/10/2025 à 10:19:38 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Trois-Pierres | `76714` | 2025-10-02 | 🔴 Date mise à jour manquante |
+| Saint-Romain-de-Colbosc | `76647` | 2025-10-02 | 🔴 Date mise à jour manquante |
+| Étretat | `76254` | 2025-10-02 | 🔴 Date mise à jour manquante |
 | Bordeaux | `33063` | 2025-10-02 | 🔴 Seuil de suppression dépassé |
 | Bassens | `33032` | 2025-10-02 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2025-10-02 | 🔴 Seuil de suppression dépassé |
@@ -20,9 +23,6 @@
 | Blanquefort | `33056` | 2025-10-02 | 🔴 Seuil de suppression dépassé |
 | Artigues-près-Bordeaux | `33013` | 2025-10-02 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2025-10-01 | 🔴 Date mise à jour manquante |
-| Saint-Romain-de-Colbosc | `76647` | 2025-10-01 | 🔴 Date mise à jour manquante |
-| Étretat | `76254` | 2025-10-01 | 🔴 Date mise à jour manquante |
 | Cuverville | `14215` | 2025-09-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Criquetot-l'Esneval | `76196` | 2025-09-30 | 🔴 Date mise à jour manquante |
