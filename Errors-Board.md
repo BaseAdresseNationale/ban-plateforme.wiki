@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/10/2025 à 21:16:18 UTC
+**Dernière mise à jour :** 03/10/2025 à 22:17:09 UTC
 
-**Dernière mise à jour du markdown :** 03/10/2025 à 21:16:18 UTC
+**Dernière mise à jour du markdown :** 03/10/2025 à 22:17:09 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Livarot-Pays-d'Auge | `14371` | 2025-10-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-03 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-03 | 🔴 Erreur interne - contacter le support |
@@ -28,7 +29,6 @@
 | Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Criquetot-l'Esneval | `76196` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
-| Livarot-Pays-d'Auge | `14371` | 2025-09-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-09-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sainneville | `76551` | 2025-09-25 | 🔴 Date mise à jour manquante |
 | La Poterie-Cap-d'Antifer | `76508` | 2025-09-25 | 🔴 Date mise à jour manquante |
