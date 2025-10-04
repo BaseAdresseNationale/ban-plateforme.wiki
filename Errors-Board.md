@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/10/2025 à 18:25:10 UTC
+**Dernière mise à jour :** 04/10/2025 à 19:13:51 UTC
 
-**Dernière mise à jour du markdown :** 04/10/2025 à 18:25:10 UTC
+**Dernière mise à jour du markdown :** 04/10/2025 à 19:13:51 UTC
 
 **Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
@@ -54,7 +56,5 @@
 | Le Bouscat | `33069` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-10-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bonnebosq | `14083` | 2025-10-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cuverville | `14215` | 2025-09-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
