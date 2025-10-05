@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/10/2025 à 09:17:30 UTC
+**Dernière mise à jour :** 05/10/2025 à 10:18:24 UTC
 
-**Dernière mise à jour du markdown :** 05/10/2025 à 09:17:30 UTC
+**Dernière mise à jour du markdown :** 05/10/2025 à 10:18:24 UTC
 
 **Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Trois-Pierres | `76714` | 2025-10-05 | 🔴 Date mise à jour manquante |
+| Saint-Romain-de-Colbosc | `76647` | 2025-10-05 | 🔴 Date mise à jour manquante |
+| Étretat | `76254` | 2025-10-05 | 🔴 Date mise à jour manquante |
 | Bordeaux | `33063` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
 | Ambarès-et-Lagrave | `33003` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
@@ -52,9 +55,6 @@
 | Saint-Donan | `22287` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Bihy | `22276` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2025-10-04 | 🔴 Erreur interne - contacter le support |
-| Les Trois-Pierres | `76714` | 2025-10-04 | 🔴 Date mise à jour manquante |
-| Étretat | `76254` | 2025-10-04 | 🔴 Date mise à jour manquante |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bonnebosq | `14083` | 2025-10-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cuverville | `14215` | 2025-09-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
