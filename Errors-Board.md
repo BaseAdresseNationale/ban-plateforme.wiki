@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/10/2025 à 18:25:32 UTC
+**Dernière mise à jour :** 05/10/2025 à 19:14:10 UTC
 
-**Dernière mise à jour du markdown :** 05/10/2025 à 18:25:32 UTC
+**Dernière mise à jour du markdown :** 05/10/2025 à 19:14:10 UTC
 
 **Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-05 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-05 | 🔴 Date mise à jour manquante |
 | Étretat | `76254` | 2025-10-05 | 🔴 Date mise à jour manquante |
@@ -22,8 +24,6 @@
 | Bassens | `33032` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2025-10-05 | 🔴 Seuil de suppression dépassé |
-| Fyé | `72139` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
