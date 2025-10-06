@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/10/2025 à 08:37:00 UTC
+**Dernière mise à jour :** 06/10/2025 à 09:24:25 UTC
 
-**Dernière mise à jour du markdown :** 06/10/2025 à 08:37:00 UTC
+**Dernière mise à jour du markdown :** 06/10/2025 à 09:24:25 UTC
 
-**Total :** 74 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| L'Île-Saint-Denis | `93039` | 2025-10-06 | 🔴 Date mise à jour manquante |
+| Saint-Ouen-sur-Seine | `93070` | 2025-10-06 | 🔴 Date mise à jour manquante |
+| La Courneuve | `93027` | 2025-10-06 | 🔴 Date mise à jour manquante |
+| Villetaneuse | `93079` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | Bordeaux | `33063` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | Bouliac | `33065` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
