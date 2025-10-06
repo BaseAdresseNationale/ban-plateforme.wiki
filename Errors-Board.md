@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/10/2025 à 14:19:57 UTC
+**Dernière mise à jour :** 06/10/2025 à 15:20:41 UTC
 
-**Dernière mise à jour du markdown :** 06/10/2025 à 14:19:57 UTC
+**Dernière mise à jour du markdown :** 06/10/2025 à 15:20:41 UTC
 
-**Total :** 78 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sermaises | `45310` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | Étretat | `76254` | 2025-10-06 | 🔴 Date mise à jour manquante |
