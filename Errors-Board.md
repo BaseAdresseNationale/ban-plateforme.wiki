@@ -1,13 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/10/2025 à 07:19:31 UTC
+**Dernière mise à jour :** 07/10/2025 à 08:27:18 UTC
 
-**Dernière mise à jour du markdown :** 07/10/2025 à 07:19:31 UTC
+**Dernière mise à jour du markdown :** 07/10/2025 à 08:27:18 UTC
 
 **Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Ambès | `33004` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Artigues-près-Bordeaux | `33013` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Bouliac | `33065` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Ambarès-et-Lagrave | `33003` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Carbon-Blanc | `33096` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Bassens | `33032` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Le Bouscat | `33069` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Blanquefort | `33056` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Bruges | `33075` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
 | Fyé | `72139` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
@@ -18,17 +29,6 @@
 | Saint-Ouen-sur-Seine | `93070` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | La Courneuve | `93027` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | Villetaneuse | `93079` | 2025-10-06 | 🔴 Date mise à jour manquante |
-| Bordeaux | `33063` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Bouliac | `33065` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Ambès | `33004` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Blanquefort | `33056` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Carbon-Blanc | `33096` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Le Bouscat | `33069` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Bassens | `33032` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Bruges | `33075` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Ambarès-et-Lagrave | `33003` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Bègles | `33039` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Artigues-près-Bordeaux | `33013` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
