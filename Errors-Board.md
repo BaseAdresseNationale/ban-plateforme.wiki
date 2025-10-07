@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/10/2025 à 18:29:59 UTC
+**Dernière mise à jour :** 07/10/2025 à 19:15:54 UTC
 
-**Dernière mise à jour du markdown :** 07/10/2025 à 18:29:59 UTC
+**Dernière mise à jour du markdown :** 07/10/2025 à 19:15:54 UTC
 
 **Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-07 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-07 | 🔴 Erreur interne - contacter le support |
 | Étretat | `76254` | 2025-10-07 | 🔴 Date mise à jour manquante |
@@ -22,8 +24,6 @@
 | Le Bouscat | `33069` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
 | Bruges | `33075` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
-| Fyé | `72139` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
 | L'Île-Saint-Denis | `93039` | 2025-10-06 | 🔴 Date mise à jour manquante |
 | Saint-Ouen-sur-Seine | `93070` | 2025-10-06 | 🔴 Date mise à jour manquante |
