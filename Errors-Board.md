@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/10/2025 à 18:30:13 UTC
+**Dernière mise à jour :** 08/10/2025 à 19:15:48 UTC
 
-**Dernière mise à jour du markdown :** 08/10/2025 à 18:30:13 UTC
+**Dernière mise à jour du markdown :** 08/10/2025 à 19:15:48 UTC
 
 **Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-08 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-08 | 🔴 Date mise à jour manquante |
 | Étretat | `76254` | 2025-10-08 | 🔴 Date mise à jour manquante |
@@ -21,8 +23,6 @@
 | Bruges | `33075` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Bouliac | `33065` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Pont-l'Évêque | `14514` | 2025-10-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ambarès-et-Lagrave | `33003` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-10-06 | 🔴 Seuil de suppression dépassé |
