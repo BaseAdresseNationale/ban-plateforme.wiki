@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/10/2025 à 21:18:03 UTC
+**Dernière mise à jour :** 08/10/2025 à 22:18:29 UTC
 
-**Dernière mise à jour du markdown :** 08/10/2025 à 21:18:03 UTC
+**Dernière mise à jour du markdown :** 08/10/2025 à 22:18:29 UTC
 
-**Total :** 80 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -63,7 +63,6 @@
 | Le Vieux-Bourg | `22386` | 2025-10-04 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bonnebosq | `14083` | 2025-10-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cuverville | `14215` | 2025-09-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Angerville-l'Orcher | `76014` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Criquetot-l'Esneval | `76196` | 2025-09-30 | 🔴 Date mise à jour manquante |
 | Eckwersheim | `67119` | 2025-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
