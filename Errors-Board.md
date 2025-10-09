@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/10/2025 à 09:21:05 UTC
+**Dernière mise à jour :** 09/10/2025 à 09:21:42 UTC
 
-**Dernière mise à jour du markdown :** 09/10/2025 à 09:21:05 UTC
+**Dernière mise à jour du markdown :** 09/10/2025 à 09:21:42 UTC
 
-**Total :** 62 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Artigues-près-Bordeaux | `33013` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Carbon-Blanc | `33096` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Blanquefort | `33056` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Ambarès-et-Lagrave | `33003` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Bassens | `33032` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Bouliac | `33065` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
@@ -64,9 +69,3 @@
 | Bazouges Cré sur Loir | `72025` | 2025-10-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-08 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-08 | 🔴 Date mise à jour manquante |
-| Étretat | `76254` | 2025-10-08 | 🔴 Date mise à jour manquante |
-| Artigues-près-Bordeaux | `33013` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
-| Carbon-Blanc | `33096` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
-| Bègles | `33039` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
-| Ambarès-et-Lagrave | `33003` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
-| Blanquefort | `33056` | 2025-10-07 | 🔴 Seuil de suppression dépassé |
