@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/10/2025 à 09:21:42 UTC
+**Dernière mise à jour :** 09/10/2025 à 10:21:38 UTC
 
-**Dernière mise à jour du markdown :** 09/10/2025 à 09:21:42 UTC
+**Dernière mise à jour du markdown :** 09/10/2025 à 10:21:38 UTC
 
-**Total :** 61 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
+| Le Bouscat | `33069` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fyé | `72139` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Artigues-près-Bordeaux | `33013` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
@@ -62,10 +67,3 @@
 | Cherval | `24119` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | La Chapelle-Saint-Jean | `24113` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bourrou | `24061` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Le Bouscat | `33069` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
-| Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2025-10-08 | 🔴 Date mise à jour manquante |
-| Saint-Romain-de-Colbosc | `76647` | 2025-10-08 | 🔴 Date mise à jour manquante |
