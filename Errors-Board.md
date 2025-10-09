@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/10/2025 à 18:29:00 UTC
+**Dernière mise à jour :** 09/10/2025 à 19:16:49 UTC
 
-**Dernière mise à jour du markdown :** 09/10/2025 à 18:29:00 UTC
+**Dernière mise à jour du markdown :** 09/10/2025 à 19:16:49 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Combourg | `35085` | 2025-10-09 | 🔴 Erreur interne - contacter le support |
 | Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Le Bouscat | `33069` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Artigues-près-Bordeaux | `33013` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
