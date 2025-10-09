@@ -1,19 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/10/2025 à 07:19:25 UTC
+**Dernière mise à jour :** 09/10/2025 à 08:27:15 UTC
 
-**Dernière mise à jour du markdown :** 09/10/2025 à 07:19:25 UTC
+**Dernière mise à jour du markdown :** 09/10/2025 à 08:27:15 UTC
 
-**Total :** 79 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Bouscat | `33069` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
+| Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
+| Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fyé | `72139` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Trois-Pierres | `76714` | 2025-10-08 | 🔴 Date mise à jour manquante |
 | Saint-Romain-de-Colbosc | `76647` | 2025-10-08 | 🔴 Date mise à jour manquante |
 | Étretat | `76254` | 2025-10-08 | 🔴 Date mise à jour manquante |
-| Le Bouscat | `33069` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Artigues-près-Bordeaux | `33013` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
 | Carbon-Blanc | `33096` | 2025-10-08 | 🔴 Seuil de suppression dépassé |
