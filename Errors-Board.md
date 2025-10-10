@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/10/2025 à 21:16:29 UTC
+**Dernière mise à jour :** 10/10/2025 à 22:17:35 UTC
 
-**Dernière mise à jour du markdown :** 10/10/2025 à 21:16:29 UTC
+**Dernière mise à jour du markdown :** 10/10/2025 à 22:17:35 UTC
 
-**Total :** 61 erreurs
+**Total :** 62 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Courtonne-les-Deux-Églises | `14194` | 2025-10-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fyé | `72139` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
