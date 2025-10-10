@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/10/2025 à 18:28:52 UTC
+**Dernière mise à jour :** 10/10/2025 à 19:15:53 UTC
 
-**Dernière mise à jour du markdown :** 10/10/2025 à 18:28:52 UTC
+**Dernière mise à jour du markdown :** 10/10/2025 à 19:15:53 UTC
 
 **Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Pont-l'Évêque | `14514` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Combourg | `35085` | 2025-10-09 | 🔴 Erreur interne - contacter le support |
 | Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
