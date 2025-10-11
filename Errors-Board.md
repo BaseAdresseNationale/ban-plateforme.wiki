@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/10/2025 à 18:23:51 UTC
+**Dernière mise à jour :** 11/10/2025 à 19:13:22 UTC
 
-**Dernière mise à jour du markdown :** 11/10/2025 à 18:23:51 UTC
+**Dernière mise à jour du markdown :** 11/10/2025 à 19:13:22 UTC
 
 **Total :** 62 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
@@ -40,8 +42,6 @@
 | Saint-Donan | `22287` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
