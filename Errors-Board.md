@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/10/2025 à 07:16:57 UTC
+**Dernière mise à jour :** 12/10/2025 à 08:23:15 UTC
 
-**Dernière mise à jour du markdown :** 12/10/2025 à 07:16:57 UTC
+**Dernière mise à jour du markdown :** 12/10/2025 à 08:23:15 UTC
 
-**Total :** 62 erreurs
+**Total :** 63 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2025-10-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fyé | `72139` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
