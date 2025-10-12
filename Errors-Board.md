@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/10/2025 à 18:25:31 UTC
+**Dernière mise à jour :** 12/10/2025 à 19:14:08 UTC
 
-**Dernière mise à jour du markdown :** 12/10/2025 à 18:25:31 UTC
+**Dernière mise à jour du markdown :** 12/10/2025 à 19:14:08 UTC
 
 **Total :** 64 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fyé | `72139` | 2025-10-12 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2025-10-12 | 🔴 Seuil de suppression dépassé |
 | Le Taillan-Médoc | `33519` | 2025-10-12 | 🔴 addressID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2025-10-12 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
