@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/10/2025 à 07:20:48 UTC
+**Dernière mise à jour :** 13/10/2025 à 08:29:39 UTC
 
-**Dernière mise à jour du markdown :** 13/10/2025 à 07:20:48 UTC
+**Dernière mise à jour du markdown :** 13/10/2025 à 08:29:39 UTC
 
-**Total :** 64 erreurs
+**Total :** 63 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fyé | `72139` | 2025-10-12 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2025-10-12 | 🔴 Seuil de suppression dépassé |
 | Le Taillan-Médoc | `33519` | 2025-10-12 | 🔴 addressID manquant - Consulter rapport de validation |
