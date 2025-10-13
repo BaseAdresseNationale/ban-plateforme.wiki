@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/10/2025 à 15:20:50 UTC
+**Dernière mise à jour :** 13/10/2025 à 16:25:59 UTC
 
-**Dernière mise à jour du markdown :** 13/10/2025 à 15:20:50 UTC
+**Dernière mise à jour du markdown :** 13/10/2025 à 16:25:59 UTC
 
-**Total :** 63 erreurs
+**Total :** 62 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -47,7 +47,6 @@
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
-| Combourg | `35085` | 2025-10-09 | 🔴 Erreur interne - contacter le support |
 | Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Artigues-près-Bordeaux | `33013` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
