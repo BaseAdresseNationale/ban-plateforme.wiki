@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/10/2025 à 08:29:39 UTC
+**Dernière mise à jour :** 13/10/2025 à 09:24:44 UTC
 
-**Dernière mise à jour du markdown :** 13/10/2025 à 08:29:39 UTC
+**Dernière mise à jour du markdown :** 13/10/2025 à 09:24:44 UTC
 
 **Total :** 63 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2025-10-13 | 🔴 Seuil de suppression dépassé |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2025-10-12 | 🔴 Seuil de suppression dépassé |
 | Le Taillan-Médoc | `33519` | 2025-10-12 | 🔴 addressID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2025-10-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
