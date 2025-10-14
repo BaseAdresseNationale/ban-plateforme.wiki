@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2025 à 09:22:28 UTC
+**Dernière mise à jour :** 14/10/2025 à 10:21:40 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2025 à 09:22:28 UTC
+**Dernière mise à jour du markdown :** 14/10/2025 à 10:21:40 UTC
 
-**Total :** 62 erreurs
+**Total :** 63 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2025-10-13 | 🔴 Seuil de suppression dépassé |
