@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2025 à 12:35:25 UTC
+**Dernière mise à jour :** 14/10/2025 à 12:44:26 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2025 à 12:35:25 UTC
+**Dernière mise à jour du markdown :** 14/10/2025 à 12:44:26 UTC
 
-**Total :** 54 erreurs
+**Total :** 52 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -48,8 +48,6 @@
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
-| Ambès | `33004` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bouliac | `33065` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bonnebosq | `14083` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
