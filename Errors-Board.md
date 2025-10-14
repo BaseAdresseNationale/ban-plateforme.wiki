@@ -1,19 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2025 à 11:16:34 UTC
+**Dernière mise à jour :** 14/10/2025 à 12:35:25 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2025 à 11:16:34 UTC
+**Dernière mise à jour du markdown :** 14/10/2025 à 12:35:25 UTC
 
-**Total :** 63 erreurs
+**Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Taillan-Médoc | `33519` | 2025-10-14 | 🔴 addressID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2025-10-13 | 🔴 Seuil de suppression dépassé |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Le Taillan-Médoc | `33519` | 2025-10-12 | 🔴 addressID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
@@ -47,18 +46,10 @@
 | La Méaugon | `22144` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
-| Le Bouscat | `33069` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
-| Artigues-près-Bordeaux | `33013` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Carbon-Blanc | `33096` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Blanquefort | `33056` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Ambarès-et-Lagrave | `33003` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bègles | `33039` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bassens | `33032` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Bouliac | `33065` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Bruges | `33075` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bonnebosq | `14083` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
