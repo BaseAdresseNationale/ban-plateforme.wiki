@@ -1,17 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2025 à 18:29:56 UTC
+**Dernière mise à jour :** 14/10/2025 à 19:16:18 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2025 à 18:29:56 UTC
+**Dernière mise à jour du markdown :** 14/10/2025 à 19:16:18 UTC
 
-**Total :** 52 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Laigné-Saint-Gervais | `72155` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Taillan-Médoc | `33519` | 2025-10-14 | 🔴 addressID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
