@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/10/2025 à 08:28:27 UTC
+**Dernière mise à jour :** 15/10/2025 à 09:22:29 UTC
 
-**Dernière mise à jour du markdown :** 15/10/2025 à 08:28:27 UTC
+**Dernière mise à jour du markdown :** 15/10/2025 à 09:22:29 UTC
 
-**Total :** 54 erreurs
+**Total :** 52 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Moult-Chicheboville | `14456` | 2025-10-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Laigné-Saint-Gervais | `72155` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Taillan-Médoc | `33519` | 2025-10-14 | 🔴 addressID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -48,7 +47,6 @@
 | La Méaugon | `22144` | 2025-10-11 | 🔴 Seuil de suppression dépassé |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
-| Gradignan | `33192` | 2025-10-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sermaises | `45310` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
