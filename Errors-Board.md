@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/10/2025 à 18:29:24 UTC
+**Dernière mise à jour :** 16/10/2025 à 19:14:55 UTC
 
-**Dernière mise à jour du markdown :** 16/10/2025 à 18:29:24 UTC
+**Dernière mise à jour du markdown :** 16/10/2025 à 19:14:55 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Laigné-Saint-Gervais | `72155` | 2025-10-16 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verson | `14738` | 2025-10-15 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Laigné-Saint-Gervais | `72155` | 2025-10-15 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Moult-Chicheboville | `14456` | 2025-10-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
