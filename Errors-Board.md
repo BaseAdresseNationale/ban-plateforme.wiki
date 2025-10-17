@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/10/2025 à 08:27:38 UTC
+**Dernière mise à jour :** 17/10/2025 à 09:21:59 UTC
 
-**Dernière mise à jour du markdown :** 17/10/2025 à 08:27:38 UTC
+**Dernière mise à jour du markdown :** 17/10/2025 à 09:21:59 UTC
 
-**Total :** 53 erreurs
+**Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Omer | `62765` | 2025-10-17 | 🔴 Seuil de suppression dépassé |
 | Moult-Chicheboville | `14456` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Laigné-Saint-Gervais | `72155` | 2025-10-16 | 🔴 Seuil de suppression dépassé |
