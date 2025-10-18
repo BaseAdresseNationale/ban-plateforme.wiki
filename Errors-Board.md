@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/10/2025 à 18:25:51 UTC
+**Dernière mise à jour :** 18/10/2025 à 19:14:07 UTC
 
-**Dernière mise à jour du markdown :** 18/10/2025 à 18:25:51 UTC
+**Dernière mise à jour du markdown :** 18/10/2025 à 19:14:07 UTC
 
 **Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Laigné-Saint-Gervais | `72155` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
+| Bazouges Cré sur Loir | `72025` | 2025-10-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tréveneuc | `22377` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
@@ -39,8 +41,6 @@
 | Hillion | `22081` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Binic-Étables-sur-Mer | `22055` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Langueux | `22106` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
-| Laigné-Saint-Gervais | `72155` | 2025-10-17 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Omer | `62765` | 2025-10-17 | 🔴 Seuil de suppression dépassé |
 | Moult-Chicheboville | `14456` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
