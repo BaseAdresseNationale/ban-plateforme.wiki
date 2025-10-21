@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/10/2025 à 14:19:25 UTC
+**Dernière mise à jour :** 21/10/2025 à 15:20:48 UTC
 
-**Dernière mise à jour du markdown :** 21/10/2025 à 14:19:25 UTC
+**Dernière mise à jour du markdown :** 21/10/2025 à 15:20:48 UTC
 
 **Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Germain-le-Fouilloux | `53224` | 2025-10-21 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-19 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tréveneuc | `22377` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
@@ -55,7 +56,6 @@
 | Bonnebosq | `14083` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Eckwersheim | `67119` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Saint-Germain-le-Fouilloux | `53224` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thénac | `24549` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sadillac | `24359` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Pomport | `24331` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
