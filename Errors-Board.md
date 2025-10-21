@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/10/2025 à 21:18:41 UTC
+**Dernière mise à jour :** 21/10/2025 à 22:17:23 UTC
 
-**Dernière mise à jour du markdown :** 21/10/2025 à 21:18:41 UTC
+**Dernière mise à jour du markdown :** 21/10/2025 à 22:17:23 UTC
 
-**Total :** 54 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Livarot-Pays-d'Auge | `14371` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Thue et Mue | `14098` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Verson | `14738` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-10-21 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-19 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -45,14 +48,12 @@
 | Saint-Omer | `62765` | 2025-10-17 | 🔴 Seuil de suppression dépassé |
 | Moult-Chicheboville | `14456` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Verson | `14738` | 2025-10-15 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-14 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
 | Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sermaises | `45310` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
-| Livarot-Pays-d'Auge | `14371` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bonnebosq | `14083` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Eckwersheim | `67119` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
