@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/10/2025 à 07:19:47 UTC
+**Dernière mise à jour :** 22/10/2025 à 08:30:05 UTC
 
-**Dernière mise à jour du markdown :** 22/10/2025 à 07:19:47 UTC
+**Dernière mise à jour du markdown :** 22/10/2025 à 08:30:05 UTC
 
-**Total :** 55 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Jamme-sur-Sarthe | `72289` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thue et Mue | `14098` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Verson | `14738` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
