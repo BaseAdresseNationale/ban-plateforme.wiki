@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/10/2025 à 11:18:18 UTC
+**Dernière mise à jour :** 22/10/2025 à 12:44:20 UTC
 
-**Dernière mise à jour du markdown :** 22/10/2025 à 11:18:18 UTC
+**Dernière mise à jour du markdown :** 22/10/2025 à 12:44:20 UTC
 
 **Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Fontaine-Française | `21277` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
 | Sainte-Jamme-sur-Sarthe | `72289` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
+| Fontaine-Française | `21277` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thue et Mue | `14098` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Verson | `14738` | 2025-10-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
