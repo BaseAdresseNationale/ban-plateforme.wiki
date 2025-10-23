@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/10/2025 à 07:20:08 UTC
+**Dernière mise à jour :** 23/10/2025 à 08:28:52 UTC
 
-**Dernière mise à jour du markdown :** 23/10/2025 à 07:20:08 UTC
+**Dernière mise à jour du markdown :** 23/10/2025 à 08:28:52 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-10-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mouen | `14454` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thue et Mue | `14098` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -16,7 +17,6 @@
 | Fontaine-Française | `21277` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-10-21 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-19 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tréveneuc | `22377` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
