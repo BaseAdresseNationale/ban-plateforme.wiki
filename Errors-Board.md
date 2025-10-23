@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/10/2025 à 21:17:25 UTC
+**Dernière mise à jour :** 23/10/2025 à 22:18:32 UTC
 
-**Dernière mise à jour du markdown :** 23/10/2025 à 21:17:25 UTC
+**Dernière mise à jour du markdown :** 23/10/2025 à 22:18:32 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Livarot-Pays-d'Auge | `14371` | 2025-10-23 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Livarot-Pays-d'Auge | `14371` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mouen | `14454` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thue et Mue | `14098` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Verson | `14738` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
