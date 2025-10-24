@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/10/2025 à 18:28:17 UTC
+**Dernière mise à jour :** 24/10/2025 à 19:16:33 UTC
 
-**Dernière mise à jour du markdown :** 24/10/2025 à 18:28:17 UTC
+**Dernière mise à jour du markdown :** 24/10/2025 à 19:16:33 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-10-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-10-24 | 🔴 Seuil de suppression dépassé |
 | Eckwersheim | `67119` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-23 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-10-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mouen | `14454` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thue et Mue | `14098` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Verson | `14738` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
