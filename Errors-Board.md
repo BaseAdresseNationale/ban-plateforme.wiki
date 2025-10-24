@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/10/2025 à 03:00:45 UTC
+**Dernière mise à jour :** 24/10/2025 à 04:24:12 UTC
 
-**Dernière mise à jour du markdown :** 24/10/2025 à 03:00:45 UTC
+**Dernière mise à jour du markdown :** 24/10/2025 à 04:24:12 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Eckwersheim | `67119` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Hangenbieten | `67182` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-23 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mouen | `14454` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -55,10 +57,8 @@
 | Bédoin | `84017` | 2025-10-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pont-l'Évêque | `14514` | 2025-10-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-10 | 🔴 Seuil de suppression dépassé |
-| Hangenbieten | `67182` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sermaises | `45310` | 2025-10-09 | 🔴 Seuil de suppression dépassé |
 | Bonnebosq | `14083` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Eckwersheim | `67119` | 2025-10-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Thénac | `24549` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sadillac | `24359` | 2025-10-09 | 🔴 mainTopoID manquant - Consulter rapport de validation |
