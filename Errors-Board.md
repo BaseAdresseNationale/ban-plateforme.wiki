@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/10/2025 à 11:17:54 UTC
+**Dernière mise à jour :** 24/10/2025 à 12:43:51 UTC
 
-**Dernière mise à jour du markdown :** 24/10/2025 à 11:17:54 UTC
+**Dernière mise à jour du markdown :** 24/10/2025 à 12:43:51 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Germain-le-Fouilloux | `53224` | 2025-10-24 | 🔴 Seuil de suppression dépassé |
 | Eckwersheim | `67119` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-23 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -17,7 +18,6 @@
 | Verson | `14738` | 2025-10-22 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sainte-Jamme-sur-Sarthe | `72289` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
 | Fontaine-Française | `21277` | 2025-10-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Germain-le-Fouilloux | `53224` | 2025-10-21 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-19 | 🔴 Seuil de suppression dépassé |
 | Tréveneuc | `22377` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-10-18 | 🔴 Seuil de suppression dépassé |
