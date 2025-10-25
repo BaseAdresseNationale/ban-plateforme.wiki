@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/10/2025 à 18:26:39 UTC
+**Dernière mise à jour :** 25/10/2025 à 19:14:33 UTC
 
-**Dernière mise à jour du markdown :** 25/10/2025 à 18:26:39 UTC
+**Dernière mise à jour du markdown :** 25/10/2025 à 19:14:33 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-10-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
@@ -40,7 +41,6 @@
 | Saint-Donan | `22287` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-24 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-10-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-10-24 | 🔴 Seuil de suppression dépassé |
 | Eckwersheim | `67119` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Hangenbieten | `67182` | 2025-10-24 | 🔴 districtID manquant - Consulter rapport de validation |
