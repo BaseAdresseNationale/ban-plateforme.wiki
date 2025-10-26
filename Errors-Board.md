@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/10/2025 à 19:15:23 UTC
+**Dernière mise à jour :** 26/10/2025 à 20:21:24 UTC
 
-**Dernière mise à jour du markdown :** 26/10/2025 à 19:15:23 UTC
+**Dernière mise à jour du markdown :** 26/10/2025 à 20:21:24 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bazouges Cré sur Loir | `72025` | 2025-10-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bazouges Cré sur Loir | `72025` | 2025-10-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-25 | 🔴 Seuil de suppression dépassé |
