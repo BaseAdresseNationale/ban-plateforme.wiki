@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/10/2025 à 22:19:48 UTC
+**Dernière mise à jour :** 28/10/2025 à 23:18:45 UTC
 
-**Dernière mise à jour du markdown :** 28/10/2025 à 22:19:48 UTC
+**Dernière mise à jour du markdown :** 28/10/2025 à 23:18:45 UTC
 
 **Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Verson | `14738` | 2025-10-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verson | `14738` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
