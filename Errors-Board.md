@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/10/2025 à 22:19:31 UTC
+**Dernière mise à jour :** 29/10/2025 à 23:19:11 UTC
 
-**Dernière mise à jour du markdown :** 29/10/2025 à 22:19:31 UTC
+**Dernière mise à jour du markdown :** 29/10/2025 à 23:19:11 UTC
 
-**Total :** 55 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verson | `14738` | 2025-10-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
