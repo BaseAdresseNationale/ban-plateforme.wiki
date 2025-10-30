@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/10/2025 à 03:11:56 UTC
+**Dernière mise à jour :** 30/10/2025 à 04:24:19 UTC
 
-**Dernière mise à jour du markdown :** 30/10/2025 à 03:11:56 UTC
+**Dernière mise à jour du markdown :** 30/10/2025 à 04:24:19 UTC
 
 **Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verson | `14738` | 2025-10-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -52,7 +53,6 @@
 | Moult-Chicheboville | `14456` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Courtonne-les-Deux-Églises | `14194` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Bédoin | `84017` | 2025-10-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Houplines | `59317` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Pont-l'Évêque | `14514` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sermaises | `45310` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
