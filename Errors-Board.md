@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/10/2025 à 19:15:06 UTC
+**Dernière mise à jour :** 31/10/2025 à 20:22:56 UTC
 
-**Dernière mise à jour du markdown :** 31/10/2025 à 19:15:06 UTC
+**Dernière mise à jour du markdown :** 31/10/2025 à 20:22:56 UTC
 
-**Total :** 57 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-10-31 | 🔴 Seuil de suppression dépassé |
 | Cantenay-Épinard | `49055` | 2025-10-31 | 🔴 Erreur interne - contacter le support |
-| Bazouges Cré sur Loir | `72025` | 2025-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Verson | `14738` | 2025-10-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
