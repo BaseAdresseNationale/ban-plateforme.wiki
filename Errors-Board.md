@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/10/2025 à 22:18:57 UTC
+**Dernière mise à jour :** 31/10/2025 à 23:18:20 UTC
 
-**Dernière mise à jour du markdown :** 31/10/2025 à 22:18:57 UTC
+**Dernière mise à jour du markdown :** 31/10/2025 à 23:18:20 UTC
 
-**Total :** 58 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-10-31 | 🔴 Seuil de suppression dépassé |
 | Cantenay-Épinard | `49055` | 2025-10-31 | 🔴 Erreur interne - contacter le support |
