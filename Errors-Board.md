@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/11/2025 à 19:13:49 UTC
+**Dernière mise à jour :** 01/11/2025 à 20:19:36 UTC
 
-**Dernière mise à jour du markdown :** 01/11/2025 à 19:13:49 UTC
+**Dernière mise à jour du markdown :** 01/11/2025 à 20:19:36 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
@@ -41,8 +43,6 @@
 | La Méaugon | `22144` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-10-31 | 🔴 Seuil de suppression dépassé |
 | Cantenay-Épinard | `49055` | 2025-10-31 | 🔴 Erreur interne - contacter le support |
 | Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
