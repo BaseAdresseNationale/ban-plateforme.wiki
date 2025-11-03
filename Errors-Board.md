@@ -1,15 +1,58 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/11/2025 à 09:25:42 UTC
+**Dernière mise à jour :** 03/11/2025 à 10:24:35 UTC
 
-**Dernière mise à jour du markdown :** 03/11/2025 à 09:25:42 UTC
+**Dernière mise à jour du markdown :** 03/11/2025 à 10:24:35 UTC
 
-**Total :** 60 erreurs
+**Total :** 103 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Joué-sur-Erdre | `44077` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Jans | `44076` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Issé | `44075` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Héric | `44073` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Haute-Goulaine | `44071` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Haie-Fouassière | `44070` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Guenrouet | `44068` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Guémené-Penfao | `44067` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Grandchamp-des-Fontaines | `44066` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Grand-Auverné | `44065` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Gorges | `44064` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Gétigné | `44063` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Le Gâvre | `44062` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fercé | `44058` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fégréac | `44057` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fay-de-Bretagne | `44056` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Erbray | `44054` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Drefféac | `44053` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Derval | `44051` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Crossac | `44050` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Couffé | `44048` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Corsept | `44046` | 2025-11-03 | 🔴 Seuil de suppression dépassé |
+| Cordemais | `44045` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Conquereuil | `44044` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Clisson | `44043` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Chevrolière | `44041` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Château-Thébaud | `44037` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Châteaubriant | `44036` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Chapelle-Launay | `44033` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Chapelle-Heulin | `44032` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Chapelle-Glain | `44031` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Divatte-sur-Loire | `44029` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Boussay | `44022` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Le Cellier | `44028` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Casson | `44027` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Bouvron | `44023` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Bouée | `44019` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Boissière-du-Doré | `44016` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Blain | `44015` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Le Bignon | `44014` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Avessac | `44007` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Ancenis-Saint-Géréon | `44003` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Aigrefeuille-sur-Maine | `44002` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Abbaretz | `44001` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-11-02 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
