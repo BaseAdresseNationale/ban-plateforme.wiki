@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/11/2025 à 15:22:13 UTC
+**Dernière mise à jour :** 03/11/2025 à 16:25:07 UTC
 
-**Dernière mise à jour du markdown :** 03/11/2025 à 15:22:13 UTC
+**Dernière mise à jour du markdown :** 03/11/2025 à 16:25:07 UTC
 
-**Total :** 60 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-03 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -63,8 +64,3 @@
 | Sermaises | `45310` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Bonnebosq | `14083` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Tilly-sur-Seulles | `14692` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Sadillac | `24359` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Pomport | `24331` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cherval | `24119` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| La Chapelle-Saint-Jean | `24113` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bourrou | `24061` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
