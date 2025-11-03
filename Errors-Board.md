@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/11/2025 à 12:44:03 UTC
+**Dernière mise à jour :** 03/11/2025 à 13:31:45 UTC
 
-**Dernière mise à jour du markdown :** 03/11/2025 à 12:44:03 UTC
+**Dernière mise à jour du markdown :** 03/11/2025 à 13:31:45 UTC
 
 **Total :** 500 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Yvré-le-Pôlin | `72385` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
 | Val-de-la-Hune | `72382` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
 | Voivres-lès-le-Mans | `72381` | 2025-11-03 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -507,4 +508,3 @@
 | La Harmoye | `22073` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Saint-Quay-Portrieux | `22325` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Binic-Étables-sur-Mer | `22055` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
-| Quintin | `22262` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
