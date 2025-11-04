@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/11/2025 à 12:47:08 UTC
+**Dernière mise à jour :** 04/11/2025 à 13:34:25 UTC
 
-**Dernière mise à jour du markdown :** 04/11/2025 à 12:47:08 UTC
+**Dernière mise à jour du markdown :** 04/11/2025 à 13:34:25 UTC
 
-**Total :** 56 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -47,7 +47,6 @@
 | La Méaugon | `22144` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cantenay-Épinard | `49055` | 2025-10-31 | 🔴 Erreur interne - contacter le support |
 | Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Livarot-Pays-d'Auge | `14371` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
