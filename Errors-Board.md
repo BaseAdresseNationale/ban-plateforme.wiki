@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/11/2025 à 19:17:11 UTC
+**Dernière mise à jour :** 04/11/2025 à 20:23:57 UTC
 
-**Dernière mise à jour du markdown :** 04/11/2025 à 19:17:11 UTC
+**Dernière mise à jour du markdown :** 04/11/2025 à 20:23:57 UTC
 
 **Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Verson | `14738` | 2025-11-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bazouges Cré sur Loir | `72025` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-11-03 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-03 | 🔴 Seuil de suppression dépassé |
