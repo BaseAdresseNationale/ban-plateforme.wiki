@@ -1,18 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/11/2025 à 22:20:05 UTC
+**Dernière mise à jour :** 05/11/2025 à 23:19:14 UTC
 
-**Dernière mise à jour du markdown :** 05/11/2025 à 22:20:05 UTC
+**Dernière mise à jour du markdown :** 05/11/2025 à 23:19:14 UTC
 
-**Total :** 56 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ouistreham | `14488` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Deauville | `14220` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ifs | `14341` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Blainville-sur-Orne | `14076` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Colombelles | `14167` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Périers-en-Auge | `14494` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-05 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
-| Verson | `14738` | 2025-11-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-03 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
@@ -49,18 +55,9 @@
 | Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bretteville-sur-Odon | `14101` | 2025-10-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Livarot-Pays-d'Auge | `14371` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Thue et Mue | `14098` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mouen | `14454` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Moult-Chicheboville | `14456` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Courtonne-les-Deux-Églises | `14194` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Drap | `06054` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Houplines | `59317` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Pont-l'Évêque | `14514` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sermaises | `45310` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Bonnebosq | `14083` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Tilly-sur-Seulles | `14692` | 2025-10-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
