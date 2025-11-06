@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/11/2025 à 03:14:51 UTC
+**Dernière mise à jour :** 06/11/2025 à 04:27:24 UTC
 
-**Dernière mise à jour du markdown :** 06/11/2025 à 03:14:51 UTC
+**Dernière mise à jour du markdown :** 06/11/2025 à 04:27:24 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Deauville | `14220` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -54,7 +55,6 @@
 | La Méaugon | `22144` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bédoin | `84017` | 2025-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
