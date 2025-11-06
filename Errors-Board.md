@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/11/2025 à 19:17:03 UTC
+**Dernière mise à jour :** 06/11/2025 à 20:23:25 UTC
 
-**Dernière mise à jour du markdown :** 06/11/2025 à 19:17:03 UTC
+**Dernière mise à jour du markdown :** 06/11/2025 à 20:23:25 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -17,8 +19,6 @@
 | Blainville-sur-Orne | `14076` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Colombelles | `14167` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Périers-en-Auge | `14494` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-11-05 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
