@@ -1,24 +1,30 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/11/2025 à 22:19:52 UTC
+**Dernière mise à jour :** 06/11/2025 à 23:18:38 UTC
 
-**Dernière mise à jour du markdown :** 06/11/2025 à 22:19:52 UTC
+**Dernière mise à jour du markdown :** 06/11/2025 à 23:18:38 UTC
 
-**Total :** 53 erreurs
+**Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Blainville-sur-Orne | `14076` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Merville-Franceville-Plage | `14409` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ifs | `14341` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Évrecy | `14257` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Vire Normandie | `14762` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Breuil-en-Bessin | `14103` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Colombelles | `14167` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Deauville | `14220` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Luc-sur-Mer | `14384` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
-| Caen | `14118` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ouistreham | `14488` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Deauville | `14220` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Blainville-sur-Orne | `14076` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Colombelles | `14167` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Périers-en-Auge | `14494` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tours | `37261` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -53,8 +59,6 @@
 | Le Vieux-Bourg | `22386` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | Saint-Donan | `22287` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-01 | 🔴 Seuil de suppression dépassé |
-| Les Monts d'Aunay | `14027` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Grentheville | `14319` | 2025-10-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
