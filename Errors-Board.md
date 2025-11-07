@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/11/2025 à 22:18:45 UTC
+**Dernière mise à jour :** 07/11/2025 à 23:18:03 UTC
 
-**Dernière mise à jour du markdown :** 07/11/2025 à 22:18:45 UTC
+**Dernière mise à jour du markdown :** 07/11/2025 à 23:18:03 UTC
 
 **Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ifs | `14341` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
-| Caen | `14118` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Blainville-sur-Orne | `14076` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Merville-Franceville-Plage | `14409` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Évrecy | `14257` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vire Normandie | `14762` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Breuil-en-Bessin | `14103` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
