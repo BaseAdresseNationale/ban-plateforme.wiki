@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/11/2025 à 14:20:25 UTC
+**Dernière mise à jour :** 07/11/2025 à 15:21:28 UTC
 
-**Dernière mise à jour du markdown :** 07/11/2025 à 14:20:25 UTC
+**Dernière mise à jour du markdown :** 07/11/2025 à 15:21:28 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | La Baconnière | `53015` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -65,4 +66,3 @@
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Drap | `06054` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Houplines | `59317` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Sermaises | `45310` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
