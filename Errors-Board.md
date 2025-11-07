@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/11/2025 à 09:21:35 UTC
+**Dernière mise à jour :** 07/11/2025 à 10:22:59 UTC
 
-**Dernière mise à jour du markdown :** 07/11/2025 à 09:21:35 UTC
+**Dernière mise à jour du markdown :** 07/11/2025 à 10:22:59 UTC
 
-**Total :** 57 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Baconnière | `53015` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
