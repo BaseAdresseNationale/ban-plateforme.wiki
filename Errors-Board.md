@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/11/2025 à 19:17:01 UTC
+**Dernière mise à jour :** 07/11/2025 à 20:20:31 UTC
 
-**Dernière mise à jour du markdown :** 07/11/2025 à 19:17:01 UTC
+**Dernière mise à jour du markdown :** 07/11/2025 à 20:20:31 UTC
 
-**Total :** 58 erreurs
+**Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
-| La Baconnière | `53015` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,8 +24,6 @@
 | Deauville | `14220` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tours | `37261` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
