@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/11/2025 à 19:15:08 UTC
+**Dernière mise à jour :** 08/11/2025 à 20:19:50 UTC
 
-**Dernière mise à jour du markdown :** 08/11/2025 à 19:15:08 UTC
+**Dernière mise à jour du markdown :** 08/11/2025 à 20:19:50 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corsept | `44046` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
@@ -42,8 +44,6 @@
 | Papeete | `98735` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corsept | `44046` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
