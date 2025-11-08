@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/11/2025 à 23:18:03 UTC
+**Dernière mise à jour :** 08/11/2025 à 01:35:58 UTC
 
-**Dernière mise à jour du markdown :** 07/11/2025 à 23:18:03 UTC
+**Dernière mise à jour du markdown :** 08/11/2025 à 01:35:58 UTC
 
-**Total :** 57 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Papeete | `98735` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
