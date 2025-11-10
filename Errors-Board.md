@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/11/2025 à 17:19:31 UTC
+**Dernière mise à jour :** 10/11/2025 à 18:30:43 UTC
 
-**Dernière mise à jour du markdown :** 10/11/2025 à 17:19:31 UTC
+**Dernière mise à jour du markdown :** 10/11/2025 à 18:30:43 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Papeete | `98735` | 2025-11-10 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-09 | 🔴 Seuil de suppression dépassé |
@@ -42,7 +43,6 @@
 | Saint-Bihy | `22276` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Saint-Donan | `22287` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
-| Papeete | `98735` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
