@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/11/2025 à 09:25:19 UTC
+**Dernière mise à jour :** 10/11/2025 à 10:24:51 UTC
 
-**Dernière mise à jour du markdown :** 10/11/2025 à 09:25:19 UTC
+**Dernière mise à jour du markdown :** 10/11/2025 à 10:24:51 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-09 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
@@ -58,7 +59,6 @@
 | Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
-| Tours | `37261` | 2025-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
