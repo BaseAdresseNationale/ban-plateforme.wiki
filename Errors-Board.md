@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/11/2025 à 22:20:15 UTC
+**Dernière mise à jour :** 12/11/2025 à 23:19:46 UTC
 
-**Dernière mise à jour du markdown :** 12/11/2025 à 22:20:15 UTC
+**Dernière mise à jour du markdown :** 12/11/2025 à 23:19:46 UTC
 
 **Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Papeete | `98735` | 2025-11-10 | 🔴 Seuil de suppression dépassé |
@@ -44,7 +46,6 @@
 | Saint-Donan | `22287` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -55,7 +56,6 @@
 | Le Breuil-en-Bessin | `14103` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Colombelles | `14167` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Deauville | `14220` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Luc-sur-Mer | `14384` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
