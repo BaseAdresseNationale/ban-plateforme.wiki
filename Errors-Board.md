@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/11/2025 à 03:13:02 UTC
+**Dernière mise à jour :** 12/11/2025 à 04:25:46 UTC
 
-**Dernière mise à jour du markdown :** 12/11/2025 à 03:13:02 UTC
+**Dernière mise à jour du markdown :** 12/11/2025 à 04:25:46 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2025-11-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bazouges Cré sur Loir | `72025` | 2025-11-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corsept | `44046` | 2025-11-11 | 🔴 Seuil de suppression dépassé |
 | Papeete | `98735` | 2025-11-10 | 🔴 Seuil de suppression dépassé |
@@ -58,7 +59,6 @@
 | Luc-sur-Mer | `14384` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
-| Bédoin | `84017` | 2025-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
