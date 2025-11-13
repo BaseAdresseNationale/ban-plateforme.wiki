@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 09:24:12 UTC
+**Dernière mise à jour :** 13/11/2025 à 10:24:26 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 09:24:12 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 10:24:26 UTC
 
-**Total :** 57 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
@@ -63,5 +65,4 @@
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
-| Drap | `06054` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Houplines | `59317` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
