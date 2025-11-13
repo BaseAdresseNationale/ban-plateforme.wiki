@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 10:24:26 UTC
+**Dernière mise à jour :** 13/11/2025 à 11:19:00 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 10:24:26 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 11:19:00 UTC
 
-**Total :** 58 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
