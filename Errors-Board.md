@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 19:17:05 UTC
+**Dernière mise à jour :** 13/11/2025 à 20:24:15 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 19:17:05 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 20:24:15 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
