@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/11/2025 à 23:19:46 UTC
+**Dernière mise à jour :** 13/11/2025 à 01:43:25 UTC
 
-**Dernière mise à jour du markdown :** 12/11/2025 à 23:19:46 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 01:43:25 UTC
 
 **Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-12 | 🔴 districtID manquant - Consulter rapport de validation |
-| Papeete | `98735` | 2025-11-10 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
