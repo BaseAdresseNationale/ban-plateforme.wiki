@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 17:20:17 UTC
+**Dernière mise à jour :** 13/11/2025 à 18:30:21 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 17:20:17 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 18:30:21 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
