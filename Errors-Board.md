@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 07:20:32 UTC
+**Dernière mise à jour :** 13/11/2025 à 08:28:29 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 07:20:32 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 08:28:29 UTC
 
 **Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -59,7 +60,6 @@
 | Périers-en-Auge | `14494` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-06 | 🔴 Seuil de suppression dépassé |
 | Plouha | `22222` | 2025-11-04 | 🔴 Seuil de suppression dépassé |
-| Roquebrune | `33359` | 2025-11-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Omer | `62765` | 2025-10-27 | 🔴 Seuil de suppression dépassé |
