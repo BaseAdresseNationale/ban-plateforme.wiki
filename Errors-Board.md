@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2025 à 22:20:26 UTC
+**Dernière mise à jour :** 13/11/2025 à 23:19:49 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2025 à 22:20:26 UTC
+**Dernière mise à jour du markdown :** 13/11/2025 à 23:19:49 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ifs | `14341` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
@@ -15,7 +17,6 @@
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -50,7 +51,6 @@
 | Saint-Bihy | `22276` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | Saint-Donan | `22287` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-08 | 🔴 Seuil de suppression dépassé |
-| Caen | `14118` | 2025-11-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
