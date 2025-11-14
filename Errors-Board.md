@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/11/2025 à 09:23:16 UTC
+**Dernière mise à jour :** 14/11/2025 à 10:23:39 UTC
 
-**Dernière mise à jour du markdown :** 14/11/2025 à 09:23:16 UTC
+**Dernière mise à jour du markdown :** 14/11/2025 à 10:23:39 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Val | `83143` | 2025-11-14 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bazouges Cré sur Loir | `72025` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
