@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/11/2025 à 19:17:08 UTC
+**Dernière mise à jour :** 14/11/2025 à 20:23:54 UTC
 
-**Dernière mise à jour du markdown :** 14/11/2025 à 19:17:08 UTC
+**Dernière mise à jour du markdown :** 14/11/2025 à 20:23:54 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val | `83143` | 2025-11-14 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
