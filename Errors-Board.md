@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/11/2025 à 19:14:25 UTC
+**Dernière mise à jour :** 15/11/2025 à 20:20:15 UTC
 
-**Dernière mise à jour du markdown :** 15/11/2025 à 19:14:25 UTC
+**Dernière mise à jour du markdown :** 15/11/2025 à 20:20:15 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bazouges Cré sur Loir | `72025` | 2025-11-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
@@ -41,7 +42,6 @@
 | La Méaugon | `22144` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Vire Normandie | `14762` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bazouges Cré sur Loir | `72025` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val | `83143` | 2025-11-14 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
