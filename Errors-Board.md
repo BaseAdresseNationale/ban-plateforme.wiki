@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/11/2025 à 09:26:29 UTC
+**Dernière mise à jour :** 17/11/2025 à 10:24:53 UTC
 
-**Dernière mise à jour du markdown :** 17/11/2025 à 09:26:29 UTC
+**Dernière mise à jour du markdown :** 17/11/2025 à 10:24:53 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Créances | `50151` | 2025-11-17 | 🔴 Seuil de suppression dépassé |
 | Bazouges Cré sur Loir | `72025` | 2025-11-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
@@ -45,7 +46,6 @@
 | Le Val | `83143` | 2025-11-14 | 🔴 Seuil de suppression dépassé |
 | Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
-| Créances | `50151` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
