@@ -1,15 +1,29 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/11/2025 à 19:16:39 UTC
+**Dernière mise à jour :** 17/11/2025 à 20:24:56 UTC
 
-**Dernière mise à jour du markdown :** 17/11/2025 à 19:16:39 UTC
+**Dernière mise à jour du markdown :** 17/11/2025 à 20:24:56 UTC
 
-**Total :** 60 erreurs
+**Total :** 74 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tiercé | `49347` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Sermaise | `49334` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Seiches-sur-le-Loir | `49333` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Morannes sur Sarthe-Daumeray | `49220` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Montreuil-sur-Loir | `49216` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Montigné-lès-Rairies | `49209` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Marcé | `49188` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Huillé-Lézigné | `49174` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Jarzé Villages | `49163` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Étriché | `49132` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Corzé | `49110` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Cornillé-les-Caves | `49107` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Cheffes | `49090` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| La Chapelle-Saint-Laud | `49076` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Baracé | `49017` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Créances | `50151` | 2025-11-17 | 🔴 Seuil de suppression dépassé |
-| Bazouges Cré sur Loir | `72025` | 2025-11-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
