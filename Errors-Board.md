@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/11/2025 à 22:20:41 UTC
+**Dernière mise à jour :** 18/11/2025 à 23:19:03 UTC
 
-**Dernière mise à jour du markdown :** 18/11/2025 à 22:20:41 UTC
+**Dernière mise à jour du markdown :** 18/11/2025 à 23:19:03 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ifs | `14341` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sermaise | `49334` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Seiches-sur-le-Loir | `49333` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -63,9 +65,7 @@
 | Saint-Donan | `22287` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Vire Normandie | `14762` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val | `83143` | 2025-11-14 | 🔴 Seuil de suppression dépassé |
-| Caen | `14118` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
