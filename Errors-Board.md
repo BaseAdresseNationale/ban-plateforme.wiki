@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/11/2025 à 08:29:10 UTC
+**Dernière mise à jour :** 18/11/2025 à 09:24:12 UTC
 
-**Dernière mise à jour du markdown :** 18/11/2025 à 08:29:10 UTC
+**Dernière mise à jour du markdown :** 18/11/2025 à 09:24:12 UTC
 
 **Total :** 74 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Luc-sur-Mer | `14384` | 2025-11-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -66,7 +67,6 @@
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Tours | `37261` | 2025-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
