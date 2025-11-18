@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/11/2025 à 11:19:35 UTC
+**Dernière mise à jour :** 18/11/2025 à 12:44:09 UTC
 
-**Dernière mise à jour du markdown :** 18/11/2025 à 11:19:35 UTC
+**Dernière mise à jour du markdown :** 18/11/2025 à 12:44:09 UTC
 
-**Total :** 74 erreurs
+**Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Anneville-en-Saire | `50013` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Luc-sur-Mer | `14384` | 2025-11-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
