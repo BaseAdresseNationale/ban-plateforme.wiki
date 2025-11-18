@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/11/2025 à 16:29:17 UTC
+**Dernière mise à jour :** 18/11/2025 à 17:19:46 UTC
 
-**Dernière mise à jour du markdown :** 18/11/2025 à 16:29:17 UTC
+**Dernière mise à jour du markdown :** 18/11/2025 à 17:19:46 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lespinasse | `31293` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
 | Sanary-sur-Mer | `83123` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Trégastel | `22353` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
