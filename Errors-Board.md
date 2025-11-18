@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/11/2025 à 15:24:08 UTC
+**Dernière mise à jour :** 18/11/2025 à 16:29:17 UTC
 
-**Dernière mise à jour du markdown :** 18/11/2025 à 15:24:08 UTC
+**Dernière mise à jour du markdown :** 18/11/2025 à 16:29:17 UTC
 
-**Total :** 76 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sanary-sur-Mer | `83123` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Trégastel | `22353` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
