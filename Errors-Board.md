@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/11/2025 à 03:12:33 UTC
+**Dernière mise à jour :** 19/11/2025 à 04:25:46 UTC
 
-**Dernière mise à jour du markdown :** 19/11/2025 à 03:12:33 UTC
+**Dernière mise à jour du markdown :** 19/11/2025 à 04:25:46 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2025-11-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -30,7 +31,6 @@
 | Trégastel | `22353` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bédoin | `84017` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Luc-sur-Mer | `14384` | 2025-11-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Créances | `50151` | 2025-11-17 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
