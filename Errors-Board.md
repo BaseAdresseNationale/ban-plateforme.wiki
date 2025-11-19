@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/11/2025 à 15:22:58 UTC
+**Dernière mise à jour :** 19/11/2025 à 16:28:36 UTC
 
-**Dernière mise à jour du markdown :** 19/11/2025 à 15:22:58 UTC
+**Dernière mise à jour du markdown :** 19/11/2025 à 16:28:36 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Brieuc | `22278` | 2025-11-19 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -57,7 +58,6 @@
 | Trémuson | `22372` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Plœuc-L'Hermitage | `22203` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Plédran | `22176` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Brieuc | `22278` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Brandan | `22277` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Bihy | `22276` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
 | Langueux | `22106` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
