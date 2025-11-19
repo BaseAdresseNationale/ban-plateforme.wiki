@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/11/2025 à 22:20:08 UTC
+**Dernière mise à jour :** 19/11/2025 à 23:19:29 UTC
 
-**Dernière mise à jour du markdown :** 19/11/2025 à 22:20:08 UTC
+**Dernière mise à jour du markdown :** 19/11/2025 à 23:19:29 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ifs | `14341` | 2025-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sermaise | `49334` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Seiches-sur-le-Loir | `49333` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -26,7 +27,6 @@
 | Saint-Brieuc | `22278` | 2025-11-19 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lespinasse | `31293` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
 | Sanary-sur-Mer | `83123` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Trégastel | `22353` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
