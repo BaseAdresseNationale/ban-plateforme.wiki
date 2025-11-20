@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/11/2025 à 07:20:33 UTC
+**Dernière mise à jour :** 20/11/2025 à 08:29:33 UTC
 
-**Dernière mise à jour du markdown :** 20/11/2025 à 07:20:33 UTC
+**Dernière mise à jour du markdown :** 20/11/2025 à 08:29:33 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sermaise | `49334` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -70,7 +71,6 @@
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Drap | `06054` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Fouilloux | `53224` | 2025-11-13 | 🔴 Seuil de suppression dépassé |
-| Roquebrune | `33359` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sermaises | `45310` | 2025-11-07 | 🔴 Seuil de suppression dépassé |
 | Hérouville-Saint-Clair | `14327` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ouistreham | `14488` | 2025-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
