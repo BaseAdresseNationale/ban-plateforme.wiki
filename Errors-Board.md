@@ -1,31 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/11/2025 à 14:21:11 UTC
+**Dernière mise à jour :** 20/11/2025 à 15:23:01 UTC
 
-**Dernière mise à jour du markdown :** 20/11/2025 à 14:21:11 UTC
+**Dernière mise à jour du markdown :** 20/11/2025 à 15:23:01 UTC
 
-**Total :** 78 erreurs
+**Total :** 63 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Tours | `37261` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Tiercé | `49347` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Sermaise | `49334` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Seiches-sur-le-Loir | `49333` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Morannes sur Sarthe-Daumeray | `49220` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Montreuil-sur-Loir | `49216` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Montigné-lès-Rairies | `49209` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Marcé | `49188` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Huillé-Lézigné | `49174` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Jarzé Villages | `49163` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Étriché | `49132` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Corzé | `49110` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cornillé-les-Caves | `49107` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cheffes | `49090` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| La Chapelle-Saint-Laud | `49076` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Baracé | `49017` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Brieuc | `22278` | 2025-11-19 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-11-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Caen | `14118` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
