@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/11/2025 à 13:31:08 UTC
+**Dernière mise à jour :** 20/11/2025 à 14:21:11 UTC
 
-**Dernière mise à jour du markdown :** 20/11/2025 à 13:31:08 UTC
+**Dernière mise à jour du markdown :** 20/11/2025 à 14:21:11 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ifs | `14341` | 2025-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2025-11-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -32,7 +33,6 @@
 | Sanary-sur-Mer | `83123` | 2025-11-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Trégastel | `22353` | 2025-11-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-18 | 🔴 Seuil de suppression dépassé |
-| Tours | `37261` | 2025-11-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Luc-sur-Mer | `14384` | 2025-11-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Créances | `50151` | 2025-11-17 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-15 | 🔴 Seuil de suppression dépassé |
