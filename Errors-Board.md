@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/11/2025 à 22:20:14 UTC
+**Dernière mise à jour :** 21/11/2025 à 23:18:59 UTC
 
-**Dernière mise à jour du markdown :** 21/11/2025 à 22:20:14 UTC
+**Dernière mise à jour du markdown :** 21/11/2025 à 23:18:59 UTC
 
-**Total :** 53 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Caen | `14118` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
+| Escoville | `14246` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
+| Colombelles | `14167` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Mollkirch | `67299` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Soulgé-sur-Ouette | `53262` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
