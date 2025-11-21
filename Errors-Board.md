@@ -1,22 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/11/2025 à 13:11:37 UTC
+**Dernière mise à jour :** 21/11/2025 à 13:20:54 UTC
 
-**Dernière mise à jour du markdown :** 21/11/2025 à 13:11:37 UTC
+**Dernière mise à jour du markdown :** 21/11/2025 à 13:20:54 UTC
 
-**Total :** 64 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Vire Normandie | `14762` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Périers-en-Auge | `14494` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ouistreham | `14488` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Merville-Franceville-Plage | `14409` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ifs | `14341` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Hérouville-Saint-Clair | `14327` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Évrecy | `14257` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Deauville | `14220` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Colombelles | `14167` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Caen | `14118` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Breuil-en-Bessin | `14103` | 2025-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mollkirch | `67299` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
