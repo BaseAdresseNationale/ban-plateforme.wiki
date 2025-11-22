@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/11/2025 à 15:18:42 UTC
+**Dernière mise à jour :** 22/11/2025 à 16:24:05 UTC
 
-**Dernière mise à jour du markdown :** 22/11/2025 à 15:18:42 UTC
+**Dernière mise à jour du markdown :** 22/11/2025 à 16:24:05 UTC
 
 **Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Caen | `14118` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Escoville | `14246` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Colombelles | `14167` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Mollkirch | `67299` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Soulgé-sur-Ouette | `53262` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Tours | `37261` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespinasse | `31293` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
