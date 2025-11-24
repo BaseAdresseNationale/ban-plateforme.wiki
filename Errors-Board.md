@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/11/2025 à 11:18:50 UTC
+**Dernière mise à jour :** 24/11/2025 à 11:50:03 UTC
 
-**Dernière mise à jour du markdown :** 24/11/2025 à 11:18:50 UTC
+**Dernière mise à jour du markdown :** 24/11/2025 à 11:50:03 UTC
 
-**Total :** 56 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -42,9 +42,6 @@
 | Saint-Donan | `22287` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | La Méaugon | `22144` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | Mollkirch | `67299` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Caen | `14118` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
-| Escoville | `14246` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
-| Colombelles | `14167` | 2025-11-21 | 🔴 Seuil de suppression dépassé |
 | Soulgé-sur-Ouette | `53262` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-20 | 🔴 districtID manquant - Consulter rapport de validation |
