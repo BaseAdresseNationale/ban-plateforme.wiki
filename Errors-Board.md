@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/11/2025 à 06:33:23 UTC
+**Dernière mise à jour :** 24/11/2025 à 07:20:54 UTC
 
-**Dernière mise à jour du markdown :** 24/11/2025 à 06:33:23 UTC
+**Dernière mise à jour du markdown :** 24/11/2025 à 07:20:54 UTC
 
 **Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sanary-sur-Mer | `83123` | 2025-11-24 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | Plaine-Haute | `22170` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | Hillion | `22081` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
@@ -48,7 +49,6 @@
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespinasse | `31293` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Sanary-sur-Mer | `83123` | 2025-11-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Trégastel | `22353` | 2025-11-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Chavagnac | `15047` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
