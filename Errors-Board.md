@@ -1,46 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/11/2025 à 16:24:41 UTC
+**Dernière mise à jour :** 24/11/2025 à 17:20:06 UTC
 
-**Dernière mise à jour du markdown :** 24/11/2025 à 16:24:41 UTC
+**Dernière mise à jour du markdown :** 24/11/2025 à 17:20:06 UTC
 
-**Total :** 53 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Tour-sur-Orb | `34312` | 2025-11-24 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sanary-sur-Mer | `83123` | 2025-11-24 | 🔴 Seuil de suppression dépassé |
-| Le Leslay | `22126` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plaine-Haute | `22170` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Hillion | `22081` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Ploufragan | `22215` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Tréveneuc | `22377` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Gildas | `22291` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| La Harmoye | `22073` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Quay-Portrieux | `22325` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Binic-Étables-sur-Mer | `22055` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Quintin | `22262` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Le Fœil | `22059` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Le Bodéo | `22009` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plourhan | `22232` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Pordic | `22251` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Lanfains | `22099` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Yffiniac | `22389` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Lantic | `22117` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plaintel | `22171` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Carreuc | `22281` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plérin | `22187` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Trégueux | `22360` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Trémuson | `22372` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plœuc-L'Hermitage | `22203` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Plédran | `22176` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Brandan | `22277` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Brieuc | `22278` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Langueux | `22106` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Bihy | `22276` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Le Vieux-Bourg | `22386` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Donan | `22287` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
-| La Méaugon | `22144` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | Mollkirch | `67299` | 2025-11-22 | 🔴 Seuil de suppression dépassé |
 | Soulgé-sur-Ouette | `53262` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
