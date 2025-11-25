@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/11/2025 à 22:21:22 UTC
+**Dernière mise à jour :** 25/11/2025 à 23:19:27 UTC
 
-**Dernière mise à jour du markdown :** 25/11/2025 à 22:21:22 UTC
+**Dernière mise à jour du markdown :** 25/11/2025 à 23:19:27 UTC
 
-**Total :** 16 erreurs
+**Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cuverville | `14215` | 2025-11-25 | 🔴 Seuil de suppression dépassé |
+| Agy | `14003` | 2025-11-25 | 🔴 Seuil de suppression dépassé |
 | Soulgé-sur-Ouette | `53262` | 2025-11-25 | 🔴 Seuil de suppression dépassé |
 | La Tour-sur-Orb | `34312` | 2025-11-25 | 🔴 Seuil de suppression dépassé |
 | Rainvillers | `60523` | 2025-11-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
