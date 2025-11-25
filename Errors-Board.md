@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/11/2025 à 15:24:15 UTC
+**Dernière mise à jour :** 25/11/2025 à 16:29:09 UTC
 
-**Dernière mise à jour du markdown :** 25/11/2025 à 15:24:15 UTC
+**Dernière mise à jour du markdown :** 25/11/2025 à 16:29:09 UTC
 
-**Total :** 20 erreurs
+**Total :** 16 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,11 +20,7 @@
 | Chavagnac | `15047` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Créances | `50151` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Le Val | `83143` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Germain-le-Fouilloux | `53224` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Plouha | `22222` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Fontaine-Française | `21277` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Omer | `62765` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Drap | `06054` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
-| Houplines | `59317` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
