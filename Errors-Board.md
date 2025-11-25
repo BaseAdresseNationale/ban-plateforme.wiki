@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/11/2025 à 09:25:25 UTC
+**Dernière mise à jour :** 25/11/2025 à 10:26:00 UTC
 
-**Dernière mise à jour du markdown :** 25/11/2025 à 09:25:25 UTC
+**Dernière mise à jour du markdown :** 25/11/2025 à 10:26:00 UTC
 
-**Total :** 22 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rainvillers | `60523` | 2025-11-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Tour-sur-Orb | `34312` | 2025-11-24 | 🔴 Seuil de suppression dépassé |
 | Tours | `37261` | 2025-11-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sanary-sur-Mer | `83123` | 2025-11-24 | 🔴 Seuil de suppression dépassé |
