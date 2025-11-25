@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/11/2025 à 08:30:35 UTC
+**Dernière mise à jour :** 25/11/2025 à 09:25:25 UTC
 
-**Dernière mise à jour du markdown :** 25/11/2025 à 08:30:35 UTC
+**Dernière mise à jour du markdown :** 25/11/2025 à 09:25:25 UTC
 
-**Total :** 23 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,7 +15,6 @@
 | Soulgé-sur-Ouette | `53262` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Roquebrune | `33359` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-11-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Lespinasse | `31293` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Trégastel | `22353` | 2025-11-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Anneville-en-Saire | `50013` | 2025-11-20 | 🔴 Seuil de suppression dépassé |
 | Chavagnac | `15047` | 2025-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
