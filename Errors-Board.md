@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/12/2025 à 22:21:09 UTC
+**Dernière mise à jour :** 01/12/2025 à 23:20:12 UTC
 
-**Dernière mise à jour du markdown :** 01/12/2025 à 22:21:09 UTC
+**Dernière mise à jour du markdown :** 01/12/2025 à 23:20:12 UTC
 
-**Total :** 16 erreurs
+**Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Germain-le-Vasson | `14589` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
+| Frénouville | `14287` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | Bayonne | `64102` | 2025-12-01 | 🔴 addressID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soulgé-sur-Ouette | `53262` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
