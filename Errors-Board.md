@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/12/2025 à 08:32:29 UTC
+**Dernière mise à jour :** 02/12/2025 à 09:27:58 UTC
 
-**Dernière mise à jour du markdown :** 02/12/2025 à 08:32:29 UTC
+**Dernière mise à jour du markdown :** 02/12/2025 à 09:27:58 UTC
 
-**Total :** 18 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Saint-Germain-le-Vasson | `14589` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | Frénouville | `14287` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | Bayonne | `64102` | 2025-12-01 | 🔴 addressID manquant - Consulter rapport de validation |
