@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/12/2025 à 16:30:58 UTC
+**Dernière mise à jour :** 02/12/2025 à 16:35:57 UTC
 
-**Dernière mise à jour du markdown :** 02/12/2025 à 16:30:58 UTC
+**Dernière mise à jour du markdown :** 02/12/2025 à 16:35:57 UTC
 
-**Total :** 15 erreurs
+**Total :** 14 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Rainvillers | `60523` | 2025-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Soulgé-sur-Ouette | `53262` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | La Tour-sur-Orb | `34312` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | Mollkirch | `67299` | 2025-12-01 | 🔴 Seuil de suppression dépassé |
 | Sainte-Anastasie | `15171` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
