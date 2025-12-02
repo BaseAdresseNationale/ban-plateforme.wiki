@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/12/2025 à 22:18:41 UTC
+**Dernière mise à jour :** 02/12/2025 à 23:19:40 UTC
 
-**Dernière mise à jour du markdown :** 02/12/2025 à 22:18:41 UTC
+**Dernière mise à jour du markdown :** 02/12/2025 à 23:19:40 UTC
 
-**Total :** 14 erreurs
+**Total :** 15 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gonneville-en-Auge | `14306` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Rainvillers | `60523` | 2025-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
