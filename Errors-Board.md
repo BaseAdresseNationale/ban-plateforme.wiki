@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/12/2025 à 22:21:49 UTC
+**Dernière mise à jour :** 03/12/2025 à 23:18:32 UTC
 
-**Dernière mise à jour du markdown :** 03/12/2025 à 22:21:49 UTC
+**Dernière mise à jour du markdown :** 03/12/2025 à 23:18:32 UTC
 
-**Total :** 7 erreurs
+**Total :** 10 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Touques | `14699` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
+| Laize-Clinchamps | `14349` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
+| Espins | `14248` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Anastasie | `15171` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
