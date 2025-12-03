@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/12/2025 à 14:22:59 UTC
+**Dernière mise à jour :** 03/12/2025 à 15:25:18 UTC
 
-**Dernière mise à jour du markdown :** 03/12/2025 à 14:22:59 UTC
+**Dernière mise à jour du markdown :** 03/12/2025 à 15:25:18 UTC
 
-**Total :** 8 erreurs
+**Total :** 7 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Rainvillers | `60523` | 2025-12-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Anastasie | `15171` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
