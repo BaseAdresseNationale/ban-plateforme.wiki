@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/12/2025 à 09:26:46 UTC
+**Dernière mise à jour :** 04/12/2025 à 10:26:18 UTC
 
-**Dernière mise à jour du markdown :** 04/12/2025 à 09:26:46 UTC
+**Dernière mise à jour du markdown :** 04/12/2025 à 10:26:18 UTC
 
-**Total :** 10 erreurs
+**Total :** 11 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Besain | `39050` | 2025-12-04 | 🔴 Seuil de suppression dépassé |
 | Touques | `14699` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
 | Laize-Clinchamps | `14349` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
 | Espins | `14248` | 2025-12-03 | 🔴 Seuil de suppression dépassé |
