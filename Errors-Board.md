@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/12/2025 à 21:19:35 UTC
+**Dernière mise à jour :** 05/12/2025 à 22:20:16 UTC
 
-**Dernière mise à jour du markdown :** 05/12/2025 à 21:19:35 UTC
+**Dernière mise à jour du markdown :** 05/12/2025 à 22:20:16 UTC
 
-**Total :** 8 erreurs
+**Total :** 9 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Papeete | `98735` | 2025-12-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Besain | `39050` | 2025-12-04 | 🔴 Seuil de suppression dépassé |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
