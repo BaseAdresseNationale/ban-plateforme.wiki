@@ -1,16 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/12/2025 à 09:30:05 UTC
+**Dernière mise à jour :** 08/12/2025 à 10:25:39 UTC
 
-**Dernière mise à jour du markdown :** 08/12/2025 à 09:30:05 UTC
+**Dernière mise à jour du markdown :** 08/12/2025 à 10:25:39 UTC
 
-**Total :** 10 erreurs
+**Total :** 9 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Chamalières | `63075` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Papeete | `98735` | 2025-12-05 | 🔴 districtID manquant - Consulter rapport de validation |
-| Besain | `39050` | 2025-12-04 | 🔴 Seuil de suppression dépassé |
 | Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Anastasie | `15171` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
