@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/12/2025 à 11:20:27 UTC
+**Dernière mise à jour :** 09/12/2025 à 12:48:18 UTC
 
-**Dernière mise à jour du markdown :** 09/12/2025 à 11:20:27 UTC
+**Dernière mise à jour du markdown :** 09/12/2025 à 12:48:18 UTC
 
-**Total :** 10 erreurs
+**Total :** 11 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Celles | `15031` | 2025-12-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-12-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Bômer-les-Forges | `61369` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
