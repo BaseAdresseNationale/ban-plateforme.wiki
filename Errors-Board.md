@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/12/2025 à 14:24:55 UTC
+**Dernière mise à jour :** 10/12/2025 à 15:27:17 UTC
 
-**Dernière mise à jour du markdown :** 10/12/2025 à 14:24:55 UTC
+**Dernière mise à jour du markdown :** 10/12/2025 à 15:27:17 UTC
 
-**Total :** 9 erreurs
+**Total :** 8 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Chalinargues | `15035` | 2025-12-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2025-12-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Bômer-les-Forges | `61369` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
