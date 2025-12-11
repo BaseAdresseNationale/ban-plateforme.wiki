@@ -1,17 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/12/2025 à 09:27:46 UTC
+**Dernière mise à jour :** 11/12/2025 à 10:26:53 UTC
 
-**Dernière mise à jour du markdown :** 11/12/2025 à 09:27:46 UTC
+**Dernière mise à jour du markdown :** 11/12/2025 à 10:26:53 UTC
 
-**Total :** 7 erreurs
+**Total :** 15 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bédoin | `84017` | 2025-12-09 | 🔴 districtID manquant - Consulter rapport de validation |
-| Chamalières | `63075` | 2025-12-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Papeete | `98735` | 2025-12-05 | 🔴 districtID manquant - Consulter rapport de validation |
-| Châtres | `77104` | 2025-12-02 | 🔴 Seuil de suppression dépassé |
-| Châteauvieux | `05037` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Roquebrune | `33359` | 2025-12-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Pierrefiques | `76501` | 2025-12-11 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
+| Les Trois-Pierres | `76714` | 2025-12-11 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
+| Saint-Romain-de-Colbosc | `76647` | 2025-12-11 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
+| Cauville-sur-Mer | `76167` | 2025-12-11 | 🔴 Cauville-sur-Mer (76167 / 2a9e50df-8bac-4256-bb3a-045d56ea1ae2) |
+| Saint-Aubin-Routot | `76563` | 2025-12-11 | 🔴 Saint-Aubin-Routot (76563 / fad5a9e4-95b6-4cc7-b41e-f1a77601f62a) |
+| Étretat | `76254` | 2025-12-11 | 🔴 Étretat (76254 / 3abae039-33ec-4450-9ee8-13a86b227936) |
+| Gainneville | `76296` | 2025-12-11 | 🔴 Gainneville (76296 / 7c4e21d4-c5ee-4a53-a41a-1f543325b7f3) |
+| Le Havre | `76351` | 2025-12-11 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
+| Bédoin | `84017` | 2025-12-11 | 🔴 districtID manquant - Consulter rapport de validation |
+| Chamalières | `63075` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Papeete | `98735` | 2025-12-11 | 🔴 districtID manquant - Consulter rapport de validation |
+| Châtres | `77104` | 2025-12-11 | 🔴 Seuil de suppression dépassé |
+| Châteauvieux | `05037` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Roquebrune | `33359` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
