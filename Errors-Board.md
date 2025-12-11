@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/12/2025 à 12:50:04 UTC
+**Dernière mise à jour :** 11/12/2025 à 13:40:07 UTC
 
-**Dernière mise à jour du markdown :** 11/12/2025 à 12:50:04 UTC
+**Dernière mise à jour du markdown :** 11/12/2025 à 13:40:07 UTC
 
-**Total :** 17 erreurs
+**Total :** 21 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Loire-Authion | `49307` | 2025-12-11 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
+| Longuenée-en-Anjou | `49200` | 2025-12-11 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
+| Trélazé | `49353` | 2025-12-11 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
+| Bellême | `61038` | 2025-12-11 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
 | Saint-Denis-en-Val | `45274` | 2025-12-11 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Chécy | `45089` | 2025-12-11 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
 | Pierrefiques | `76501` | 2025-12-11 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
