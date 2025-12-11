@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/12/2025 à 18:32:49 UTC
+**Dernière mise à jour :** 11/12/2025 à 19:20:28 UTC
 
-**Dernière mise à jour du markdown :** 11/12/2025 à 18:32:49 UTC
+**Dernière mise à jour du markdown :** 11/12/2025 à 19:20:28 UTC
 
-**Total :** 21 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Colmar | `68066` | 2025-12-11 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-11 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-11 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Trélazé | `49353` | 2025-12-11 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
