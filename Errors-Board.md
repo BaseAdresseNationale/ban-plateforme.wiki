@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/12/2025 à 11:20:22 UTC
+**Dernière mise à jour :** 11/12/2025 à 12:50:04 UTC
 
-**Dernière mise à jour du markdown :** 11/12/2025 à 11:20:22 UTC
+**Dernière mise à jour du markdown :** 11/12/2025 à 12:50:04 UTC
 
-**Total :** 15 erreurs
+**Total :** 17 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Denis-en-Val | `45274` | 2025-12-11 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
+| Chécy | `45089` | 2025-12-11 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
 | Pierrefiques | `76501` | 2025-12-11 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-11 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
 | Saint-Romain-de-Colbosc | `76647` | 2025-12-11 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
