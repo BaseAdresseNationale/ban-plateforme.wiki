@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/12/2025 à 19:18:12 UTC
+**Dernière mise à jour :** 12/12/2025 à 20:25:08 UTC
 
-**Dernière mise à jour du markdown :** 12/12/2025 à 19:18:12 UTC
+**Dernière mise à jour du markdown :** 12/12/2025 à 20:25:08 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-12 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
@@ -25,7 +26,6 @@
 | Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Rezé | `44143` | 2025-12-12 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
-| Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
