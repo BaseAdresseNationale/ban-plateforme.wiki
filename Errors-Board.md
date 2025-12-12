@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/12/2025 à 07:24:37 UTC
+**Dernière mise à jour :** 12/12/2025 à 08:32:11 UTC
 
-**Dernière mise à jour du markdown :** 12/12/2025 à 07:24:37 UTC
+**Dernière mise à jour du markdown :** 12/12/2025 à 08:32:11 UTC
 
-**Total :** 24 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
+| Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
+| Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Rezé | `44143` | 2025-12-12 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Rouans | `44145` | 2025-12-11 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Colmar | `68066` | 2025-12-11 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
