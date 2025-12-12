@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/12/2025 à 03:24:37 UTC
+**Dernière mise à jour :** 12/12/2025 à 04:34:48 UTC
 
-**Dernière mise à jour du markdown :** 12/12/2025 à 03:24:37 UTC
+**Dernière mise à jour du markdown :** 12/12/2025 à 04:34:48 UTC
 
-**Total :** 23 erreurs
+**Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rezé | `44143` | 2025-12-12 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Rouans | `44145` | 2025-12-11 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Colmar | `68066` | 2025-12-11 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-11 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
