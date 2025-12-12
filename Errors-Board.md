@@ -1,14 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/12/2025 à 13:35:48 UTC
+**Dernière mise à jour :** 12/12/2025 à 14:20:25 UTC
 
-**Dernière mise à jour du markdown :** 12/12/2025 à 13:35:48 UTC
+**Dernière mise à jour du markdown :** 12/12/2025 à 14:20:25 UTC
 
-**Total :** 28 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Aubière | `63014` | 2025-12-12 | 🔴 Aubière (63014 / 0bb3b9da-f72f-456e-acf0-bd9f720948cc) |
+| Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
+| Saint-Léger-de-Linières | `49298` | 2025-12-12 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
+| Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Pierrefiques | `76501` | 2025-12-12 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-12 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
@@ -27,7 +29,6 @@
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
-| Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
 | Chécy | `45089` | 2025-12-12 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
 | Bédoin | `84017` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -35,4 +36,5 @@
 | Châtres | `77104` | 2025-12-12 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Aubière | `63014` | 2025-12-12 | 🔴 Aubière (63014 / 0bb3b9da-f72f-456e-acf0-bd9f720948cc) |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
