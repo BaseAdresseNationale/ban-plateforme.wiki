@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/12/2025 à 10:25:13 UTC
+**Dernière mise à jour :** 12/12/2025 à 11:21:13 UTC
 
-**Dernière mise à jour du markdown :** 12/12/2025 à 10:25:13 UTC
+**Dernière mise à jour du markdown :** 12/12/2025 à 11:21:13 UTC
 
-**Total :** 28 erreurs
+**Total :** 27 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -18,21 +18,20 @@
 | Le Havre | `76351` | 2025-12-12 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
-| Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
+| Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Rezé | `44143` | 2025-12-12 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
-| Rouans | `44145` | 2025-12-11 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
-| Colmar | `68066` | 2025-12-11 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
-| Loire-Authion | `49307` | 2025-12-11 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
-| Longuenée-en-Anjou | `49200` | 2025-12-11 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
-| Trélazé | `49353` | 2025-12-11 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
-| Bellême | `61038` | 2025-12-11 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
-| Saint-Denis-en-Val | `45274` | 2025-12-11 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Chécy | `45089` | 2025-12-11 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
-| Bédoin | `84017` | 2025-12-11 | 🔴 districtID manquant - Consulter rapport de validation |
-| Chamalières | `63075` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Papeete | `98735` | 2025-12-11 | 🔴 districtID manquant - Consulter rapport de validation |
-| Châtres | `77104` | 2025-12-11 | 🔴 Seuil de suppression dépassé |
-| Châteauvieux | `05037` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Roquebrune | `33359` | 2025-12-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
+| Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
+| Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
+| Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
+| Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
+| Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
+| Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
+| Chécy | `45089` | 2025-12-12 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
+| Bédoin | `84017` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
+| Papeete | `98735` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
+| Châtres | `77104` | 2025-12-12 | 🔴 Seuil de suppression dépassé |
+| Châteauvieux | `05037` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Roquebrune | `33359` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
