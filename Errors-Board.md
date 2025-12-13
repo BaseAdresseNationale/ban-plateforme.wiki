@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/12/2025 à 13:28:07 UTC
+**Dernière mise à jour :** 13/12/2025 à 14:19:10 UTC
 
-**Dernière mise à jour du markdown :** 13/12/2025 à 13:28:07 UTC
+**Dernière mise à jour du markdown :** 13/12/2025 à 14:19:10 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
+| Trélazé | `49353` | 2025-12-13 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-13 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
@@ -21,8 +23,6 @@
 | Le Havre | `76351` | 2025-12-13 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
 | Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
-| Saint-Léger-de-Linières | `49298` | 2025-12-12 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
-| Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
