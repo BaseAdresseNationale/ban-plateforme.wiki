@@ -1,26 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/12/2025 à 09:20:30 UTC
+**Dernière mise à jour :** 13/12/2025 à 10:20:56 UTC
 
-**Dernière mise à jour du markdown :** 13/12/2025 à 09:20:30 UTC
+**Dernière mise à jour du markdown :** 13/12/2025 à 10:20:56 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrefiques | `76501` | 2025-12-13 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
+| Les Trois-Pierres | `76714` | 2025-12-13 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
+| Saint-Romain-de-Colbosc | `76647` | 2025-12-13 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
+| Cauville-sur-Mer | `76167` | 2025-12-13 | 🔴 Cauville-sur-Mer (76167 / 2a9e50df-8bac-4256-bb3a-045d56ea1ae2) |
+| Saint-Aubin-Routot | `76563` | 2025-12-13 | 🔴 Saint-Aubin-Routot (76563 / fad5a9e4-95b6-4cc7-b41e-f1a77601f62a) |
+| Étretat | `76254` | 2025-12-13 | 🔴 Étretat (76254 / 3abae039-33ec-4450-9ee8-13a86b227936) |
+| Gainneville | `76296` | 2025-12-13 | 🔴 Gainneville (76296 / 7c4e21d4-c5ee-4a53-a41a-1f543325b7f3) |
+| Le Havre | `76351` | 2025-12-13 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
 | Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-12 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Trélazé | `49353` | 2025-12-12 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Pierrefiques | `76501` | 2025-12-12 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
-| Les Trois-Pierres | `76714` | 2025-12-12 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
-| Saint-Romain-de-Colbosc | `76647` | 2025-12-12 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
-| Cauville-sur-Mer | `76167` | 2025-12-12 | 🔴 Cauville-sur-Mer (76167 / 2a9e50df-8bac-4256-bb3a-045d56ea1ae2) |
-| Saint-Aubin-Routot | `76563` | 2025-12-12 | 🔴 Saint-Aubin-Routot (76563 / fad5a9e4-95b6-4cc7-b41e-f1a77601f62a) |
-| Étretat | `76254` | 2025-12-12 | 🔴 Étretat (76254 / 3abae039-33ec-4450-9ee8-13a86b227936) |
-| Gainneville | `76296` | 2025-12-12 | 🔴 Gainneville (76296 / 7c4e21d4-c5ee-4a53-a41a-1f543325b7f3) |
-| Le Havre | `76351` | 2025-12-12 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
 | Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
