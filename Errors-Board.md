@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/12/2025 à 11:16:57 UTC
+**Dernière mise à jour :** 13/12/2025 à 12:41:10 UTC
 
-**Dernière mise à jour du markdown :** 13/12/2025 à 11:16:57 UTC
+**Dernière mise à jour du markdown :** 13/12/2025 à 12:41:10 UTC
 
-**Total :** 30 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-13 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
+| Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
+| Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Pierrefiques | `76501` | 2025-12-13 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-13 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
 | Saint-Romain-de-Colbosc | `76647` | 2025-12-13 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
