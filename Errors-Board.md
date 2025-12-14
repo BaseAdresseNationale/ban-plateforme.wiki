@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/12/2025 à 16:25:52 UTC
+**Dernière mise à jour :** 14/12/2025 à 17:18:03 UTC
 
-**Dernière mise à jour du markdown :** 14/12/2025 à 16:25:52 UTC
+**Dernière mise à jour du markdown :** 14/12/2025 à 17:18:03 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rouans | `44145` | 2025-12-14 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Pierrefiques | `76501` | 2025-12-14 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-14 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
 | Saint-Romain-de-Colbosc | `76647` | 2025-12-14 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
@@ -21,7 +22,6 @@
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-13 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
-| Rouans | `44145` | 2025-12-12 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
