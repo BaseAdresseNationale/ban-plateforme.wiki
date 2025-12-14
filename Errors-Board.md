@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/12/2025 à 19:17:02 UTC
+**Dernière mise à jour :** 14/12/2025 à 20:23:14 UTC
 
-**Dernière mise à jour du markdown :** 14/12/2025 à 19:17:02 UTC
+**Dernière mise à jour du markdown :** 14/12/2025 à 20:23:14 UTC
 
-**Total :** 33 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Rouans | `44145` | 2025-12-14 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Pierrefiques | `76501` | 2025-12-14 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-14 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
