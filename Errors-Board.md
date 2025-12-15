@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/12/2025 à 17:25:40 UTC
+**Dernière mise à jour :** 15/12/2025 à 18:34:35 UTC
 
-**Dernière mise à jour du markdown :** 15/12/2025 à 17:25:40 UTC
+**Dernière mise à jour du markdown :** 15/12/2025 à 18:34:35 UTC
 
-**Total :** 54 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -56,7 +56,6 @@
 | Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
 | Chécy | `45089` | 2025-12-12 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
 | Bédoin | `84017` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
-| Papeete | `98735` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Châtres | `77104` | 2025-12-12 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebrune | `33359` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
