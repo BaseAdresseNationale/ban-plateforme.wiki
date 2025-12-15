@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/12/2025 à 03:42:56 UTC
+**Dernière mise à jour :** 15/12/2025 à 04:41:47 UTC
 
-**Dernière mise à jour du markdown :** 15/12/2025 à 03:42:56 UTC
+**Dernière mise à jour du markdown :** 15/12/2025 à 04:41:47 UTC
 
 **Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rezé | `44143` | 2025-12-15 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Rouans | `44145` | 2025-12-14 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Pierrefiques | `76501` | 2025-12-14 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
@@ -29,7 +30,6 @@
 | La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
 | Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
-| Rezé | `44143` | 2025-12-12 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
