@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/12/2025 à 08:34:24 UTC
+**Dernière mise à jour :** 15/12/2025 à 09:33:56 UTC
 
-**Dernière mise à jour du markdown :** 15/12/2025 à 08:34:24 UTC
+**Dernière mise à jour du markdown :** 15/12/2025 à 09:33:56 UTC
 
 **Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
+| Saint-Cyprien | `42211` | 2025-12-15 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
+| Saint-Étienne-le-Molard | `42219` | 2025-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Côte-Saint-Didier | `42217` | 2025-12-15 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
 | Marseille 16e Arrondissement | `13216` | 2025-12-15 | 🔴 Marseille 16e Arrondissement (13216 / d88d961b-ee63-44de-8e0e-e8e4125ed973) |
 | Marseille 15e Arrondissement | `13215` | 2025-12-15 | 🔴 Marseille 15e Arrondissement (13215 / d933dc21-5de2-4dde-ab0f-433bc15b4653) |
 | Marseille 14e Arrondissement | `13214` | 2025-12-15 | 🔴 Marseille 14e Arrondissement (13214 / 44632c0b-70fb-414c-809b-fa7dcd0c2cba) |
@@ -42,10 +46,6 @@
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Saint-Étienne-le-Molard | `42219` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Côte-Saint-Didier | `42217` | 2025-12-12 | 🔴 La Côte-Saint-Didier (42217 / af62c238-37d3-4c2e-899b-2c8ee80823d7) |
-| Boisset-Saint-Priest | `42021` | 2025-12-12 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
-| Saint-Cyprien | `42211` | 2025-12-12 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
