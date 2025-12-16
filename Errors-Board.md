@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 03:25:26 UTC
+**Dernière mise à jour :** 16/12/2025 à 04:36:12 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 03:25:26 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 04:36:12 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rezé | `44143` | 2025-12-16 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Rouans | `44145` | 2025-12-15 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Pierrefiques | `76501` | 2025-12-15 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
 | Les Trois-Pierres | `76714` | 2025-12-15 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
@@ -41,7 +42,6 @@
 | Marseille 3e Arrondissement | `13203` | 2025-12-15 | 🔴 Marseille 3e Arrondissement (13203 / b3575016-8f29-4938-9a95-cd17c016ac37) |
 | Marseille 2e Arrondissement | `13202` | 2025-12-15 | 🔴 Marseille 2e Arrondissement (13202 / 920a51f1-e9e6-4600-913a-f8df65f759b0) |
 | Marseille 1er Arrondissement | `13201` | 2025-12-15 | 🔴 Marseille 1er Arrondissement (13201 / 35df9898-77f4-4121-94ff-905bbcf34651) |
-| Rezé | `44143` | 2025-12-15 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Trélazé | `49353` | 2025-12-13 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
