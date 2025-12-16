@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 11:21:09 UTC
+**Dernière mise à jour :** 16/12/2025 à 12:49:15 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 11:21:09 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 12:49:15 UTC
 
 **Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
+| Saint-Denis-en-Val | `45274` | 2025-12-16 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Tours | `37261` | 2025-12-16 | 🔴 Tours (37261 / d714d115-1030-4372-b3e0-8d8993394d8d) |
 | Fondettes | `37109` | 2025-12-16 | 🔴 Fondettes (37109 / 546821cd-3665-4baa-9c67-d25bd4ad5062) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -37,11 +39,9 @@
 | Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Trélazé | `49353` | 2025-12-13 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
-| Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-13 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
-| Saint-Denis-en-Val | `45274` | 2025-12-12 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
