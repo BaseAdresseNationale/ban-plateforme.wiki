@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 19:20:07 UTC
+**Dernière mise à jour :** 16/12/2025 à 20:26:31 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 19:20:07 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 20:26:31 UTC
 
-**Total :** 57 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Rouans | `44145` | 2025-12-16 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
 | Saint-Gildas | `22291` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | La Harmoye | `22073` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
@@ -30,7 +34,6 @@
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rezé | `44143` | 2025-12-16 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
-| Rouans | `44145` | 2025-12-15 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-15 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
