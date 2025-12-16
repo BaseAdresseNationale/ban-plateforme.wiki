@@ -1,13 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 17:24:45 UTC
+**Dernière mise à jour :** 16/12/2025 à 18:34:27 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 17:24:45 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 18:34:27 UTC
 
-**Total :** 48 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Gildas | `22291` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| La Harmoye | `22073` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Le Fœil | `22059` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Le Bodéo | `22009` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Saint-Donan | `22287` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Saint-Bihy | `22276` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Le Vieux-Bourg | `22386` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
+| Le Leslay | `22126` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Loire-Authion | `49307` | 2025-12-16 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
