@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 06:35:59 UTC
+**Dernière mise à jour :** 16/12/2025 à 07:24:27 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 06:35:59 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 07:24:27 UTC
 
-**Total :** 53 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rezé | `44143` | 2025-12-16 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Rouans | `44145` | 2025-12-15 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Pierrefiques | `76501` | 2025-12-15 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
