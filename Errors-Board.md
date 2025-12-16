@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 13:39:14 UTC
+**Dernière mise à jour :** 16/12/2025 à 14:25:52 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 13:39:14 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 14:25:52 UTC
 
-**Total :** 46 erreurs
+**Total :** 48 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Loire-Authion | `49307` | 2025-12-16 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
+| Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
+| Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
+| Trélazé | `49353` | 2025-12-16 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
+| Angers | `49007` | 2025-12-16 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Denis-en-Val | `45274` | 2025-12-16 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
@@ -39,13 +44,10 @@
 | Marseille 1er Arrondissement | `13201` | 2025-12-15 | 🔴 Marseille 1er Arrondissement (13201 / 35df9898-77f4-4121-94ff-905bbcf34651) |
 | Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
-| Trélazé | `49353` | 2025-12-13 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
-| Loire-Authion | `49307` | 2025-12-12 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
-| Longuenée-en-Anjou | `49200` | 2025-12-12 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
 | Chécy | `45089` | 2025-12-12 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
 | Bédoin | `84017` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
