@@ -1,29 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 09:27:43 UTC
+**Dernière mise à jour :** 16/12/2025 à 10:27:14 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 09:27:43 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 10:27:14 UTC
 
-**Total :** 55 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2025-12-16 | 🔴 Tours (37261 / d714d115-1030-4372-b3e0-8d8993394d8d) |
+| Fondettes | `37109` | 2025-12-16 | 🔴 Fondettes (37109 / 546821cd-3665-4baa-9c67-d25bd4ad5062) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rezé | `44143` | 2025-12-16 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Rouans | `44145` | 2025-12-15 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
-| Pierrefiques | `76501` | 2025-12-15 | 🔴 Pierrefiques (76501 / 3063c6db-f6c1-4b27-b03b-f6ec40844fe0) |
-| Les Trois-Pierres | `76714` | 2025-12-15 | 🔴 Les Trois-Pierres (76714 / fe4001d7-59c9-4ae8-ac2f-9335d1601f2e) |
-| Montivilliers | `76447` | 2025-12-15 | 🔴 Montivilliers (76447 / 6f2709c6-f1e4-4bc2-9ecc-37d24dfd5990) |
-| Saint-Romain-de-Colbosc | `76647` | 2025-12-15 | 🔴 Saint-Romain-de-Colbosc (76647 / d0f096f9-95c0-4e48-9b9f-0b702705cf60) |
-| Cauville-sur-Mer | `76167` | 2025-12-15 | 🔴 Cauville-sur-Mer (76167 / 2a9e50df-8bac-4256-bb3a-045d56ea1ae2) |
-| Saint-Aubin-Routot | `76563` | 2025-12-15 | 🔴 Saint-Aubin-Routot (76563 / fad5a9e4-95b6-4cc7-b41e-f1a77601f62a) |
-| Harfleur | `76341` | 2025-12-15 | 🔴 Harfleur (76341 / 2dae5314-a611-4a5a-805e-3fecd6ca5401) |
-| Fontenay | `76275` | 2025-12-15 | 🔴 Fontenay (76275 / c80d7a40-b711-4a33-8c9d-222c5a8e5d76) |
-| Étretat | `76254` | 2025-12-15 | 🔴 Étretat (76254 / 3abae039-33ec-4450-9ee8-13a86b227936) |
-| Gainneville | `76296` | 2025-12-15 | 🔴 Gainneville (76296 / 7c4e21d4-c5ee-4a53-a41a-1f543325b7f3) |
-| Gonfreville-l'Orcher | `76305` | 2025-12-15 | 🔴 Gonfreville-l'Orcher (76305 / 91179147-a4f5-48ce-87a9-00ab9150e27b) |
-| Le Havre | `76351` | 2025-12-15 | 🔴 Le Havre (76351 / c8c142ca-de2d-4f58-8d87-903f842dfde0) |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-15 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
