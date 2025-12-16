@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2025 à 18:34:27 UTC
+**Dernière mise à jour :** 16/12/2025 à 19:20:07 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2025 à 18:34:27 UTC
+**Dernière mise à jour du markdown :** 16/12/2025 à 19:20:07 UTC
 
-**Total :** 56 erreurs
+**Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
 | Saint-Gildas | `22291` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | La Harmoye | `22073` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Le Fœil | `22059` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
