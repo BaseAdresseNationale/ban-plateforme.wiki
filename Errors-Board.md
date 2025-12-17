@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 11:21:49 UTC
+**Dernière mise à jour :** 17/12/2025 à 12:49:08 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 11:21:49 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 12:49:08 UTC
 
-**Total :** 50 erreurs
+**Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Denis-en-Val | `45274` | 2025-12-17 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
+| Ingré | `45169` | 2025-12-17 | 🔴 Ingré (45169 / becfd640-1066-47bd-b0d2-15af70d8cc1d) |
 | Rezé | `44143` | 2025-12-17 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,7 +23,6 @@
 | Angers | `49007` | 2025-12-16 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
-| Saint-Denis-en-Val | `45274` | 2025-12-16 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
