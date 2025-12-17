@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 03:21:10 UTC
+**Dernière mise à jour :** 17/12/2025 à 04:34:22 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 03:21:10 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 04:34:22 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rezé | `44143` | 2025-12-17 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -33,7 +34,6 @@
 | Fondettes | `37109` | 2025-12-16 | 🔴 Fondettes (37109 / 546821cd-3665-4baa-9c67-d25bd4ad5062) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rezé | `44143` | 2025-12-16 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-15 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
