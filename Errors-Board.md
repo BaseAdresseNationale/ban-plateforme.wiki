@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 13:34:19 UTC
+**Dernière mise à jour :** 17/12/2025 à 14:24:15 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 13:34:19 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 14:24:15 UTC
 
 **Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
+| Angers | `49007` | 2025-12-17 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Saint-Denis-en-Val | `45274` | 2025-12-17 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Ingré | `45169` | 2025-12-17 | 🔴 Ingré (45169 / becfd640-1066-47bd-b0d2-15af70d8cc1d) |
 | Rezé | `44143` | 2025-12-17 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
@@ -16,11 +18,9 @@
 | Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rouans | `44145` | 2025-12-16 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
-| Loire-Authion | `49307` | 2025-12-16 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
 | Trélazé | `49353` | 2025-12-16 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
-| Angers | `49007` | 2025-12-16 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
