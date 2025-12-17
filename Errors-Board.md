@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 07:24:01 UTC
+**Dernière mise à jour :** 17/12/2025 à 07:27:59 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 07:24:01 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 07:27:59 UTC
 
-**Total :** 54 erreurs
+**Total :** 52 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -14,8 +14,6 @@
 | Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rouans | `44145` | 2025-12-16 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
-| Le Vieux-Bourg | `22386` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| Le Leslay | `22126` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Loire-Authion | `49307` | 2025-12-16 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
