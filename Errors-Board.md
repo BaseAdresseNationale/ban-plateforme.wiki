@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 06:36:03 UTC
+**Dernière mise à jour :** 17/12/2025 à 07:24:01 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 06:36:03 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 07:24:01 UTC
 
-**Total :** 60 erreurs
+**Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -14,12 +14,6 @@
 | Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rouans | `44145` | 2025-12-16 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
-| Saint-Gildas | `22291` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| La Harmoye | `22073` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| Le Fœil | `22059` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| Le Bodéo | `22009` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| Saint-Donan | `22287` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
-| Saint-Bihy | `22276` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Loire-Authion | `49307` | 2025-12-16 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
