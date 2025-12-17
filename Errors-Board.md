@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 18:34:58 UTC
+**Dernière mise à jour :** 17/12/2025 à 19:20:20 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 18:34:58 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 19:20:20 UTC
 
-**Total :** 51 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lacroix-Saint-Ouen | `60338` | 2025-12-17 | 🔴 Lacroix-Saint-Ouen (60338 / b881eaf8-4cfe-453a-9469-5e849885c93f) |
+| Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
 | Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Angers | `49007` | 2025-12-17 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Saint-Denis-en-Val | `45274` | 2025-12-17 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
