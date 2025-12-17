@@ -1,13 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 19:20:20 UTC
+**Dernière mise à jour :** 17/12/2025 à 20:26:42 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 19:20:20 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 20:26:42 UTC
 
-**Total :** 53 erreurs
+**Total :** 57 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Lion-d'Angers | `49176` | 2025-12-17 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
+| Rouans | `44145` | 2025-12-17 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Lacroix-Saint-Ouen | `60338` | 2025-12-17 | 🔴 Lacroix-Saint-Ouen (60338 / b881eaf8-4cfe-453a-9469-5e849885c93f) |
 | Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
 | Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
@@ -15,10 +24,6 @@
 | Saint-Denis-en-Val | `45274` | 2025-12-17 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Ingré | `45169` | 2025-12-17 | 🔴 Ingré (45169 / becfd640-1066-47bd-b0d2-15af70d8cc1d) |
 | Rezé | `44143` | 2025-12-17 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
-| Xanton-Chassenon | `85306` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rouans | `44145` | 2025-12-16 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
 | Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
 | Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
@@ -47,7 +52,6 @@
 | Marseille 3e Arrondissement | `13203` | 2025-12-15 | 🔴 Marseille 3e Arrondissement (13203 / b3575016-8f29-4938-9a95-cd17c016ac37) |
 | Marseille 2e Arrondissement | `13202` | 2025-12-15 | 🔴 Marseille 2e Arrondissement (13202 / 920a51f1-e9e6-4600-913a-f8df65f759b0) |
 | Marseille 1er Arrondissement | `13201` | 2025-12-15 | 🔴 Marseille 1er Arrondissement (13201 / 35df9898-77f4-4121-94ff-905bbcf34651) |
-| Le Lion-d'Angers | `49176` | 2025-12-14 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
