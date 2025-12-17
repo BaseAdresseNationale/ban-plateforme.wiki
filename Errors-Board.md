@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2025 à 10:26:28 UTC
+**Dernière mise à jour :** 17/12/2025 à 11:21:49 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2025 à 10:26:28 UTC
+**Dernière mise à jour du markdown :** 17/12/2025 à 11:21:49 UTC
 
-**Total :** 52 erreurs
+**Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -22,8 +22,6 @@
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Denis-en-Val | `45274` | 2025-12-16 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Tours | `37261` | 2025-12-16 | 🔴 Tours (37261 / d714d115-1030-4372-b3e0-8d8993394d8d) |
-| Fondettes | `37109` | 2025-12-16 | 🔴 Fondettes (37109 / 546821cd-3665-4baa-9c67-d25bd4ad5062) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
