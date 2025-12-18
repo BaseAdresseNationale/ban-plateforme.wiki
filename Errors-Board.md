@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/12/2025 à 09:28:41 UTC
+**Dernière mise à jour :** 18/12/2025 à 10:25:35 UTC
 
-**Dernière mise à jour du markdown :** 18/12/2025 à 09:28:41 UTC
+**Dernière mise à jour du markdown :** 18/12/2025 à 10:25:35 UTC
 
-**Total :** 57 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Roquebrune | `33359` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rezé | `44143` | 2025-12-18 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
