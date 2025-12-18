@@ -1,14 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/12/2025 à 11:20:00 UTC
+**Dernière mise à jour :** 18/12/2025 à 12:47:05 UTC
 
-**Dernière mise à jour du markdown :** 18/12/2025 à 11:20:00 UTC
+**Dernière mise à jour du markdown :** 18/12/2025 à 12:47:05 UTC
 
-**Total :** 57 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
+| Saint-Denis-en-Val | `45274` | 2025-12-18 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
+| La Chapelle-Saint-Mesmin | `45075` | 2025-12-18 | 🔴 La Chapelle-Saint-Mesmin (45075 / 37b3ecd6-1e32-4bc5-a53c-c341b5df6462) |
 | Rezé | `44143` | 2025-12-18 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,7 +25,6 @@
 | Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
 | Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Angers | `49007` | 2025-12-17 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
-| Saint-Denis-en-Val | `45274` | 2025-12-17 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Ingré | `45169` | 2025-12-17 | 🔴 Ingré (45169 / becfd640-1066-47bd-b0d2-15af70d8cc1d) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
 | Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
