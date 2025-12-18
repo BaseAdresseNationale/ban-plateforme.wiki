@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/12/2025 à 19:18:26 UTC
+**Dernière mise à jour :** 18/12/2025 à 20:22:37 UTC
 
-**Dernière mise à jour du markdown :** 18/12/2025 à 19:18:26 UTC
+**Dernière mise à jour du markdown :** 18/12/2025 à 20:22:37 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Dompierre-sur-Yon | `85081` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Lion-d'Angers | `49176` | 2025-12-18 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
+| Rouans | `44145` | 2025-12-18 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Angers | `49007` | 2025-12-18 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Denis-en-Val | `45274` | 2025-12-18 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
@@ -16,12 +22,6 @@
 | Xanton-Chassenon | `85306` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2025-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Lion-d'Angers | `49176` | 2025-12-17 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
-| Rouans | `44145` | 2025-12-17 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Lacroix-Saint-Ouen | `60338` | 2025-12-17 | 🔴 Lacroix-Saint-Ouen (60338 / b881eaf8-4cfe-453a-9469-5e849885c93f) |
 | Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
 | Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
