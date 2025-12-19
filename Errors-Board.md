@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2025 à 10:24:41 UTC
+**Dernière mise à jour :** 19/12/2025 à 11:19:46 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2025 à 10:24:41 UTC
+**Dernière mise à jour du markdown :** 19/12/2025 à 11:19:46 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
