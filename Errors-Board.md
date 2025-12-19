@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2025 à 13:33:34 UTC
+**Dernière mise à jour :** 19/12/2025 à 14:22:53 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2025 à 13:33:34 UTC
+**Dernière mise à jour du markdown :** 19/12/2025 à 14:22:53 UTC
 
-**Total :** 60 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -21,18 +21,13 @@
 | Angles | `85004` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Lion-d'Angers | `49176` | 2025-12-18 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Rouans | `44145` | 2025-12-18 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
-| Angers | `49007` | 2025-12-18 | 🔴 Angers (49007 / d9f1af19-47a2-412f-8d46-fe34f15e9470) |
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Denis-en-Val | `45274` | 2025-12-18 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | La Chapelle-Saint-Mesmin | `45075` | 2025-12-18 | 🔴 La Chapelle-Saint-Mesmin (45075 / 37b3ecd6-1e32-4bc5-a53c-c341b5df6462) |
 | Lacroix-Saint-Ouen | `60338` | 2025-12-17 | 🔴 Lacroix-Saint-Ouen (60338 / b881eaf8-4cfe-453a-9469-5e849885c93f) |
 | Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
-| Loire-Authion | `49307` | 2025-12-17 | 🔴 Loire-Authion (49307 / 4302b7c8-b82e-4ca1-9624-3d87a3efafce) |
 | Ingré | `45169` | 2025-12-17 | 🔴 Ingré (45169 / becfd640-1066-47bd-b0d2-15af70d8cc1d) |
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
-| Longuenée-en-Anjou | `49200` | 2025-12-16 | 🔴 Longuenée-en-Anjou (49200 / 9e8b9d33-d3e3-4344-a8d8-053cafef7d73) |
-| Avrillé | `49015` | 2025-12-16 | 🔴 Avrillé (49015 / 1868f235-1aec-4c1b-9bfe-9a73f00ef3ef) |
-| Trélazé | `49353` | 2025-12-16 | 🔴 Trélazé (49353 / 8adaa966-dc12-48c0-b2a3-4654a8d619dd) |
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -57,9 +52,7 @@
 | Marseille 3e Arrondissement | `13203` | 2025-12-15 | 🔴 Marseille 3e Arrondissement (13203 / b3575016-8f29-4938-9a95-cd17c016ac37) |
 | Marseille 2e Arrondissement | `13202` | 2025-12-15 | 🔴 Marseille 2e Arrondissement (13202 / 920a51f1-e9e6-4600-913a-f8df65f759b0) |
 | Marseille 1er Arrondissement | `13201` | 2025-12-15 | 🔴 Marseille 1er Arrondissement (13201 / 35df9898-77f4-4121-94ff-905bbcf34651) |
-| Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
-| Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
 | Chécy | `45089` | 2025-12-12 | 🔴 Chécy (45089 / 4caa7a47-bb29-4806-8127-bd2a6dd27441) |
