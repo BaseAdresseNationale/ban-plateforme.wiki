@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2025 à 07:22:53 UTC
+**Dernière mise à jour :** 19/12/2025 à 08:31:22 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2025 à 07:22:53 UTC
+**Dernière mise à jour du markdown :** 19/12/2025 à 08:31:22 UTC
 
-**Total :** 58 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Xanton-Chassenon | `85306` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
