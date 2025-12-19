@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2025 à 19:17:48 UTC
+**Dernière mise à jour :** 19/12/2025 à 20:24:53 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2025 à 19:17:48 UTC
+**Dernière mise à jour du markdown :** 19/12/2025 à 20:24:53 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Dompierre-sur-Yon | `85081` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Lion-d'Angers | `49176` | 2025-12-19 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
+| Rouans | `44145` | 2025-12-19 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-19 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
@@ -15,12 +21,6 @@
 | Xanton-Chassenon | `85306` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2025-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Lion-d'Angers | `49176` | 2025-12-18 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
-| Rouans | `44145` | 2025-12-18 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Denis-en-Val | `45274` | 2025-12-18 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | La Chapelle-Saint-Mesmin | `45075` | 2025-12-18 | 🔴 La Chapelle-Saint-Mesmin (45075 / 37b3ecd6-1e32-4bc5-a53c-c341b5df6462) |
