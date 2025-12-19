@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2025 à 11:19:46 UTC
+**Dernière mise à jour :** 19/12/2025 à 12:44:34 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2025 à 11:19:46 UTC
+**Dernière mise à jour du markdown :** 19/12/2025 à 12:44:34 UTC
 
 **Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-19 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
@@ -58,7 +59,6 @@
 | Marseille 1er Arrondissement | `13201` | 2025-12-15 | 🔴 Marseille 1er Arrondissement (13201 / 35df9898-77f4-4121-94ff-905bbcf34651) |
 | Saint-Léger-de-Linières | `49298` | 2025-12-13 | 🔴 Saint-Léger-de-Linières (49298 / efa7e54b-03a7-49a5-bdc8-a74a025d5caf) |
 | Saint-Cyr-en-Val | `45272` | 2025-12-13 | 🔴 Saint-Cyr-en-Val (45272 / cad3f8b7-2025-4538-a850-e96630cd1050) |
-| Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-13 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Verrières-en-Anjou | `49323` | 2025-12-12 | 🔴 Verrières-en-Anjou (49323 / 7cac5547-eaf7-4405-b772-db60ecf233e3) |
 | Colmar | `68066` | 2025-12-12 | 🔴 Colmar (68066 / e62ec0e5-f6b4-4dcc-969d-e06ded60672e) |
 | Bellême | `61038` | 2025-12-12 | 🔴 Bellême (61038 / 291aa21c-aeb6-4907-8e72-5192e0eaa2c9) |
