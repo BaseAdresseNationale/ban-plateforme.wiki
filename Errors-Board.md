@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2025 à 11:17:23 UTC
+**Dernière mise à jour :** 20/12/2025 à 12:41:09 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2025 à 11:17:23 UTC
+**Dernière mise à jour du markdown :** 20/12/2025 à 12:41:09 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-20 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
+| Saint-Denis-en-Val | `45274` | 2025-12-20 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Xanton-Chassenon | `85306` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -18,11 +20,9 @@
 | Le Lion-d'Angers | `49176` | 2025-12-19 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
 | Rouans | `44145` | 2025-12-19 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-19 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
-| Saint-Denis-en-Val | `45274` | 2025-12-18 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | La Chapelle-Saint-Mesmin | `45075` | 2025-12-18 | 🔴 La Chapelle-Saint-Mesmin (45075 / 37b3ecd6-1e32-4bc5-a53c-c341b5df6462) |
 | Lacroix-Saint-Ouen | `60338` | 2025-12-17 | 🔴 Lacroix-Saint-Ouen (60338 / b881eaf8-4cfe-453a-9469-5e849885c93f) |
 | Verberie | `60667` | 2025-12-17 | 🔴 Verberie (60667 / d795c5db-9bbb-4a9c-95f3-5bc0465c7792) |
