@@ -1,13 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2025 à 17:17:33 UTC
+**Dernière mise à jour :** 20/12/2025 à 18:28:19 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2025 à 17:17:33 UTC
+**Dernière mise à jour du markdown :** 20/12/2025 à 18:28:19 UTC
 
-**Total :** 53 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Leslay | `22126` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Gildas | `22291` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Donan | `22287` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Bihy | `22276` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| La Harmoye | `22073` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Le Fœil | `22059` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Le Bodéo | `22009` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
+| Le Vieux-Bourg | `22386` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-20 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Saint-Denis-en-Val | `45274` | 2025-12-20 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
 | Xanton-Chassenon | `85306` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
