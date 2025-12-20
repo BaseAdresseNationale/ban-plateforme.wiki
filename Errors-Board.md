@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2025 à 19:16:28 UTC
+**Dernière mise à jour :** 20/12/2025 à 20:22:08 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2025 à 19:16:28 UTC
+**Dernière mise à jour du markdown :** 20/12/2025 à 20:22:08 UTC
 
 **Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bourneau | `85033` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Lion-d'Angers | `49176` | 2025-12-20 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
+| Rouans | `44145` | 2025-12-20 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Le Leslay | `22126` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Donan | `22287` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
@@ -22,11 +27,6 @@
 | Treize-Vents | `85296` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Lion-d'Angers | `49176` | 2025-12-19 | 🔴 Le Lion-d'Angers (49176 / 6e360f97-f7c9-4b58-b9e1-9d8728ed57c3) |
-| Rouans | `44145` | 2025-12-19 | 🔴 Rouans (44145 / d2b3c0de-ebc3-4174-848b-e0ba614d9f0b) |
 | Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
