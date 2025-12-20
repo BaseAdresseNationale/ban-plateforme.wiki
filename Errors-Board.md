@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2025 à 20:22:08 UTC
+**Dernière mise à jour :** 20/12/2025 à 21:18:10 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2025 à 20:22:08 UTC
+**Dernière mise à jour du markdown :** 20/12/2025 à 21:18:10 UTC
 
 **Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2025-12-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,10 +27,6 @@
 | Le Vieux-Bourg | `22386` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-20 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Saint-Denis-en-Val | `45274` | 2025-12-20 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Xanton-Chassenon | `85306` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2025-12-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Rezé | `44143` | 2025-12-19 | 🔴 Rezé (44143 / 95291dfc-ae0f-4e76-bd79-c832b2434405) |
