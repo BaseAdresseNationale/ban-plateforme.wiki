@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2025 à 12:46:43 UTC
+**Dernière mise à jour :** 22/12/2025 à 13:35:18 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2025 à 12:46:43 UTC
+**Dernière mise à jour du markdown :** 22/12/2025 à 13:35:18 UTC
 
-**Total :** 84 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -70,7 +70,6 @@
 | Le Vieux-Bourg | `22386` | 2025-12-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Pryvé-Saint-Mesmin | `45298` | 2025-12-20 | 🔴 Saint-Pryvé-Saint-Mesmin (45298 / 09e6300d-7564-45af-9a23-0463dfdee00a) |
 | Saint-Denis-en-Val | `45274` | 2025-12-20 | 🔴 Saint-Denis-en-Val (45274 / 3b2c7888-eeac-409d-bc33-96bbf2468e12) |
-| Bourg-Saint-Bernard | `31082` | 2025-12-19 | 🔴 Seuil de suppression dépassé |
 | Neufchâtel-Hardelot | `62604` | 2025-12-19 | 🔴 Erreur interne - contacter le support |
 | Tocqueville | `50598` | 2025-12-18 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Mesmin | `45075` | 2025-12-18 | 🔴 La Chapelle-Saint-Mesmin (45075 / 37b3ecd6-1e32-4bc5-a53c-c341b5df6462) |
