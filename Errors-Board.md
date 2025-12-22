@@ -1,13 +1,33 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2025 à 07:25:43 UTC
+**Dernière mise à jour :** 22/12/2025 à 08:32:55 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2025 à 07:25:43 UTC
+**Dernière mise à jour du markdown :** 22/12/2025 à 08:32:55 UTC
 
-**Total :** 61 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Clermont-Ferrand | `63113` | 2025-12-22 | 🔴 Clermont-Ferrand (63113 / e78e0f92-9838-4643-a9d2-b12da89352fc) |
+| Cournon-d'Auvergne | `63124` | 2025-12-22 | 🔴 Cournon-d'Auvergne (63124 / dad7a889-e3f9-48b6-93f3-0274b020e83f) |
+| Lempdes | `63193` | 2025-12-22 | 🔴 Lempdes (63193 / 64b79987-fb51-4517-af84-c16ce32bbba9) |
+| Pont-du-Château | `63284` | 2025-12-22 | 🔴 Pont-du-Château (63284 / 79d2c16c-f3d3-4aef-a536-4130b2142b4b) |
+| Aubière | `63014` | 2025-12-22 | 🔴 Aubière (63014 / 0bb3b9da-f72f-456e-acf0-bd9f720948cc) |
+| Gerzat | `63164` | 2025-12-22 | 🔴 Gerzat (63164 / 548089c0-a9d9-4615-a870-2dfe6aceeaf5) |
+| Le Cendre | `63069` | 2025-12-22 | 🔴 Le Cendre (63069 / 60c30447-edc0-4ed7-8e6d-e857f5738d6c) |
+| Châteaugay | `63099` | 2025-12-22 | 🔴 Châteaugay (63099 / a282ba67-edb8-4380-b711-90c69196494a) |
+| Pérignat-lès-Sarliève | `63272` | 2025-12-22 | 🔴 Pérignat-lès-Sarliève (63272 / 9c746c8a-687a-47b4-bd51-be08c73b1be4) |
+| Aulnat | `63019` | 2025-12-22 | 🔴 Aulnat (63019 / 51b3e569-deed-4327-be74-49c26770c56f) |
+| Cébazat | `63063` | 2025-12-22 | 🔴 Cébazat (63063 / 4bd01671-5f6b-4754-8309-5847a4296510) |
+| Romagnat | `63307` | 2025-12-22 | 🔴 Romagnat (63307 / 08697d7c-0005-4182-86fa-6c3b7d7bdde1) |
+| Royat | `63308` | 2025-12-22 | 🔴 Royat (63308 / 8c3b8350-5637-455b-8db4-7c9ba23fd854) |
+| Nohanent | `63254` | 2025-12-22 | 🔴 Nohanent (63254 / 56526069-c120-432d-9e0e-6cbf6a8d20e8) |
+| Ceyrat | `63070` | 2025-12-22 | 🔴 Ceyrat (63070 / 372d38d9-211c-4f30-ba0f-c9353b8ac3d4) |
+| Beaumont | `63032` | 2025-12-22 | 🔴 Beaumont (63032 / b47b2ee4-edee-4b23-b82c-6f169aa18b80) |
+| Orcines | `63263` | 2025-12-22 | 🔴 Orcines (63263 / 80d68bb0-c93f-4e5a-80a7-160296d0c3be) |
+| Durtol | `63141` | 2025-12-22 | 🔴 Durtol (63141 / 7a82f5f5-6966-47be-9ff2-eb2c40cb9e24) |
+| Saint-Genès-Champanelle | `63345` | 2025-12-22 | 🔴 Saint-Genès-Champanelle (63345 / 2927dc6d-418a-4f5e-9e59-4a8e76a651db) |
+| Blanzat | `63042` | 2025-12-22 | 🔴 Blanzat (63042 / 91965b99-1e3b-45db-b5f4-d983458d3421) |
 | Marseille 16e Arrondissement | `13216` | 2025-12-22 | 🔴 Marseille 16e Arrondissement (13216 / d88d961b-ee63-44de-8e0e-e8e4125ed973) |
 | Marseille 15e Arrondissement | `13215` | 2025-12-22 | 🔴 Marseille 15e Arrondissement (13215 / d933dc21-5de2-4dde-ab0f-433bc15b4653) |
 | Marseille 14e Arrondissement | `13214` | 2025-12-22 | 🔴 Marseille 14e Arrondissement (13214 / 44632c0b-70fb-414c-809b-fa7dcd0c2cba) |
@@ -67,5 +87,4 @@
 | Bédoin | `84017` | 2025-12-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Châtres | `77104` | 2025-12-12 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2025-12-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Aubière | `63014` | 2025-12-12 | 🔴 Aubière (63014 / 0bb3b9da-f72f-456e-acf0-bd9f720948cc) |
 | Gilette | `06066` | 2025-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
