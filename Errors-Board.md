@@ -1,18 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2025 à 16:28:26 UTC
+**Dernière mise à jour :** 22/12/2025 à 17:19:59 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2025 à 16:28:26 UTC
+**Dernière mise à jour du markdown :** 22/12/2025 à 17:19:59 UTC
 
-**Total :** 28 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Hilaire-du-Maine | `53226` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
+| Saint-Just-Saint-Rambert | `42279` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Étienne-le-Molard | `42219` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châtres | `77104` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Bédoin | `84017` | 2025-12-22 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Étienne-le-Molard | `42219` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Tocqueville | `50598` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
