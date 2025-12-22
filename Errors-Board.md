@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2025 à 10:24:38 UTC
+**Dernière mise à jour :** 22/12/2025 à 11:19:47 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2025 à 10:24:38 UTC
+**Dernière mise à jour du markdown :** 22/12/2025 à 11:19:47 UTC
 
-**Total :** 83 erreurs
+**Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Brison-Saint-Innocent | `73059` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Siorac-en-Périgord | `24538` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
