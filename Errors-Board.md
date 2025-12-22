@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2025 à 08:32:55 UTC
+**Dernière mise à jour :** 22/12/2025 à 09:30:19 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2025 à 08:32:55 UTC
+**Dernière mise à jour du markdown :** 22/12/2025 à 09:30:19 UTC
 
-**Total :** 80 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Siorac-en-Périgord | `24538` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Cours-de-Pile | `24140` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
+| Eyragues | `13036` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Clermont-Ferrand | `63113` | 2025-12-22 | 🔴 Clermont-Ferrand (63113 / e78e0f92-9838-4643-a9d2-b12da89352fc) |
 | Cournon-d'Auvergne | `63124` | 2025-12-22 | 🔴 Cournon-d'Auvergne (63124 / dad7a889-e3f9-48b6-93f3-0274b020e83f) |
 | Lempdes | `63193` | 2025-12-22 | 🔴 Lempdes (63193 / 64b79987-fb51-4517-af84-c16ce32bbba9) |
@@ -74,8 +79,6 @@
 | Rethondes | `60534` | 2025-12-16 | 🔴 Rethondes (60534 / b5cb02be-940a-4ea8-bd31-2a516e838811) |
 | Le Vigan | `30350` | 2025-12-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Hilaire-Saint-Mesmin | `45282` | 2025-12-16 | 🔴 Saint-Hilaire-Saint-Mesmin (45282 / d830cd43-6cfc-4a2a-be09-a03cb7794ea5) |
-| Saint-Barthélemy-de-Bussière | `24381` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Église-Neuve-d'Issac | `24161` | 2025-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Boisset-Saint-Priest | `42021` | 2025-12-15 | 🔴 Boisset-Saint-Priest (42021 / 1c29e31a-04f7-4c26-93c9-8c63e619270a) |
 | Saint-Cyprien | `42211` | 2025-12-15 | 🔴 Saint-Cyprien (42211 / 3ad15c39-02f3-46da-9f61-3beafb495940) |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
