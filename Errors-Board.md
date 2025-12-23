@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/12/2025 à 10:26:05 UTC
+**Dernière mise à jour :** 23/12/2025 à 11:20:17 UTC
 
-**Dernière mise à jour du markdown :** 23/12/2025 à 10:26:05 UTC
+**Dernière mise à jour du markdown :** 23/12/2025 à 11:20:17 UTC
 
-**Total :** 29 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -31,7 +31,6 @@
 | Saint-Donan | `22287` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Eyragues | `13036` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Cours-de-Pile | `24140` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
