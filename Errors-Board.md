@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/12/2025 à 20:23:59 UTC
+**Dernière mise à jour :** 27/12/2025 à 21:19:19 UTC
 
-**Dernière mise à jour du markdown :** 27/12/2025 à 20:23:59 UTC
+**Dernière mise à jour du markdown :** 27/12/2025 à 21:19:19 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2025-12-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -20,9 +23,6 @@
 | Saint-Bihy | `22276` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Donan | `22287` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
-| Xanton-Chassenon | `85306` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
