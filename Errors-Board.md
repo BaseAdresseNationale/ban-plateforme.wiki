@@ -1,13 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/12/2025 à 17:18:24 UTC
+**Dernière mise à jour :** 27/12/2025 à 18:30:26 UTC
 
-**Dernière mise à jour du markdown :** 27/12/2025 à 17:18:24 UTC
+**Dernière mise à jour du markdown :** 27/12/2025 à 18:30:26 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Leslay | `22126` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Saint-Gildas | `22291` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| La Harmoye | `22073` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Le Fœil | `22059` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Le Bodéo | `22009` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Saint-Bihy | `22276` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Le Vieux-Bourg | `22386` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
+| Saint-Donan | `22287` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,14 +31,6 @@
 | Bédoin | `84017` | 2025-12-22 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Tocqueville | `50598` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Le Vieux-Bourg | `22386` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Le Bodéo | `22009` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Le Fœil | `22059` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| La Harmoye | `22073` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Bihy | `22276` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Donan | `22287` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Saint-Gildas | `22291` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Le Leslay | `22126` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Cours-de-Pile | `24140` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
