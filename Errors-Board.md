@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/12/2025 à 11:20:30 UTC
+**Dernière mise à jour :** 29/12/2025 à 12:49:22 UTC
 
-**Dernière mise à jour du markdown :** 29/12/2025 à 11:20:30 UTC
+**Dernière mise à jour du markdown :** 29/12/2025 à 12:49:22 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Brison-Saint-Innocent | `73059` | 2025-12-29 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2025-12-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -35,4 +36,3 @@
 | Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Brison-Saint-Innocent | `73059` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
