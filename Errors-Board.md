@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/12/2025 à 11:20:13 UTC
+**Dernière mise à jour :** 31/12/2025 à 12:46:42 UTC
 
-**Dernière mise à jour du markdown :** 31/12/2025 à 11:20:13 UTC
+**Dernière mise à jour du markdown :** 31/12/2025 à 12:46:42 UTC
 
 **Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Brison-Saint-Innocent | `73059` | 2025-12-31 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | La Barre-de-Monts | `85012` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Pian-sur-Garonne | `33323` | 2025-12-30 | 🔴 Seuil de suppression dépassé |
-| Brison-Saint-Innocent | `73059` | 2025-12-29 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | La Harmoye | `22073` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
