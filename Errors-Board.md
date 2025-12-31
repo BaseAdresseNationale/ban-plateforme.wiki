@@ -1,21 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/12/2025 à 20:24:38 UTC
+**Dernière mise à jour :** 31/12/2025 à 21:19:47 UTC
 
-**Dernière mise à jour du markdown :** 31/12/2025 à 20:24:38 UTC
+**Dernière mise à jour du markdown :** 31/12/2025 à 21:19:47 UTC
 
 **Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Brison-Saint-Innocent | `73059` | 2025-12-31 | 🔴 Seuil de suppression dépassé |
-| Xanton-Chassenon | `85306` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2025-12-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Pian-sur-Garonne | `33323` | 2025-12-30 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
