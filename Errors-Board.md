@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/01/2026 à 19:17:44 UTC
+**Dernière mise à jour :** 01/01/2026 à 20:26:07 UTC
 
-**Dernière mise à jour du markdown :** 01/01/2026 à 19:17:44 UTC
+**Dernière mise à jour du markdown :** 01/01/2026 à 20:26:07 UTC
 
 **Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Xanton-Chassenon | `85306` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2025-12-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Xanton-Chassenon | `85306` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Brison-Saint-Innocent | `73059` | 2025-12-31 | 🔴 Seuil de suppression dépassé |
 | Le Pian-sur-Garonne | `33323` | 2025-12-30 | 🔴 Seuil de suppression dépassé |
 | Le Leslay | `22126` | 2025-12-27 | 🔴 Seuil de suppression dépassé |
