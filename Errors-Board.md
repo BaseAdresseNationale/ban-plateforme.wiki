@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/01/2026 à 15:27:37 UTC
+**Dernière mise à jour :** 07/01/2026 à 16:32:48 UTC
 
-**Dernière mise à jour du markdown :** 07/01/2026 à 15:27:37 UTC
+**Dernière mise à jour du markdown :** 07/01/2026 à 16:32:48 UTC
 
-**Total :** 22 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Soultz-les-Bains | `67473` | 2026-01-07 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neufchâtel-Hardelot | `62604` | 2026-01-07 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
