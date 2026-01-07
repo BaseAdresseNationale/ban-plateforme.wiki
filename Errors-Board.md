@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/01/2026 à 10:26:53 UTC
+**Dernière mise à jour :** 07/01/2026 à 11:21:51 UTC
 
-**Dernière mise à jour du markdown :** 07/01/2026 à 10:26:53 UTC
+**Dernière mise à jour du markdown :** 07/01/2026 à 11:21:51 UTC
 
-**Total :** 30 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -34,7 +34,6 @@
 | Bédoin | `84017` | 2025-12-22 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Tocqueville | `50598` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
-| Cours-de-Pile | `24140` | 2025-12-22 | 🔴 Seuil de suppression dépassé |
 | Église-Neuve-d'Issac | `24161` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
