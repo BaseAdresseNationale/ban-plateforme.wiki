@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/01/2026 à 13:40:23 UTC
+**Dernière mise à jour :** 07/01/2026 à 14:25:51 UTC
 
-**Dernière mise à jour du markdown :** 07/01/2026 à 13:40:23 UTC
+**Dernière mise à jour du markdown :** 07/01/2026 à 14:25:51 UTC
 
-**Total :** 21 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neufchâtel-Hardelot | `62604` | 2026-01-07 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
