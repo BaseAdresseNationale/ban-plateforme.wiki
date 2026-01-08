@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/01/2026 à 16:17:36 UTC
+**Dernière mise à jour :** 08/01/2026 à 16:32:27 UTC
 
-**Dernière mise à jour du markdown :** 08/01/2026 à 16:17:36 UTC
+**Dernière mise à jour du markdown :** 08/01/2026 à 16:32:27 UTC
 
 **Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Châteauvieux | `05037` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Almenêches | `61002` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2026-01-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -28,5 +29,4 @@
 | Église-Neuve-d'Issac | `24161` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Châtres | `77104` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
-| Châteauvieux | `05037` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
