@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/01/2026 à 12:49:32 UTC
+**Dernière mise à jour :** 09/01/2026 à 13:38:53 UTC
 
-**Dernière mise à jour du markdown :** 09/01/2026 à 12:49:32 UTC
+**Dernière mise à jour du markdown :** 09/01/2026 à 13:38:53 UTC
 
-**Total :** 24 erreurs
+**Total :** 25 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Anne | `97128` | 2026-01-09 | 🔴 Erreur interne - contacter le support |
 | Narbonne | `11262` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Hénanbihen | `22076` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
