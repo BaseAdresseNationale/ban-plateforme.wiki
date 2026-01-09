@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/01/2026 à 03:41:04 UTC
+**Dernière mise à jour :** 09/01/2026 à 04:41:22 UTC
 
-**Dernière mise à jour du markdown :** 09/01/2026 à 03:41:04 UTC
+**Dernière mise à jour du markdown :** 09/01/2026 à 04:41:22 UTC
 
 **Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bédoin | `84017` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mondeville | `14437` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -18,7 +19,6 @@
 | Angles | `85004` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Almenêches | `61002` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bédoin | `84017` | 2026-01-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Soultz-les-Bains | `67473` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
