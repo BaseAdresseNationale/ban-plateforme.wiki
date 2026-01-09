@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/01/2026 à 07:27:02 UTC
+**Dernière mise à jour :** 09/01/2026 à 08:33:39 UTC
 
-**Dernière mise à jour du markdown :** 09/01/2026 à 07:27:02 UTC
+**Dernière mise à jour du markdown :** 09/01/2026 à 08:33:39 UTC
 
-**Total :** 23 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -24,7 +24,6 @@
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Pian-sur-Garonne | `33323` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Siorac-en-Périgord | `24538` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
