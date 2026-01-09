@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/01/2026 à 22:22:58 UTC
+**Dernière mise à jour :** 09/01/2026 à 23:21:41 UTC
 
-**Dernière mise à jour du markdown :** 09/01/2026 à 22:22:58 UTC
+**Dernière mise à jour du markdown :** 09/01/2026 à 23:21:41 UTC
 
 **Total :** 25 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -24,7 +25,6 @@
 | Almenêches | `61002` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
