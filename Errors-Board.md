@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/01/2026 à 10:25:51 UTC
+**Dernière mise à jour :** 09/01/2026 à 11:20:40 UTC
 
-**Dernière mise à jour du markdown :** 09/01/2026 à 10:25:51 UTC
+**Dernière mise à jour du markdown :** 09/01/2026 à 11:20:40 UTC
 
-**Total :** 22 erreurs
+**Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Narbonne | `11262` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
+| Hénanbihen | `22076` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mondeville | `14437` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
