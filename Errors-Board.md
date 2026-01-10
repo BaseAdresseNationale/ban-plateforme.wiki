@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/01/2026 à 19:16:53 UTC
+**Dernière mise à jour :** 10/01/2026 à 20:23:55 UTC
 
-**Dernière mise à jour du markdown :** 10/01/2026 à 19:16:53 UTC
+**Dernière mise à jour du markdown :** 10/01/2026 à 20:23:55 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Dompierre-sur-Yon | `85081` | 2026-01-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Leslay | `22126` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Bihy | `22276` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
@@ -21,10 +25,6 @@
 | Xanton-Chassenon | `85306` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hénanbihen | `22076` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Anne | `97128` | 2026-01-09 | 🔴 Erreur interne - contacter le support |
 | Narbonne | `11262` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
