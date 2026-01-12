@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/01/2026 à 10:27:45 UTC
+**Dernière mise à jour :** 12/01/2026 à 11:22:06 UTC
 
-**Dernière mise à jour du markdown :** 12/01/2026 à 10:27:45 UTC
+**Dernière mise à jour du markdown :** 12/01/2026 à 11:22:06 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Narbonne | `11262` | 2026-01-12 | 🔴 Seuil de suppression dépassé |
+| Narbonne | `11262` | 2026-01-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
