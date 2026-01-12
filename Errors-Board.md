@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/01/2026 à 15:28:09 UTC
+**Dernière mise à jour :** 12/01/2026 à 16:29:39 UTC
 
-**Dernière mise à jour du markdown :** 12/01/2026 à 15:28:09 UTC
+**Dernière mise à jour du markdown :** 12/01/2026 à 16:29:39 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Vigan | `30350` | 2026-01-12 | 🔴 Seuil de suppression dépassé |
 | Urrugne | `64545` | 2026-01-12 | 🔴 Erreur interne - contacter le support |
 | Chamalières | `63075` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-12 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -38,6 +39,5 @@
 | Siorac-en-Périgord | `24538` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Vigan | `30350` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Châtres | `77104` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
