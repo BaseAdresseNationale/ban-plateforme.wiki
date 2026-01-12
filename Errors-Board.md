@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/01/2026 à 12:51:51 UTC
+**Dernière mise à jour :** 12/01/2026 à 13:43:02 UTC
 
-**Dernière mise à jour du markdown :** 12/01/2026 à 12:51:51 UTC
+**Dernière mise à jour du markdown :** 12/01/2026 à 13:43:02 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chamalières | `63075` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -33,7 +34,6 @@
 | Almenêches | `61002` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Chamalières | `63075` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
