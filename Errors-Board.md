@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/01/2026 à 14:27:42 UTC
+**Dernière mise à jour :** 12/01/2026 à 15:28:09 UTC
 
-**Dernière mise à jour du markdown :** 12/01/2026 à 14:27:42 UTC
+**Dernière mise à jour du markdown :** 12/01/2026 à 15:28:09 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Urrugne | `64545` | 2026-01-12 | 🔴 Erreur interne - contacter le support |
 | Chamalières | `63075` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
