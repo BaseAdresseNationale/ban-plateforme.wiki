@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 12:51:55 UTC
+**Dernière mise à jour :** 13/01/2026 à 13:42:17 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 12:51:55 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 13:42:17 UTC
 
-**Total :** 38 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Geoire-en-Valdaine | `38386` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
