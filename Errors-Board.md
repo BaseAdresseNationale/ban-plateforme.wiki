@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 17:27:48 UTC
+**Dernière mise à jour :** 13/01/2026 à 18:33:54 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 17:27:48 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 18:33:54 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Donan | `22287` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bédoin | `84017` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
@@ -23,7 +24,6 @@
 | Urrugne | `64545` | 2026-01-13 | 🔴 Erreur interne - contacter le support |
 | Le Leslay | `22126` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
-| Saint-Donan | `22287` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Bihy | `22276` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | La Harmoye | `22073` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Fœil | `22059` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
