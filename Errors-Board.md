@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 22:23:46 UTC
+**Dernière mise à jour :** 13/01/2026 à 23:20:50 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 22:23:46 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 23:20:50 UTC
 
-**Total :** 39 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -32,7 +32,6 @@
 | Angers | `49007` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hénanbihen | `22076` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| Mondeville | `14437` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Almenêches | `61002` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
