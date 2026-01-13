@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 10:26:39 UTC
+**Dernière mise à jour :** 13/01/2026 à 11:22:01 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 10:26:39 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 11:22:01 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Val-au-Perche | `61484` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
