@@ -1,14 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 14:27:18 UTC
+**Dernière mise à jour :** 13/01/2026 à 15:27:44 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 14:27:18 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 15:27:44 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Geoire-en-Valdaine | `38386` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
+| Toulon | `83137` | 2026-01-13 | 🔴 Erreur interne - contacter le support |
+| Angers | `49007` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -37,7 +38,6 @@
 | Le Fœil | `22059` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Le Bodéo | `22009` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-01-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hénanbihen | `22076` | 2026-01-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mondeville | `14437` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
