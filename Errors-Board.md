@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 09:30:05 UTC
+**Dernière mise à jour :** 13/01/2026 à 10:26:39 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 09:30:05 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 10:26:39 UTC
 
-**Total :** 37 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Val-au-Perche | `61484` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -26,7 +28,6 @@
 | Le Vigan | `30350` | 2026-01-12 | 🔴 Seuil de suppression dépassé |
 | Urrugne | `64545` | 2026-01-12 | 🔴 Erreur interne - contacter le support |
 | Chamalières | `63075` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Narbonne | `11262` | 2026-01-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Leslay | `22126` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Bihy | `22276` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Gildas | `22291` | 2026-01-10 | 🔴 Seuil de suppression dépassé |
