@@ -1,17 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 19:21:33 UTC
+**Dernière mise à jour :** 13/01/2026 à 20:27:42 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 19:21:33 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 20:27:42 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Donan | `22287` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
-| Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bédoin | `84017` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,6 +15,10 @@
 | Bourneau | `85033` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Donan | `22287` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
+| Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
+| Bédoin | `84017` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Vigan | `30350` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-13 | 🔴 Erreur interne - contacter le support |
