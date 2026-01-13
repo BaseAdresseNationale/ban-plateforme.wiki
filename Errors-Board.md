@@ -1,13 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/01/2026 à 06:37:00 UTC
+**Dernière mise à jour :** 13/01/2026 à 07:17:28 UTC
 
-**Dernière mise à jour du markdown :** 13/01/2026 à 06:37:00 UTC
+**Dernière mise à jour du markdown :** 13/01/2026 à 07:17:28 UTC
 
-**Total :** 33 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Siorac-en-Périgord | `24538` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Église-Neuve-d'Issac | `24161` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Avit-de-Vialard | `24377` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sceau-Saint-Angel | `24528` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bédoin | `84017` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -36,8 +43,5 @@
 | Almenêches | `61002` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Siorac-en-Périgord | `24538` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Église-Neuve-d'Issac | `24161` | 2026-01-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châtres | `77104` | 2026-01-08 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2025-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
