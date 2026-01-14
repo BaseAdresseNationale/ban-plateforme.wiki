@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/01/2026 à 06:36:38 UTC
+**Dernière mise à jour :** 14/01/2026 à 07:26:44 UTC
 
-**Dernière mise à jour du markdown :** 14/01/2026 à 06:36:38 UTC
+**Dernière mise à jour du markdown :** 14/01/2026 à 07:26:44 UTC
 
-**Total :** 38 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -18,7 +18,6 @@
 | Saint-Donan | `22287` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| Bédoin | `84017` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Le Vigan | `30350` | 2026-01-13 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-13 | 🔴 Erreur interne - contacter le support |
