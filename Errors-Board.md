@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/01/2026 à 22:24:09 UTC
+**Dernière mise à jour :** 14/01/2026 à 23:19:15 UTC
 
-**Dernière mise à jour du markdown :** 14/01/2026 à 22:24:09 UTC
+**Dernière mise à jour du markdown :** 14/01/2026 à 23:19:15 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -30,7 +31,6 @@
 | Le Fœil | `22059` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Le Bodéo | `22009` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Hénanbihen | `22076` | 2026-01-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Almenêches | `61002` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
