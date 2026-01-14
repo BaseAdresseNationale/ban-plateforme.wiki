@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/01/2026 à 09:34:17 UTC
+**Dernière mise à jour :** 14/01/2026 à 10:27:21 UTC
 
-**Dernière mise à jour du markdown :** 14/01/2026 à 09:34:17 UTC
+**Dernière mise à jour du markdown :** 14/01/2026 à 10:27:21 UTC
 
-**Total :** 38 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Troissereux | `60646` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
