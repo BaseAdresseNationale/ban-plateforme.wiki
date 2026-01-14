@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/01/2026 à 07:26:44 UTC
+**Dernière mise à jour :** 14/01/2026 à 08:23:08 UTC
 
-**Dernière mise à jour du markdown :** 14/01/2026 à 07:26:44 UTC
+**Dernière mise à jour du markdown :** 14/01/2026 à 08:23:08 UTC
 
-**Total :** 37 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
