@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/01/2026 à 20:23:52 UTC
+**Dernière mise à jour :** 14/01/2026 à 21:23:22 UTC
 
-**Dernière mise à jour du markdown :** 14/01/2026 à 20:23:52 UTC
+**Dernière mise à jour du markdown :** 14/01/2026 à 21:23:22 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Donan | `22287` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Narbonne | `11262` | 2026-01-14 | 🔴 districtID manquant - Consulter rapport de validation |
