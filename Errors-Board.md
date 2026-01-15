@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/01/2026 à 09:29:57 UTC
+**Dernière mise à jour :** 15/01/2026 à 10:27:16 UTC
 
-**Dernière mise à jour du markdown :** 15/01/2026 à 09:29:57 UTC
+**Dernière mise à jour du markdown :** 15/01/2026 à 10:27:16 UTC
 
 **Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Soultz-les-Bains | `67473` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Le Champ-de-la-Pierre | `61085` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Almenêches | `61002` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -33,7 +34,6 @@
 | Le Bodéo | `22009` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Le Vieux-Bourg | `22386` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Hénanbihen | `22076` | 2026-01-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Soultz-les-Bains | `67473` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
