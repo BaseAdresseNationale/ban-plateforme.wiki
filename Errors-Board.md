@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/01/2026 à 08:33:29 UTC
+**Dernière mise à jour :** 15/01/2026 à 09:29:57 UTC
 
-**Dernière mise à jour du markdown :** 15/01/2026 à 08:33:29 UTC
+**Dernière mise à jour du markdown :** 15/01/2026 à 09:29:57 UTC
 
-**Total :** 41 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -38,7 +38,6 @@
 | Siorac-en-Périgord | `24538` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châtres | `77104` | 2026-01-14 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
