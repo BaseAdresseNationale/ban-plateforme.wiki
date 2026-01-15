@@ -1,16 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/01/2026 à 17:33:37 UTC
+**Dernière mise à jour :** 15/01/2026 à 18:38:55 UTC
 
-**Dernière mise à jour du markdown :** 15/01/2026 à 17:33:37 UTC
+**Dernière mise à jour du markdown :** 15/01/2026 à 18:38:55 UTC
 
-**Total :** 41 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Cormeilles-en-Parisis | `95176` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Bosc | `09063` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
