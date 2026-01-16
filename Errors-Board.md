@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/01/2026 à 20:24:05 UTC
+**Dernière mise à jour :** 16/01/2026 à 21:23:18 UTC
 
-**Dernière mise à jour du markdown :** 16/01/2026 à 20:24:05 UTC
+**Dernière mise à jour du markdown :** 16/01/2026 à 21:23:18 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,8 +17,6 @@
 | Angles | `85004` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
