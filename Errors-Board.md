@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/01/2026 à 11:21:11 UTC
+**Dernière mise à jour :** 16/01/2026 à 12:04:25 UTC
 
-**Dernière mise à jour du markdown :** 16/01/2026 à 11:21:11 UTC
+**Dernière mise à jour du markdown :** 16/01/2026 à 12:04:25 UTC
 
-**Total :** 40 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -24,13 +24,6 @@
 | Le Vigan | `30350` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
-| Le Leslay | `22126` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Gildas | `22291` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Bihy | `22276` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| La Harmoye | `22073` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Le Fœil | `22059` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Le Bodéo | `22009` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Le Vieux-Bourg | `22386` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Almenêches | `61002` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
