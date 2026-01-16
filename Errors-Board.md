@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/01/2026 à 13:38:31 UTC
+**Dernière mise à jour :** 16/01/2026 à 14:25:54 UTC
 
-**Dernière mise à jour du markdown :** 16/01/2026 à 13:38:31 UTC
+**Dernière mise à jour du markdown :** 16/01/2026 à 14:25:54 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -17,7 +18,6 @@
 | La Barre-de-Monts | `85012` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
