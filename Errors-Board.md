@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/01/2026 à 12:04:25 UTC
+**Dernière mise à jour :** 16/01/2026 à 12:49:37 UTC
 
-**Dernière mise à jour du markdown :** 16/01/2026 à 12:04:25 UTC
+**Dernière mise à jour du markdown :** 16/01/2026 à 12:49:37 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,13 +20,11 @@
 | Angers | `49007` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Donan | `22287` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Almenêches | `61002` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Soultz-les-Bains | `67473` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
