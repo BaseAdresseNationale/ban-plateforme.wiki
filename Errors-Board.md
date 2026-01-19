@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 08:35:38 UTC
+**Dernière mise à jour :** 19/01/2026 à 09:36:34 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 08:35:38 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 09:36:34 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -17,10 +19,8 @@
 | Angles | `85004` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Cormeilles-en-Parisis | `95176` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Narbonne | `11262` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
