@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 15:28:14 UTC
+**Dernière mise à jour :** 19/01/2026 à 16:32:02 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 15:28:14 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 16:32:02 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -24,7 +25,6 @@
 | Oucques La Nouvelle | `41171` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
-| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-19 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
