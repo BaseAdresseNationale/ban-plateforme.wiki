@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 07:30:23 UTC
+**Dernière mise à jour :** 19/01/2026 à 08:22:31 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 07:30:23 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 08:22:31 UTC
 
-**Total :** 32 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -25,7 +25,6 @@
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Soultz-les-Bains | `67473` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
