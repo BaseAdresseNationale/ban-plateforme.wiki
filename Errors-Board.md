@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 11:42:49 UTC
+**Dernière mise à jour :** 19/01/2026 à 12:45:39 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 11:42:49 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 12:45:39 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Hénanbihen | `22076` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
@@ -26,7 +27,6 @@
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
-| Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
