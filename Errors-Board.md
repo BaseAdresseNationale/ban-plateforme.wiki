@@ -1,36 +1,37 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 14:58:27 UTC
+**Dernière mise à jour :** 19/01/2026 à 15:28:14 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 14:58:27 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 15:28:14 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Hénanbihen | `22076` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
+| Pré-en-Pail-Saint-Samson | `53185` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angers | `49007` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mahéru | `61244` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
-| Xanton-Chassenon | `85306` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-01-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
-| Siorac-en-Périgord | `24538` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Église-Neuve-d'Issac | `24161` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châteauvieux | `05037` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Oucques La Nouvelle | `41171` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
+| Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
+| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Urrugne | `64545` | 2026-01-19 | 🔴 Erreur interne - contacter le support |
+| Hénanbihen | `22076` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Siorac-en-Périgord | `24538` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Église-Neuve-d'Issac | `24161` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Châteauvieux | `05037` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Troissereux | `60646` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
