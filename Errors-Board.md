@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 09:36:34 UTC
+**Dernière mise à jour :** 19/01/2026 à 10:31:48 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 09:36:34 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 10:31:48 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
+| Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,7 +23,6 @@
 | Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
-| Le Vigan | `30350` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
