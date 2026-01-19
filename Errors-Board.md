@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 17:24:45 UTC
+**Dernière mise à jour :** 19/01/2026 à 18:34:44 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 17:24:45 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 18:34:44 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
+| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
