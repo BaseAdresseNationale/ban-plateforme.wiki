@@ -1,23 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 19:20:22 UTC
+**Dernière mise à jour :** 19/01/2026 à 20:26:27 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 19:20:22 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 20:26:27 UTC
 
-**Total :** 33 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Pré-en-Pail-Saint-Samson | `53185` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
-| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Cholet | `49099` | 2026-01-19 | 🔴 addressID manquant - Consulter rapport de validation |
+| Les Hauts-d'Anjou | `49080` | 2026-01-19 | 🔴 addressID manquant - Consulter rapport de validation |
+| Legé | `44081` | 2026-01-19 | 🔴 addressID manquant - Consulter rapport de validation |
+| Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
