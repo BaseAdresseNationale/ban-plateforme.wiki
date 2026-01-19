@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/01/2026 à 10:31:48 UTC
+**Dernière mise à jour :** 19/01/2026 à 11:22:53 UTC
 
-**Dernière mise à jour du markdown :** 19/01/2026 à 10:31:48 UTC
+**Dernière mise à jour du markdown :** 19/01/2026 à 11:22:53 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -21,12 +23,10 @@
 | Angles | `85004` | 2026-01-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-01-15 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-15 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Étienne-le-Molard | `42219` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
