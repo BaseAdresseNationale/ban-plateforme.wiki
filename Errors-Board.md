@@ -1,13 +1,30 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/01/2026 à 18:39:50 UTC
+**Dernière mise à jour :** 20/01/2026 à 20:12:28 UTC
 
-**Dernière mise à jour du markdown :** 20/01/2026 à 18:39:50 UTC
+**Dernière mise à jour du markdown :** 20/01/2026 à 20:12:28 UTC
 
-**Total :** 41 erreurs
+**Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angles | `85004` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Vaas | `72364` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Pontvallain | `72243` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Mansigné | `72182` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| La Flèche | `72154` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Sceaux-d'Anjou | `49330` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Maulévrier | `49192` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Cholet | `49099` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Les Hauts-d'Anjou | `49080` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Remouillé | `44142` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Pontchâteau | `44129` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Petit-Mars | `44122` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Missillac | `44098` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Le Loroux-Bottereau | `44084` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Legé | `44081` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Haute-Goulaine | `44071` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
+| Gétigné | `44063` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mahéru | `61244` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -18,10 +35,6 @@
 | Dompierre-sur-Yon | `85081` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Cholet | `49099` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
-| Les Hauts-d'Anjou | `49080` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
-| Legé | `44081` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
