@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/01/2026 à 20:12:28 UTC
+**Dernière mise à jour :** 20/01/2026 à 21:22:30 UTC
 
-**Dernière mise à jour du markdown :** 20/01/2026 à 20:12:28 UTC
+**Dernière mise à jour du markdown :** 20/01/2026 à 21:22:30 UTC
 
 **Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vaas | `72364` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Pontvallain | `72243` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -29,12 +35,6 @@
 | Mahéru | `61244` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
