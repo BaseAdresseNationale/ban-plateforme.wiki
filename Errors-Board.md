@@ -1,13 +1,50 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/01/2026 à 10:30:03 UTC
+**Dernière mise à jour :** 20/01/2026 à 11:25:01 UTC
 
-**Dernière mise à jour du markdown :** 20/01/2026 à 10:30:03 UTC
+**Dernière mise à jour du markdown :** 20/01/2026 à 11:25:01 UTC
 
-**Total :** 41 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lavilledieu | `07138` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Ganges | `34111` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Castagnac | `31111` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Paray-sous-Briailles | `03204` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Simon-de-Bordes | `17403` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Chaponost | `69043` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Paimpol | `22162` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| L'Île-Saint-Denis | `93039` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Stains | `93072` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Ouen-sur-Seine | `93070` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Denis | `93066` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Cuges-les-Pins | `13030` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| La Courneuve | `93027` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| La Réole | `33352` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Villetaneuse | `93079` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Bourgoin-Jallieu | `38053` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Bellevesvre | `71029` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Venoy | `89438` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Combon | `27164` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Prémilhat | `03211` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Suliac | `35314` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Folschviller | `57224` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Parnay | `49235` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Aubigny | `79019` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Écouves | `61341` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Orgnac-sur-Vézère | `19154` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Louis-de-Montferrand | `33434` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Gradignan | `33192` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Le Taillan-Médoc | `33519` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Bègles | `33039` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
+| Grospierres | `07101` | 2026-01-20 | 🔴 Erreur interne - contactez le support |
 | Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Urrugne | `64545` | 2026-01-20 | 🔴 Erreur interne - contacter le support |
