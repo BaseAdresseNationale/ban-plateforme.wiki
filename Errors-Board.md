@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/01/2026 à 07:29:33 UTC
+**Dernière mise à jour :** 20/01/2026 à 08:09:21 UTC
 
-**Dernière mise à jour du markdown :** 20/01/2026 à 07:29:33 UTC
+**Dernière mise à jour du markdown :** 20/01/2026 à 08:09:21 UTC
 
-**Total :** 35 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mahéru | `61244` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Fortschwihr | `68095` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ingersheim | `68155` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sainte-Croix-en-Plaine | `68295` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Wintzenheim | `68374` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,7 +29,6 @@
 | Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mahéru | `61244` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
