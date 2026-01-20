@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/01/2026 à 08:09:21 UTC
+**Dernière mise à jour :** 20/01/2026 à 08:24:42 UTC
 
-**Dernière mise à jour du markdown :** 20/01/2026 à 08:09:21 UTC
+**Dernière mise à jour du markdown :** 20/01/2026 à 08:24:42 UTC
 
-**Total :** 40 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Urrugne | `64545` | 2026-01-20 | 🔴 Erreur interne - contacter le support |
 | Mahéru | `61244` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fortschwihr | `68095` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ingersheim | `68155` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -27,13 +30,11 @@
 | Les Hauts-d'Anjou | `49080` | 2026-01-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Legé | `44081` | 2026-01-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Labastide-Villefranche | `64291` | 2026-01-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cormeilles-en-Parisis | `95176` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2026-01-19 | 🔴 Seuil de suppression dépassé |
-| Urrugne | `64545` | 2026-01-19 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
