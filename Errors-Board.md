@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/01/2026 à 17:55:32 UTC
+**Dernière mise à jour :** 21/01/2026 à 18:48:35 UTC
 
-**Dernière mise à jour du markdown :** 21/01/2026 à 17:55:32 UTC
+**Dernière mise à jour du markdown :** 21/01/2026 à 18:48:35 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -48,7 +49,6 @@
 | Châteauvieux | `05037` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fortschwihr | `68095` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ingersheim | `68155` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Croix-en-Plaine | `68295` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Wintzenheim | `68374` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
