@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/01/2026 à 12:54:10 UTC
+**Dernière mise à jour :** 21/01/2026 à 13:48:26 UTC
 
-**Dernière mise à jour du markdown :** 21/01/2026 à 12:54:10 UTC
+**Dernière mise à jour du markdown :** 21/01/2026 à 13:48:26 UTC
 
 **Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -32,7 +33,6 @@
 | Legé | `44081` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Haute-Goulaine | `44071` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gétigné | `44063` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
-| Angers | `49007` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
