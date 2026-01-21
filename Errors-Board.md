@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/01/2026 à 08:34:32 UTC
+**Dernière mise à jour :** 21/01/2026 à 09:34:31 UTC
 
-**Dernière mise à jour du markdown :** 21/01/2026 à 08:34:32 UTC
+**Dernière mise à jour du markdown :** 21/01/2026 à 09:34:31 UTC
 
-**Total :** 54 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -33,7 +33,6 @@
 | Haute-Goulaine | `44071` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gétigné | `44063` | 2026-01-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mahéru | `61244` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
