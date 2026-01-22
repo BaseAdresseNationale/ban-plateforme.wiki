@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/01/2026 à 14:32:46 UTC
+**Dernière mise à jour :** 22/01/2026 à 15:32:55 UTC
 
-**Dernière mise à jour du markdown :** 22/01/2026 à 14:32:46 UTC
+**Dernière mise à jour du markdown :** 22/01/2026 à 15:32:55 UTC
 
-**Total :** 59 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -18,26 +18,6 @@
 | La Barre-de-Monts | `85012` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vaas | `72364` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Pontvallain | `72243` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Mansigné | `72182` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| La Flèche | `72154` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Courgains | `72104` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Bonnétable | `72039` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Sceaux-d'Anjou | `49330` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saumur | `49328` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Maulévrier | `49192` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Cholet | `49099` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Les Hauts-d'Anjou | `49080` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Savenay | `44195` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Remouillé | `44142` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Pontchâteau | `44129` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Petit-Mars | `44122` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Missillac | `44098` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Le Loroux-Bottereau | `44084` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Legé | `44081` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Haute-Goulaine | `44071` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Gétigné | `44063` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
-| Drefféac | `44053` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
 | Urrugne | `64545` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
