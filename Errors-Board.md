@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/01/2026 à 13:49:28 UTC
+**Dernière mise à jour :** 22/01/2026 à 14:32:46 UTC
 
-**Dernière mise à jour du markdown :** 22/01/2026 à 13:49:28 UTC
+**Dernière mise à jour du markdown :** 22/01/2026 à 14:32:46 UTC
 
-**Total :** 58 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cognac | `16102` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
