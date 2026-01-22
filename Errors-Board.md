@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/01/2026 à 07:28:41 UTC
+**Dernière mise à jour :** 22/01/2026 à 08:35:03 UTC
 
-**Dernière mise à jour du markdown :** 22/01/2026 à 07:28:41 UTC
+**Dernière mise à jour du markdown :** 22/01/2026 à 08:35:03 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Urrugne | `64545` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Xanton-Chassenon | `85306` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -46,7 +47,6 @@
 | Oucques La Nouvelle | `41171` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Vigan | `30350` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
-| Urrugne | `64545` | 2026-01-20 | 🔴 Erreur interne - contacter le support |
 | Hénanbihen | `22076` | 2026-01-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
