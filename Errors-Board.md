@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/01/2026 à 12:54:03 UTC
+**Dernière mise à jour :** 22/01/2026 à 13:49:28 UTC
 
-**Dernière mise à jour du markdown :** 22/01/2026 à 12:54:03 UTC
+**Dernière mise à jour du markdown :** 22/01/2026 à 13:49:28 UTC
 
 **Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -38,7 +39,6 @@
 | Drefféac | `44053` | 2026-01-22 | 🔴 addressID manquant - Consulter rapport de validation |
 | Urrugne | `64545` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
