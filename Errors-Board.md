@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 13:43:35 UTC
+**Dernière mise à jour :** 23/01/2026 à 14:27:16 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 13:43:35 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 14:27:16 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -18,7 +19,6 @@
 | La Barre-de-Monts | `85012` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cognac | `16102` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
-| Angers | `49007` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
