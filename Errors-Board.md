@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 15:28:08 UTC
+**Dernière mise à jour :** 23/01/2026 à 16:33:02 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 15:28:08 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 16:33:02 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Vigan | `30350` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -26,7 +27,6 @@
 | Cormeilles-en-Parisis | `95176` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Le Vigan | `30350` | 2026-01-20 | 🔴 Seuil de suppression dépassé |
 | Hénanbihen | `22076` | 2026-01-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
