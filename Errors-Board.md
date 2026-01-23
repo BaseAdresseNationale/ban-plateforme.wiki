@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 10:27:18 UTC
+**Dernière mise à jour :** 23/01/2026 à 11:22:28 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 10:27:18 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 11:22:28 UTC
 
-**Total :** 39 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -19,7 +19,6 @@
 | Angles | `85004` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cognac | `16102` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Urrugne | `64545` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
