@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 22:19:58 UTC
+**Dernière mise à jour :** 23/01/2026 à 23:22:59 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 22:19:58 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 23:22:59 UTC
 
 **Total :** 49 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -29,7 +30,6 @@
 | Le Vigan | `30350` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cognac | `16102` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
 | Ingersheim | `68155` | 2026-01-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
