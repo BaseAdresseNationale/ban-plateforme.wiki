@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 16:33:02 UTC
+**Dernière mise à jour :** 23/01/2026 à 17:26:40 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 16:33:02 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 17:26:40 UTC
 
-**Total :** 38 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Avertin | `37208` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
