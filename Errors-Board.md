@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/01/2026 à 08:33:02 UTC
+**Dernière mise à jour :** 23/01/2026 à 09:32:27 UTC
 
-**Dernière mise à jour du markdown :** 23/01/2026 à 08:33:02 UTC
+**Dernière mise à jour du markdown :** 23/01/2026 à 09:32:27 UTC
 
-**Total :** 38 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
