@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/01/2026 à 20:23:50 UTC
+**Dernière mise à jour :** 24/01/2026 à 21:19:48 UTC
 
-**Dernière mise à jour du markdown :** 24/01/2026 à 20:23:50 UTC
+**Dernière mise à jour du markdown :** 24/01/2026 à 21:19:48 UTC
 
 **Total :** 49 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dompierre-sur-Yon | `85081` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourneau | `85033` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -25,9 +28,6 @@
 | Blain | `44015` | 2026-01-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
 | Cognac | `16102` | 2026-01-22 | 🔴 Erreur interne - contacter le support |
