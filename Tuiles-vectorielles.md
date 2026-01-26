@@ -25,6 +25,6 @@ Trois fichiers de styles sont proposés pour faciliter l'affichage des numéros,
 
 ### Ressources complémentaires
 
-* Un [outil d'inspection de tuiles vecteur] (https://stevage.github.io/vector-inspector/#?url=https://plateforme.adresse.data.gouv.fr/tiles/ban/14/8497/5835.pbf&loc=14.46/45.89602/6.71724)
+* Un [outil d'inspection de tuiles vecteur](https://stevage.github.io/vector-inspector/#?url=https://plateforme.adresse.data.gouv.fr/tiles/ban/14/8497/5835.pbf&loc=14.46/45.89602/6.71724)
 
 * Un [éditeur gratuit de fichier de style pour les MVT](https://maputnik.github.io/editor)
