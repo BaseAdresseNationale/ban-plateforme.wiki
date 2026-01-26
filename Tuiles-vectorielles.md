@@ -19,7 +19,7 @@ URL XYZ : https://plateforme.adresse.data.gouv.fr/tiles/ban/{z}/{x}/{y}.pbf
 ### Fichiers de styles 
 Trois fichiers de styles sont proposés pour faciliter l'affichage des numéros, ils peuvent être nécessaires dans certains outils. 
 - La couche "adresses" avec affichage des numéros : [ban_adresses.json](https://github.com/BaseAdresseNationale/ban-plateforme/files/12925850/ban_adresses.json)
-- La couche "adresses" avec affichage de couleur selon la certification (rouge/vert, pas d'info sur la certification "en cours") :[ban_adresses_certification.json](https://github.com/BaseAdresseNationale/ban-plateforme/files/12925851/ban_adresses_certification.json)
+- La couche "adresses" avec affichage de couleur selon la certification (rouge/vert, pas d'info sur la certification "en cours") : [ban_adresses_certification.json](https://github.com/BaseAdresseNationale/ban-plateforme/files/12925851/ban_adresses_certification.json)
 - La couche "toponymes" avec simplement le toponyme, sans symbole au point d’accrochage : [ban_toponymes.json](https://github.com/BaseAdresseNationale/ban-plateforme/files/12925852/ban_toponymes.json)
 
 
