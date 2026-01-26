@@ -1,34 +1,43 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/01/2026 à 19:24:49 UTC
+**Dernière mise à jour :** 26/01/2026 à 20:29:13 UTC
 
-**Dernière mise à jour du markdown :** 26/01/2026 à 19:24:49 UTC
+**Dernière mise à jour du markdown :** 26/01/2026 à 20:29:13 UTC
 
-**Total :** 51 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Lavernat | `72160` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| La Flèche | `72154` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| La Séguinière | `49332` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Saumur | `49328` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Mazé-Milon | `49194` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Le May-sur-Èvre | `49193` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Cholet | `49099` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Baugé-en-Anjou | `49018` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| La Grigonnais | `44224` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Soudan | `44199` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Vair-sur-Loire | `44163` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Pont-Saint-Martin | `44130` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Pontchâteau | `44129` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Pannecé | `44118` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Le Pallet | `44117` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Mouzeil | `44107` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Héric | `44073` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Guémené-Penfao | `44067` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Boussay | `44022` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
+| Blain | `44015` | 2026-01-26 | 🔴 addressID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Gandelain | `61182` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
-| Xanton-Chassenon | `85306` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Flèche | `72154` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| La Séguinière | `49332` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Mazé-Milon | `49194` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Le May-sur-Èvre | `49193` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Baugé-en-Anjou | `49018` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Pont-Saint-Martin | `44130` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Pannecé | `44118` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Mouzeil | `44107` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Guémené-Penfao | `44067` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Boussay | `44022` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
-| Blain | `44015` | 2026-01-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-01-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-23 | 🔴 Seuil de suppression dépassé |
