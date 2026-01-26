@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/01/2026 à 13:46:03 UTC
+**Dernière mise à jour :** 26/01/2026 à 14:30:17 UTC
 
-**Dernière mise à jour du markdown :** 26/01/2026 à 13:46:03 UTC
+**Dernière mise à jour du markdown :** 26/01/2026 à 14:30:17 UTC
 
-**Total :** 50 erreurs
+**Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Drancy | `93029` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Fontaine-Française | `21277` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
