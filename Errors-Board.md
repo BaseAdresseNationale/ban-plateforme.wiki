@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/01/2026 à 15:31:17 UTC
+**Dernière mise à jour :** 26/01/2026 à 16:36:39 UTC
 
-**Dernière mise à jour du markdown :** 26/01/2026 à 15:31:17 UTC
+**Dernière mise à jour du markdown :** 26/01/2026 à 16:36:39 UTC
 
-**Total :** 50 erreurs
+**Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gandelain | `61182` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-01-26 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
