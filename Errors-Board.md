@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/01/2026 à 08:35:26 UTC
+**Dernière mise à jour :** 27/01/2026 à 09:34:49 UTC
 
-**Dernière mise à jour du markdown :** 27/01/2026 à 08:35:26 UTC
+**Dernière mise à jour du markdown :** 27/01/2026 à 09:34:49 UTC
 
-**Total :** 60 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ozenay | `71338` | 2026-01-27 | 🔴 Erreur interne - contacter le support |
 | Xanton-Chassenon | `85306` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
