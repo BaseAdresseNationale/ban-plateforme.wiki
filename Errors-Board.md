@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/01/2026 à 13:50:22 UTC
+**Dernière mise à jour :** 27/01/2026 à 14:31:46 UTC
 
-**Dernière mise à jour du markdown :** 27/01/2026 à 13:50:22 UTC
+**Dernière mise à jour du markdown :** 27/01/2026 à 14:31:46 UTC
 
-**Total :** 61 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -50,7 +50,6 @@
 | Cormeilles-en-Parisis | `95176` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-27 | 🔴 districtID manquant - Consulter rapport de validation |
-| Hénanbihen | `22076` | 2026-01-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Barthélemy-de-Bussière | `24381` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
