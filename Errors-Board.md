@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/01/2026 à 09:34:49 UTC
+**Dernière mise à jour :** 27/01/2026 à 10:29:57 UTC
 
-**Dernière mise à jour du markdown :** 27/01/2026 à 09:34:49 UTC
+**Dernière mise à jour du markdown :** 27/01/2026 à 10:29:57 UTC
 
-**Total :** 61 erreurs
+**Total :** 62 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Marie | `97418` | 2026-01-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Ozenay | `71338` | 2026-01-27 | 🔴 Erreur interne - contacter le support |
 | Xanton-Chassenon | `85306` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
