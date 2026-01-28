@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/01/2026 à 19:30:17 UTC
+**Dernière mise à jour :** 28/01/2026 à 20:33:49 UTC
 
-**Dernière mise à jour du markdown :** 28/01/2026 à 19:30:17 UTC
+**Dernière mise à jour du markdown :** 28/01/2026 à 20:33:49 UTC
 
 **Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-01-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Marie | `97418` | 2026-01-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
 | Gandelain | `61182` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
