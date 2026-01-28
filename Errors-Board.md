@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/01/2026 à 13:50:37 UTC
+**Dernière mise à jour :** 28/01/2026 à 14:32:49 UTC
 
-**Dernière mise à jour du markdown :** 28/01/2026 à 13:50:37 UTC
+**Dernière mise à jour du markdown :** 28/01/2026 à 14:32:49 UTC
 
-**Total :** 39 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Croutelle | `86088` | 2026-01-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
