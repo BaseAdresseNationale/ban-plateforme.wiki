@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/01/2026 à 08:35:25 UTC
+**Dernière mise à jour :** 28/01/2026 à 09:26:10 UTC
 
-**Dernière mise à jour du markdown :** 28/01/2026 à 08:35:25 UTC
+**Dernière mise à jour du markdown :** 28/01/2026 à 09:26:10 UTC
 
-**Total :** 40 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -16,7 +16,6 @@
 | Bourneau | `85033` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Montreuillon | `58179` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie | `97418` | 2026-01-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
 | Gandelain | `61182` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
