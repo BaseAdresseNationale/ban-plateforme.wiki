@@ -1,39 +1,39 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/01/2026 à 13:01:20 UTC
+**Dernière mise à jour :** 29/01/2026 à 14:38:01 UTC
 
-**Dernière mise à jour du markdown :** 29/01/2026 à 13:01:20 UTC
+**Dernière mise à jour du markdown :** 29/01/2026 à 14:38:01 UTC
 
 **Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Xanton-Chassenon | `85306` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Croutelle | `86088` | 2026-01-28 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sainte-Marie | `97418` | 2026-01-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fontaine-Française | `21277` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
-| Gandelain | `61182` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rumilly | `74225` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Vigan | `30350` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
-| Ingersheim | `68155` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Étienne-le-Molard | `42219` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Chamalières | `63075` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Labastide-Villefranche | `64291` | 2026-01-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cormeilles-en-Parisis | `95176` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
-| Oucques La Nouvelle | `41171` | 2026-01-27 | 🔴 Seuil de suppression dépassé |
-| Narbonne | `11262` | 2026-01-27 | 🔴 districtID manquant - Consulter rapport de validation |
-| Siorac-en-Périgord | `24538` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Église-Neuve-d'Issac | `24161` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châteauvieux | `05037` | 2026-01-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Xanton-Chassenon | `85306` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Croutelle | `86088` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
+| Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Rumilly | `74225` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Angers | `49007` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Ingersheim | `68155` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Chamalières | `63075` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Labastide-Villefranche | `64291` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Cormeilles-en-Parisis | `95176` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Oucques La Nouvelle | `41171` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Narbonne | `11262` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
+| Siorac-en-Périgord | `24538` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Église-Neuve-d'Issac | `24161` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fortschwihr | `68095` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
