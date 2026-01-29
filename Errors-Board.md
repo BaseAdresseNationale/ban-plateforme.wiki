@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/01/2026 à 15:37:08 UTC
+**Dernière mise à jour :** 29/01/2026 à 16:30:46 UTC
 
-**Dernière mise à jour du markdown :** 29/01/2026 à 15:37:08 UTC
+**Dernière mise à jour du markdown :** 29/01/2026 à 16:30:46 UTC
 
-**Total :** 40 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Isenay | `58135` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
