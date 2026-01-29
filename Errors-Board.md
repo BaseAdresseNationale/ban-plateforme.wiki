@@ -1,18 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/01/2026 à 19:31:02 UTC
+**Dernière mise à jour :** 29/01/2026 à 20:33:04 UTC
 
-**Dernière mise à jour du markdown :** 29/01/2026 à 19:31:02 UTC
+**Dernière mise à jour du markdown :** 29/01/2026 à 20:33:04 UTC
 
 **Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| La Turballe | `44211` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
-| Isenay | `58135` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
-| Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
-| Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -20,6 +15,11 @@
 | Bourneau | `85033` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Turballe | `44211` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Isenay | `58135` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
+| Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
