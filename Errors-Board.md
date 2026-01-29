@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/01/2026 à 16:46:36 UTC
+**Dernière mise à jour :** 29/01/2026 à 17:38:29 UTC
 
-**Dernière mise à jour du markdown :** 29/01/2026 à 16:46:36 UTC
+**Dernière mise à jour du markdown :** 29/01/2026 à 17:38:29 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Turballe | `44211` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Isenay | `58135` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -20,7 +22,6 @@
 | Angles | `85004` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
