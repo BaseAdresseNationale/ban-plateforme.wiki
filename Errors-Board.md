@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/01/2026 à 14:00:31 UTC
+**Dernière mise à jour :** 30/01/2026 à 15:36:45 UTC
 
-**Dernière mise à jour du markdown :** 30/01/2026 à 14:00:31 UTC
+**Dernière mise à jour du markdown :** 30/01/2026 à 15:36:45 UTC
 
-**Total :** 43 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Arles | `13004` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
+| Saint-Pierre-de-Mézoargues | `13061` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Isenay | `58135` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
