@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/01/2026 à 04:25:11 UTC
+**Dernière mise à jour :** 31/01/2026 à 05:39:01 UTC
 
-**Dernière mise à jour du markdown :** 31/01/2026 à 04:25:11 UTC
+**Dernière mise à jour du markdown :** 31/01/2026 à 05:39:01 UTC
 
 **Total :** 46 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,7 +20,6 @@
 | Arles | `13004` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Saint-Pierre-de-Mézoargues | `13061` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Isenay | `58135` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
-| La Turballe | `44211` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
