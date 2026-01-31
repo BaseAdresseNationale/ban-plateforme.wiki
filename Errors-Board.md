@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/01/2026 à 13:42:12 UTC
+**Dernière mise à jour :** 31/01/2026 à 14:26:18 UTC
 
-**Dernière mise à jour du markdown :** 31/01/2026 à 13:42:12 UTC
+**Dernière mise à jour du markdown :** 31/01/2026 à 14:26:18 UTC
 
 **Total :** 46 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -27,7 +28,6 @@
 | Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Ingersheim | `68155` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
