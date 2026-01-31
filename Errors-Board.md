@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/01/2026 à 19:22:05 UTC
+**Dernière mise à jour :** 31/01/2026 à 20:27:53 UTC
 
-**Dernière mise à jour du markdown :** 31/01/2026 à 19:22:05 UTC
+**Dernière mise à jour du markdown :** 31/01/2026 à 20:27:53 UTC
 
 **Total :** 46 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
-| Xanton-Chassenon | `85306` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-01-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Molèdes | `15126` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Saint-Pierre-de-Mézoargues | `13061` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
