@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 11:36:18 UTC
+**Dernière mise à jour :** 02/02/2026 à 13:03:44 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 11:36:18 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 13:03:44 UTC
 
-**Total :** 43 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Église-Neuve-d'Issac | `24161` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-02-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
