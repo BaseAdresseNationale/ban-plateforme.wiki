@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 17:38:48 UTC
+**Dernière mise à jour :** 02/02/2026 à 18:47:37 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 17:38:48 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 18:47:37 UTC
 
-**Total :** 43 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fortschwihr | `68095` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -38,9 +39,7 @@
 | Siorac-en-Périgord | `24538` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fortschwihr | `68095` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sainte-Croix-en-Plaine | `68295` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Wintzenheim | `68374` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
