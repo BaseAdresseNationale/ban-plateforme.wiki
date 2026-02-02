@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 07:51:07 UTC
+**Dernière mise à jour :** 02/02/2026 à 08:46:59 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 07:51:07 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 08:46:59 UTC
 
-**Total :** 46 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Chamalières | `63075` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-02-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -18,8 +20,6 @@
 | Angers | `49007` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Molèdes | `15126` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
-| Arles | `13004` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
-| Saint-Pierre-de-Mézoargues | `13061` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Isenay | `58135` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
@@ -31,7 +31,6 @@
 | Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Ingersheim | `68155` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Chamalières | `63075` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
