@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 08:46:59 UTC
+**Dernière mise à jour :** 02/02/2026 à 09:53:04 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 08:46:59 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 09:53:04 UTC
 
-**Total :** 45 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,7 +20,6 @@
 | Angers | `49007` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Molèdes | `15126` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
-| Isenay | `58135` | 2026-01-30 | 🔴 Seuil de suppression dépassé |
 | Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Just-Saint-Rambert | `42279` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
