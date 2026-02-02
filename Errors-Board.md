@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 14:41:57 UTC
+**Dernière mise à jour :** 02/02/2026 à 15:38:30 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 14:41:57 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 15:38:30 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Molèdes | `15126` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
