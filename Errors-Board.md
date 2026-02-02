@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/02/2026 à 09:53:04 UTC
+**Dernière mise à jour :** 02/02/2026 à 10:47:26 UTC
 
-**Dernière mise à jour du markdown :** 02/02/2026 à 09:53:04 UTC
+**Dernière mise à jour du markdown :** 02/02/2026 à 10:47:26 UTC
 
-**Total :** 44 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -35,7 +35,6 @@
 | Oucques La Nouvelle | `41171` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Siorac-en-Périgord | `24538` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Barthélemy-de-Bussière | `24381` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Église-Neuve-d'Issac | `24161` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
