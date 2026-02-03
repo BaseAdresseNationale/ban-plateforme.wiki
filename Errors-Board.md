@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/02/2026 à 08:39:12 UTC
+**Dernière mise à jour :** 03/02/2026 à 09:43:26 UTC
 
-**Dernière mise à jour du markdown :** 03/02/2026 à 08:39:12 UTC
+**Dernière mise à jour du markdown :** 03/02/2026 à 09:43:26 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Reichsfeld | `67387` | 2026-02-03 | 🔴 Seuil de suppression dépassé |
+| Siorac-en-Périgord | `24538` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -36,7 +38,6 @@
 | Cormeilles-en-Parisis | `95176` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Narbonne | `11262` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Siorac-en-Périgord | `24538` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
