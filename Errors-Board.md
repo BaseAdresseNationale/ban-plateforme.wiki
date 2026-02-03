@@ -1,16 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/02/2026 à 14:44:29 UTC
+**Dernière mise à jour :** 03/02/2026 à 15:51:39 UTC
 
-**Dernière mise à jour du markdown :** 03/02/2026 à 14:44:29 UTC
+**Dernière mise à jour du markdown :** 03/02/2026 à 15:51:39 UTC
 
-**Total :** 42 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Mont-de-Marsan | `40192` | 2026-02-03 | 🔴 Erreur interne - contacter le support |
 | Fortschwihr | `68095` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Siorac-en-Périgord | `24538` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mont-de-Marsan | `40192` | 2026-02-03 | 🔴 Erreur interne - contacter le support |
 | Xanton-Chassenon | `85306` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
