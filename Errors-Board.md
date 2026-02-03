@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/02/2026 à 09:43:26 UTC
+**Dernière mise à jour :** 03/02/2026 à 10:41:39 UTC
 
-**Dernière mise à jour du markdown :** 03/02/2026 à 09:43:26 UTC
+**Dernière mise à jour du markdown :** 03/02/2026 à 10:41:39 UTC
 
-**Total :** 43 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Reichsfeld | `67387` | 2026-02-03 | 🔴 Seuil de suppression dépassé |
+| Houssen | `68146` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Siorac-en-Périgord | `24538` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Xanton-Chassenon | `85306` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -32,7 +32,6 @@
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rumilly | `74225` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
-| Ingersheim | `68155` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
