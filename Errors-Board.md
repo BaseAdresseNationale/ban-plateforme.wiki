@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/02/2026 à 13:03:25 UTC
+**Dernière mise à jour :** 04/02/2026 à 14:41:04 UTC
 
-**Dernière mise à jour du markdown :** 04/02/2026 à 13:03:25 UTC
+**Dernière mise à jour du markdown :** 04/02/2026 à 14:41:04 UTC
 
 **Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Wintzenheim | `68374` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,7 +22,6 @@
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-01-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-01-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
