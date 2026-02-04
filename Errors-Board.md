@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/02/2026 à 09:46:01 UTC
+**Dernière mise à jour :** 04/02/2026 à 10:40:00 UTC
 
-**Dernière mise à jour du markdown :** 04/02/2026 à 09:46:01 UTC
+**Dernière mise à jour du markdown :** 04/02/2026 à 10:40:00 UTC
 
-**Total :** 41 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Wintzenheim | `68374` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Bourneau | `85033` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fortschwihr | `68095` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -39,7 +39,6 @@
 | Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Muntzenheim | `68227` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Wintzenheim | `68374` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Troissereux | `60646` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
