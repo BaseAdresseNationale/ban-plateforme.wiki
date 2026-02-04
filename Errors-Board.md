@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/02/2026 à 19:39:04 UTC
+**Dernière mise à jour :** 04/02/2026 à 20:36:36 UTC
 
-**Dernière mise à jour du markdown :** 04/02/2026 à 19:39:04 UTC
+**Dernière mise à jour du markdown :** 04/02/2026 à 20:36:36 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Xanton-Chassenon | `85306` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Treize-Vents | `85296` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Dompierre-sur-Yon | `85081` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourneau | `85033` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Barre-de-Monts | `85012` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
-| Xanton-Chassenon | `85306` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Treize-Vents | `85296` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Dompierre-sur-Yon | `85081` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourneau | `85033` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Barre-de-Monts | `85012` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
