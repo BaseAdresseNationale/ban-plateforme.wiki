@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/02/2026 à 14:41:04 UTC
+**Dernière mise à jour :** 04/02/2026 à 15:35:55 UTC
 
-**Dernière mise à jour du markdown :** 04/02/2026 à 14:41:04 UTC
+**Dernière mise à jour du markdown :** 04/02/2026 à 15:35:55 UTC
 
-**Total :** 40 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Angers | `49007` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Wintzenheim | `68374` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Xanton-Chassenon | `85306` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
