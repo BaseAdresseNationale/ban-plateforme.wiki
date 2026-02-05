@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/02/2026 à 14:43:52 UTC
+**Dernière mise à jour :** 05/02/2026 à 15:42:03 UTC
 
-**Dernière mise à jour du markdown :** 05/02/2026 à 14:43:52 UTC
+**Dernière mise à jour du markdown :** 05/02/2026 à 15:42:03 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Vigan | `30350` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
@@ -32,7 +33,6 @@
 | Croutelle | `86088` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
