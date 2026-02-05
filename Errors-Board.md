@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/02/2026 à 13:06:08 UTC
+**Dernière mise à jour :** 05/02/2026 à 14:43:52 UTC
 
-**Dernière mise à jour du markdown :** 05/02/2026 à 13:06:08 UTC
+**Dernière mise à jour du markdown :** 05/02/2026 à 14:43:52 UTC
 
-**Total :** 40 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
+| Angers | `49007` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
@@ -19,7 +21,6 @@
 | Bourneau | `85033` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Barre-de-Monts | `85012` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
