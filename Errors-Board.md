@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/02/2026 à 08:46:09 UTC
+**Dernière mise à jour :** 05/02/2026 à 09:48:54 UTC
 
-**Dernière mise à jour du markdown :** 05/02/2026 à 08:46:09 UTC
+**Dernière mise à jour du markdown :** 05/02/2026 à 09:48:54 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rumilly | `74225` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Muntzenheim | `68227` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -29,7 +30,6 @@
 | Croutelle | `86088` | 2026-01-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rumilly | `74225` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Le Vigan | `30350` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-01-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
