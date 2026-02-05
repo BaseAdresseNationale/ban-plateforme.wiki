@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/02/2026 à 09:48:54 UTC
+**Dernière mise à jour :** 05/02/2026 à 10:42:04 UTC
 
-**Dernière mise à jour du markdown :** 05/02/2026 à 09:48:54 UTC
+**Dernière mise à jour du markdown :** 05/02/2026 à 10:42:04 UTC
 
-**Total :** 39 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
+| Sérignan | `34299` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
-| Muntzenheim | `68227` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Xanton-Chassenon | `85306` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Treize-Vents | `85296` | 2026-02-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
