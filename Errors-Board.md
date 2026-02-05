@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/02/2026 à 15:42:03 UTC
+**Dernière mise à jour :** 05/02/2026 à 16:52:34 UTC
 
-**Dernière mise à jour du markdown :** 05/02/2026 à 15:42:03 UTC
+**Dernière mise à jour du markdown :** 05/02/2026 à 16:52:34 UTC
 
-**Total :** 41 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Le Vigan | `30350` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
+| La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
+| Le Vigan | `30350` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
