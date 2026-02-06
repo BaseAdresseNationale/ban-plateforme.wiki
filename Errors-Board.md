@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/02/2026 à 06:57:18 UTC
+**Dernière mise à jour :** 06/02/2026 à 07:50:26 UTC
 
-**Dernière mise à jour du markdown :** 06/02/2026 à 06:57:18 UTC
+**Dernière mise à jour du markdown :** 06/02/2026 à 07:50:26 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vautorte | `53269` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
@@ -16,7 +17,6 @@
 | Le Vigan | `30350` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
-| Sérignan | `34299` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | La Turballe | `44211` | 2026-02-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
