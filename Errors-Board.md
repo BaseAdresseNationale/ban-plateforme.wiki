@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/02/2026 à 19:38:11 UTC
+**Dernière mise à jour :** 06/02/2026 à 20:36:18 UTC
 
-**Dernière mise à jour du markdown :** 06/02/2026 à 19:38:11 UTC
+**Dernière mise à jour du markdown :** 06/02/2026 à 20:36:18 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Talmont-Saint-Hilaire | `85288` | 2026-02-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Vautorte | `53269` | 2026-02-06 | 🔴 Seuil de suppression dépassé |
 | Le Vigan | `30350` | 2026-02-06 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Vautorte | `53269` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
