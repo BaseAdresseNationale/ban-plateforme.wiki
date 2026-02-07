@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/02/2026 à 17:26:52 UTC
+**Dernière mise à jour :** 07/02/2026 à 18:38:00 UTC
 
-**Dernière mise à jour du markdown :** 07/02/2026 à 17:26:52 UTC
+**Dernière mise à jour du markdown :** 07/02/2026 à 18:38:00 UTC
 
 **Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pénestin | `56155` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Herbignac | `44072` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Turballe | `44211` | 2026-02-07 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vautorte | `53269` | 2026-02-06 | 🔴 Seuil de suppression dépassé |
