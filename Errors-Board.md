@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/02/2026 à 08:55:42 UTC
+**Dernière mise à jour :** 09/02/2026 à 10:05:00 UTC
 
-**Dernière mise à jour du markdown :** 09/02/2026 à 08:55:42 UTC
+**Dernière mise à jour du markdown :** 09/02/2026 à 10:05:00 UTC
 
-**Total :** 41 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Dijon | `21231` | 2026-02-09 | 🔴 districtID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
