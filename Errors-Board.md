@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/02/2026 à 13:13:20 UTC
+**Dernière mise à jour :** 09/02/2026 à 14:53:46 UTC
 
-**Dernière mise à jour du markdown :** 09/02/2026 à 13:13:20 UTC
+**Dernière mise à jour du markdown :** 09/02/2026 à 14:53:46 UTC
 
-**Total :** 42 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
-| Dijon | `21231` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
