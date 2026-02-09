@@ -1,14 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/02/2026 à 10:05:00 UTC
+**Dernière mise à jour :** 09/02/2026 à 11:45:48 UTC
 
-**Dernière mise à jour du markdown :** 09/02/2026 à 10:05:00 UTC
+**Dernière mise à jour du markdown :** 09/02/2026 à 11:45:48 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Dijon | `21231` | 2026-02-09 | 🔴 districtID manquant - Consulter rapport de validation |
+| Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
+| Dijon | `21231` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -43,7 +44,6 @@
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Troissereux | `60646` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
