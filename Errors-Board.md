@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/02/2026 à 15:57:33 UTC
+**Dernière mise à jour :** 09/02/2026 à 20:40:47 UTC
 
-**Dernière mise à jour du markdown :** 09/02/2026 à 15:57:33 UTC
+**Dernière mise à jour du markdown :** 09/02/2026 à 20:40:47 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Talmont-Saint-Hilaire | `85288` | 2026-02-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
