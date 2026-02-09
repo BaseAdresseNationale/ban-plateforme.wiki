@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/02/2026 à 07:06:44 UTC
+**Dernière mise à jour :** 09/02/2026 à 08:55:42 UTC
 
-**Dernière mise à jour du markdown :** 09/02/2026 à 07:06:44 UTC
+**Dernière mise à jour du markdown :** 09/02/2026 à 08:55:42 UTC
 
-**Total :** 42 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -17,7 +17,6 @@
 | Pénestin | `56155` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Herbignac | `44072` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Vigan | `30350` | 2026-02-06 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
