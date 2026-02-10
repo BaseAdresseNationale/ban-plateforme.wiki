@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 14:59:30 UTC
+**Dernière mise à jour :** 10/02/2026 à 16:14:24 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 14:59:30 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 16:14:24 UTC
 
-**Total :** 43 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Erquy | `22054` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
