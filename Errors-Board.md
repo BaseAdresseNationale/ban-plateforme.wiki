@@ -1,23 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 05:05:10 UTC
+**Dernière mise à jour :** 10/02/2026 à 07:06:40 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 05:05:10 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 07:06:40 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pénestin | `56155` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Piriac-sur-Mer | `44125` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Turballe | `44211` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
+| La Baule-Escoublac | `44055` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Lyphard | `44175` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Herbignac | `44072` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
-| La Turballe | `44211` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Lyphard | `44175` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Piriac-sur-Mer | `44125` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pénestin | `56155` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Baule-Escoublac | `44055` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Herbignac | `44072` | 2026-02-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
