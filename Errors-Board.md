@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 16:14:24 UTC
+**Dernière mise à jour :** 10/02/2026 à 18:03:37 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 16:14:24 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 18:03:37 UTC
 
-**Total :** 44 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -27,7 +27,6 @@
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
-| Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
