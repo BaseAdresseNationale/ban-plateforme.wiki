@@ -1,14 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 11:51:35 UTC
+**Dernière mise à jour :** 10/02/2026 à 13:17:51 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 11:51:35 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 13:17:51 UTC
 
-**Total :** 41 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Pénestin | `56155` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
