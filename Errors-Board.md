@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 07:06:40 UTC
+**Dernière mise à jour :** 10/02/2026 à 08:57:41 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 07:06:40 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 08:57:41 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rumilly | `74225` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
+| Goincourt | `60277` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pénestin | `56155` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
@@ -22,7 +24,6 @@
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
-| Rumilly | `74225` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Le Mont-Saint-Adrien | `60428` | 2026-02-04 | 🔴 Seuil de suppression dépassé |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
@@ -42,7 +43,6 @@
 | Châteauvieux | `05037` | 2026-01-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
-| Goincourt | `60277` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
