@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/02/2026 à 10:05:13 UTC
+**Dernière mise à jour :** 10/02/2026 à 11:51:35 UTC
 
-**Dernière mise à jour du markdown :** 10/02/2026 à 10:05:13 UTC
+**Dernière mise à jour du markdown :** 10/02/2026 à 11:51:35 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Rumilly | `74225` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Rumilly | `74225` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Pénestin | `56155` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Turballe | `44211` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
