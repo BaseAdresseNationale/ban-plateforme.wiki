@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/02/2026 à 07:03:28 UTC
+**Dernière mise à jour :** 11/02/2026 à 08:52:04 UTC
 
-**Dernière mise à jour du markdown :** 11/02/2026 à 07:03:28 UTC
+**Dernière mise à jour du markdown :** 11/02/2026 à 08:52:04 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Goincourt | `60277` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Erquy | `22054` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | La Turballe | `44211` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Piriac-sur-Mer | `44125` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,10 +17,8 @@
 | La Baule-Escoublac | `44055` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Erquy | `22054` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Goincourt | `60277` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
