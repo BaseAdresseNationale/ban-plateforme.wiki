@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/02/2026 à 13:14:40 UTC
+**Dernière mise à jour :** 11/02/2026 à 14:54:32 UTC
 
-**Dernière mise à jour du markdown :** 11/02/2026 à 13:14:40 UTC
+**Dernière mise à jour du markdown :** 11/02/2026 à 14:54:32 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Val-Sonnette | `39576` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angers | `49007` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,7 +21,6 @@
 | La Baule-Escoublac | `44055` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
