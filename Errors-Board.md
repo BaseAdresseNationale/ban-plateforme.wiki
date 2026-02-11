@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/02/2026 à 19:12:00 UTC
+**Dernière mise à jour :** 11/02/2026 à 20:40:27 UTC
 
-**Dernière mise à jour du markdown :** 11/02/2026 à 19:12:00 UTC
+**Dernière mise à jour du markdown :** 11/02/2026 à 20:40:27 UTC
 
 **Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Talmont-Saint-Hilaire | `85288` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Erquy | `22054` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Arles | `13004` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-de-Crau | `13097` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
@@ -22,8 +24,6 @@
 | Saint-Lyphard | `44175` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Herbignac | `44072` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
