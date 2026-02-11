@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/02/2026 à 10:53:04 UTC
+**Dernière mise à jour :** 11/02/2026 à 11:46:35 UTC
 
-**Dernière mise à jour du markdown :** 11/02/2026 à 10:53:04 UTC
+**Dernière mise à jour du markdown :** 11/02/2026 à 11:46:35 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Aix-les-Bains | `73008` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Rumilly | `74225` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Erquy | `22054` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
@@ -21,7 +22,6 @@
 | Angers | `49007` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
-| Aix-les-Bains | `73008` | 2026-02-09 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
