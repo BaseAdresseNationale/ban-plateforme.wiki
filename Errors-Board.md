@@ -1,19 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/02/2026 à 14:54:32 UTC
+**Dernière mise à jour :** 11/02/2026 à 16:03:28 UTC
 
-**Dernière mise à jour du markdown :** 11/02/2026 à 14:54:32 UTC
+**Dernière mise à jour du markdown :** 11/02/2026 à 16:03:28 UTC
 
-**Total :** 43 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Erquy | `22054` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Arles | `13004` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
+| Saint-Martin-de-Crau | `13097` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
+| Saint-Pierre-de-Mézoargues | `13061` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
+| Boulbon | `13017` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
-| Rumilly | `74225` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Erquy | `22054` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | La Turballe | `44211` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Piriac-sur-Mer | `44125` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -28,7 +31,6 @@
 | Hénon | `22079` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-05 | 🔴 Seuil de suppression dépassé |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
-| Arles | `13004` | 2026-02-02 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2026-01-29 | 🔴 Seuil de suppression dépassé |
