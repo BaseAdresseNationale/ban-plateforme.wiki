@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 09:52:33 UTC
+**Dernière mise à jour :** 12/02/2026 à 10:49:43 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 09:52:33 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 10:49:43 UTC
 
-**Total :** 45 erreurs
+**Total :** 47 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Auriol | `13007` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Missiriac | `56133` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
 | Sainte-Suzanne | `97420` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
 | Les Trois-Bassins | `97423` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
 | Dembeni | `97607` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
