@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 13:23:11 UTC
+**Dernière mise à jour :** 12/02/2026 à 14:49:24 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 13:23:11 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 14:49:24 UTC
 
 **Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Erquy | `22054` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,7 +16,6 @@
 | Talmont-Saint-Hilaire | `85288` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Arles | `13004` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
