@@ -1,19 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 08:51:00 UTC
+**Dernière mise à jour :** 12/02/2026 à 09:52:33 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 08:51:00 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 09:52:33 UTC
 
-**Total :** 40 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Suzanne | `97420` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Les Trois-Bassins | `97423` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Dembeni | `97607` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Pont-l'Abbé-d'Arnoult | `17284` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Le Luc | `83073` | 2026-02-12 | 🔴 Erreur interne - contactez le support |
+| Erquy | `22054` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Erquy | `22054` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Arles | `13004` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
