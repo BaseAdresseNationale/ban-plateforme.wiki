@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 08:24:37 UTC
+**Dernière mise à jour :** 12/02/2026 à 08:51:00 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 08:24:37 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 08:51:00 UTC
 
-**Total :** 43 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,9 +15,6 @@
 | Angles | `85004` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Erquy | `22054` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Arles | `13004` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
-| Saint-Martin-de-Crau | `13097` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
-| Saint-Pierre-de-Mézoargues | `13061` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
-| Boulbon | `13017` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
