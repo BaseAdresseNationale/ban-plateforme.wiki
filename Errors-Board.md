@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 04:59:10 UTC
+**Dernière mise à jour :** 12/02/2026 à 06:09:50 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 04:59:10 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 06:09:50 UTC
 
-**Total :** 45 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Turballe | `44211` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
+| Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Piriac-sur-Mer | `44125` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Erquy | `22054` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,11 +23,6 @@
 | Angers | `49007` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Turballe | `44211` | 2026-02-11 | 🔴 Seuil de suppression dépassé |
-| Piriac-sur-Mer | `44125` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Lyphard | `44175` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Herbignac | `44072` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Baule-Escoublac | `44055` | 2026-02-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verquières | `13116` | 2026-02-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-10 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-06 | 🔴 districtID manquant - Consulter rapport de validation |
