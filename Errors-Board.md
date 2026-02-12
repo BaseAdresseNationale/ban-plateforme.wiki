@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 17:00:40 UTC
+**Dernière mise à jour :** 12/02/2026 à 19:04:45 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 17:00:40 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 19:04:45 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pré-en-Pail-Saint-Samson | `53185` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,7 +24,6 @@
 | La Tour-sur-Orb | `34312` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Hénon | `22079` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
-| Pré-en-Pail-Saint-Samson | `53185` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
