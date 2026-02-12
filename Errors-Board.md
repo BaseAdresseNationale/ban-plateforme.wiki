@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 14:49:24 UTC
+**Dernière mise à jour :** 12/02/2026 à 15:54:30 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 14:49:24 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 15:54:30 UTC
 
-**Total :** 40 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,7 +15,6 @@
 | Piriac-sur-Mer | `44125` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Arles | `13004` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
