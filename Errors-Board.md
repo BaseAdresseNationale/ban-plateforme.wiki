@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 07:53:00 UTC
+**Dernière mise à jour :** 12/02/2026 à 08:24:37 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 07:53:00 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 08:24:37 UTC
 
-**Total :** 44 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| La Turballe | `44211` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
