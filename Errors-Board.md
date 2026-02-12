@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/02/2026 à 15:54:30 UTC
+**Dernière mise à jour :** 12/02/2026 à 17:00:40 UTC
 
-**Dernière mise à jour du markdown :** 12/02/2026 à 15:54:30 UTC
+**Dernière mise à jour du markdown :** 12/02/2026 à 17:00:40 UTC
 
-**Total :** 39 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Angers | `49007` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Erquy | `22054` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Baule-Escoublac | `44055` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Piriac-sur-Mer | `44125` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
