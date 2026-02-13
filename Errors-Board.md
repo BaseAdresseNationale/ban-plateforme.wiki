@@ -1,16 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/02/2026 à 08:45:35 UTC
+**Dernière mise à jour :** 13/02/2026 à 09:47:13 UTC
 
-**Dernière mise à jour du markdown :** 13/02/2026 à 08:45:35 UTC
+**Dernière mise à jour du markdown :** 13/02/2026 à 09:47:13 UTC
 
-**Total :** 38 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Dijon | `21231` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Barbentane | `13010` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pélissanne | `13069` | 2026-02-13 | 🔴 Erreur interne - contactez le support |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
@@ -18,7 +16,6 @@
 | Val-Sonnette | `39576` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Aix-les-Bains | `73008` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verquières | `13116` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
