@@ -1,22 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/02/2026 à 10:41:03 UTC
+**Dernière mise à jour :** 13/02/2026 à 11:32:29 UTC
 
-**Dernière mise à jour du markdown :** 13/02/2026 à 10:41:03 UTC
+**Dernière mise à jour du markdown :** 13/02/2026 à 11:32:29 UTC
 
-**Total :** 37 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Aix-les-Bains | `73008` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Quimper | `29232` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Barbentane | `13010` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Aix-les-Bains | `73008` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-12 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-12 | 🔴 districtID manquant - Consulter rapport de validation |
