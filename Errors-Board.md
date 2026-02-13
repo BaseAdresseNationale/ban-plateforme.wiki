@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/02/2026 à 09:47:13 UTC
+**Dernière mise à jour :** 13/02/2026 à 10:41:03 UTC
 
-**Dernière mise à jour du markdown :** 13/02/2026 à 09:47:13 UTC
+**Dernière mise à jour du markdown :** 13/02/2026 à 10:41:03 UTC
 
-**Total :** 35 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Quimper | `29232` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Briec | `29020` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Barbentane | `13010` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
