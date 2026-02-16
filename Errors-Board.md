@@ -1,18 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/02/2026 à 11:41:24 UTC
+**Dernière mise à jour :** 16/02/2026 à 13:07:43 UTC
 
-**Dernière mise à jour du markdown :** 16/02/2026 à 11:41:24 UTC
+**Dernière mise à jour du markdown :** 16/02/2026 à 13:07:43 UTC
 
-**Total :** 32 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Quimper | `29232` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Edern | `29048` | 2026-02-13 | 🔴 addressID manquant - Consulter rapport de validation |
-| Briec | `29020` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
