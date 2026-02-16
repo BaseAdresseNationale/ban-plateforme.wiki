@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/02/2026 à 07:05:19 UTC
+**Dernière mise à jour :** 16/02/2026 à 08:51:53 UTC
 
-**Dernière mise à jour du markdown :** 16/02/2026 à 07:05:19 UTC
+**Dernière mise à jour du markdown :** 16/02/2026 à 08:51:53 UTC
 
-**Total :** 35 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,14 +13,12 @@
 | Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Edern | `29048` | 2026-02-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Briec | `29020` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Aix-les-Bains | `73008` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Pré-en-Pail-Saint-Samson | `53185` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Hénon | `22079` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Chamalières | `63075` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
