@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/02/2026 à 22:30:41 UTC
+**Dernière mise à jour :** 16/02/2026 à 23:31:01 UTC
 
-**Dernière mise à jour du markdown :** 16/02/2026 à 22:30:41 UTC
+**Dernière mise à jour du markdown :** 16/02/2026 à 23:31:01 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Quimper | `29232` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Quimper | `29232` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bessé | `16042` | 2026-02-16 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,7 +24,6 @@
 | Chamalières | `63075` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Saint-Just-Saint-Rambert | `42279` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
