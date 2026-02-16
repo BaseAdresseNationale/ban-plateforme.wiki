@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/02/2026 à 09:56:13 UTC
+**Dernière mise à jour :** 16/02/2026 à 10:53:50 UTC
 
-**Dernière mise à jour du markdown :** 16/02/2026 à 09:56:13 UTC
+**Dernière mise à jour du markdown :** 16/02/2026 à 10:53:50 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,7 +13,6 @@
 | Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Edern | `29048` | 2026-02-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Briec | `29020` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pré-en-Pail-Saint-Samson | `53185` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
