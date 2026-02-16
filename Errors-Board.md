@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/02/2026 à 13:07:43 UTC
+**Dernière mise à jour :** 16/02/2026 à 14:42:19 UTC
 
-**Dernière mise à jour du markdown :** 16/02/2026 à 13:07:43 UTC
+**Dernière mise à jour du markdown :** 16/02/2026 à 14:42:19 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ambax | `31007` | 2026-02-16 | 🔴 Seuil de suppression dépassé |
+| Talmont-Saint-Hilaire | `85288` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Quimper | `29232` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
