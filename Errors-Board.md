@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/02/2026 à 11:40:16 UTC
+**Dernière mise à jour :** 17/02/2026 à 13:07:33 UTC
 
-**Dernière mise à jour du markdown :** 17/02/2026 à 11:40:16 UTC
+**Dernière mise à jour du markdown :** 17/02/2026 à 13:07:33 UTC
 
-**Total :** 32 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Eyragues | `13036` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
