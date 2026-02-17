@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/02/2026 à 13:07:33 UTC
+**Dernière mise à jour :** 17/02/2026 à 14:47:54 UTC
 
-**Dernière mise à jour du markdown :** 17/02/2026 à 13:07:33 UTC
+**Dernière mise à jour du markdown :** 17/02/2026 à 14:47:54 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bessé | `16042` | 2026-02-16 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-02-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
