@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/02/2026 à 07:50:53 UTC
+**Dernière mise à jour :** 18/02/2026 à 08:49:34 UTC
 
-**Dernière mise à jour du markdown :** 18/02/2026 à 07:50:53 UTC
+**Dernière mise à jour du markdown :** 18/02/2026 à 08:49:34 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chamalières | `63075` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -20,7 +21,6 @@
 | La Tour-sur-Orb | `34312` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Chamalières | `63075` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-Française | `21277` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
