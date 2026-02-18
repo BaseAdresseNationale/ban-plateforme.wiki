@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/02/2026 à 19:51:07 UTC
+**Dernière mise à jour :** 18/02/2026 à 20:41:24 UTC
 
-**Dernière mise à jour du markdown :** 18/02/2026 à 19:51:07 UTC
+**Dernière mise à jour du markdown :** 18/02/2026 à 20:41:24 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Talmont-Saint-Hilaire | `85288` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
