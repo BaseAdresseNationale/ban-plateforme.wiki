@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/02/2026 à 08:49:34 UTC
+**Dernière mise à jour :** 18/02/2026 à 09:51:05 UTC
 
-**Dernière mise à jour du markdown :** 18/02/2026 à 08:49:34 UTC
+**Dernière mise à jour du markdown :** 18/02/2026 à 09:51:05 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Julien | `22307` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
+| Plouguiel | `22221` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,7 +21,6 @@
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Plouguiel | `22221` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
