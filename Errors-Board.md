@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/02/2026 à 09:51:05 UTC
+**Dernière mise à jour :** 18/02/2026 à 10:47:35 UTC
 
-**Dernière mise à jour du markdown :** 18/02/2026 à 09:51:05 UTC
+**Dernière mise à jour du markdown :** 18/02/2026 à 10:47:35 UTC
 
-**Total :** 32 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Julien | `22307` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
 | Plouguiel | `22221` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +15,6 @@
 | Angers | `49007` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bessé | `16042` | 2026-02-16 | 🔴 Seuil de suppression dépassé |
 | Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
