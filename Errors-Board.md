@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/02/2026 à 16:55:31 UTC
+**Dernière mise à jour :** 19/02/2026 à 17:51:38 UTC
 
-**Dernière mise à jour du markdown :** 19/02/2026 à 16:55:31 UTC
+**Dernière mise à jour du markdown :** 19/02/2026 à 17:51:38 UTC
 
-**Total :** 30 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Villeneuve-sur-Lot | `47323` | 2026-02-19 | 🔴 Erreur interne - contacter le support |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
