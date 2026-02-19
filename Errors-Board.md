@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/02/2026 à 11:38:51 UTC
+**Dernière mise à jour :** 19/02/2026 à 13:09:48 UTC
 
-**Dernière mise à jour du markdown :** 19/02/2026 à 11:38:51 UTC
+**Dernière mise à jour du markdown :** 19/02/2026 à 13:09:48 UTC
 
-**Total :** 31 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Monterblanc | `56137` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
