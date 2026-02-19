@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/02/2026 à 22:33:29 UTC
+**Dernière mise à jour :** 19/02/2026 à 23:31:25 UTC
 
-**Dernière mise à jour du markdown :** 19/02/2026 à 22:33:29 UTC
+**Dernière mise à jour du markdown :** 19/02/2026 à 23:31:25 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Bonnet-le-Courreau | `42205` | 2026-02-19 | 🔴 addressID manquant - Consulter rapport de validation |
+| Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-02-19 | 🔴 Erreur interne - contacter le support |
@@ -15,7 +17,6 @@
 | Plouguiel | `22221` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Just-Saint-Rambert | `42279` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -26,7 +27,6 @@
 | Croutelle | `86088` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sainte-Marie | `97418` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
