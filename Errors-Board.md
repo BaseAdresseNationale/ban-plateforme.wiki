@@ -1,36 +1,36 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/02/2026 à 14:49:36 UTC
+**Dernière mise à jour :** 19/02/2026 à 15:50:58 UTC
 
-**Dernière mise à jour du markdown :** 19/02/2026 à 14:49:36 UTC
+**Dernière mise à jour du markdown :** 19/02/2026 à 15:50:58 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Talmont-Saint-Hilaire | `85288` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Plouguiel | `22221` | 2026-02-18 | 🔴 Seuil de suppression dépassé |
-| Chamalières | `63075` | 2026-02-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Goincourt | `60277` | 2026-02-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Just-Saint-Rambert | `42279` | 2026-02-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Val-Sonnette | `39576` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Sérignan | `34299` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| La Tour-sur-Orb | `34312` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Corancy | `58082` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fontaine-Française | `21277` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Martainville | `27393` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Croutelle | `86088` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sainte-Marie | `97418` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Gandelain | `61182` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Étienne-le-Molard | `42219` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Labastide-Villefranche | `64291` | 2026-02-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Cormeilles-en-Parisis | `95176` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Oucques La Nouvelle | `41171` | 2026-02-13 | 🔴 Seuil de suppression dépassé |
-| Narbonne | `11262` | 2026-02-13 | 🔴 districtID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-02-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Talmont-Saint-Hilaire | `85288` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angers | `49007` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Plouguiel | `22221` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Chamalières | `63075` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Goincourt | `60277` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Just-Saint-Rambert | `42279` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Val-Sonnette | `39576` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Sérignan | `34299` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| La Tour-sur-Orb | `34312` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Corancy | `58082` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Fontaine-Française | `21277` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Martainville | `27393` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Croutelle | `86088` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Sainte-Marie | `97418` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Gandelain | `61182` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Labastide-Villefranche | `64291` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Cormeilles-en-Parisis | `95176` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Oucques La Nouvelle | `41171` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
+| Narbonne | `11262` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
+| Châteauvieux | `05037` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
