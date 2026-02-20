@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/02/2026 à 07:52:11 UTC
+**Dernière mise à jour :** 20/02/2026 à 08:42:21 UTC
 
-**Dernière mise à jour du markdown :** 20/02/2026 à 07:52:11 UTC
+**Dernière mise à jour du markdown :** 20/02/2026 à 08:42:21 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fourques-sur-Garonne | `47101` | 2026-02-20 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie | `97418` | 2026-02-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Bonnet-le-Courreau | `42205` | 2026-02-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
