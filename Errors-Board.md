@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/02/2026 à 04:47:33 UTC
+**Dernière mise à jour :** 20/02/2026 à 05:54:21 UTC
 
-**Dernière mise à jour du markdown :** 20/02/2026 à 04:47:33 UTC
+**Dernière mise à jour du markdown :** 20/02/2026 à 05:54:21 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Marie | `97418` | 2026-02-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Bonnet-le-Courreau | `42205` | 2026-02-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -25,7 +26,6 @@
 | Fontaine-Française | `21277` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sainte-Marie | `97418` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gandelain | `61182` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
