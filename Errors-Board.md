@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/02/2026 à 13:02:23 UTC
+**Dernière mise à jour :** 20/02/2026 à 14:39:33 UTC
 
-**Dernière mise à jour du markdown :** 20/02/2026 à 13:02:23 UTC
+**Dernière mise à jour du markdown :** 20/02/2026 à 14:39:33 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Robert | `47273` | 2026-02-20 | 🔴 Erreur interne - contacter le support |
+| Angers | `49007` | 2026-02-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-02-20 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie | `97418` | 2026-02-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Bonnet-le-Courreau | `42205` | 2026-02-19 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -15,7 +17,6 @@
 | Talmont-Saint-Hilaire | `85288` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-02-19 | 🔴 Erreur interne - contacter le support |
-| Angers | `49007` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Plouguiel | `22221` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
