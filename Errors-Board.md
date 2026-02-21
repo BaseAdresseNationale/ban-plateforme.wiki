@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/02/2026 à 07:33:22 UTC
+**Dernière mise à jour :** 21/02/2026 à 08:33:37 UTC
 
-**Dernière mise à jour du markdown :** 21/02/2026 à 07:33:22 UTC
+**Dernière mise à jour du markdown :** 21/02/2026 à 08:33:37 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Tours | `37261` | 2026-02-21 | 🔴 Erreur interne - contacter le support |
 | Noirétable | `42159` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
 | La Chambonie | `42045` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
