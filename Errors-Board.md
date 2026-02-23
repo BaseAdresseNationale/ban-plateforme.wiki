@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/02/2026 à 07:55:34 UTC
+**Dernière mise à jour :** 23/02/2026 à 08:54:01 UTC
 
-**Dernière mise à jour du markdown :** 23/02/2026 à 07:55:34 UTC
+**Dernière mise à jour du markdown :** 23/02/2026 à 08:54:01 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sérignan | `34299` | 2026-02-23 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tours | `37261` | 2026-02-21 | 🔴 Erreur interne - contacter le support |
@@ -25,7 +26,6 @@
 | Goincourt | `60277` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Val-Sonnette | `39576` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
-| Sérignan | `34299` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Tour-sur-Orb | `34312` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
