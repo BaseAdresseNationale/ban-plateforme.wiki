@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/02/2026 à 09:57:07 UTC
+**Dernière mise à jour :** 23/02/2026 à 10:55:48 UTC
 
-**Dernière mise à jour du markdown :** 23/02/2026 à 09:57:07 UTC
+**Dernière mise à jour du markdown :** 23/02/2026 à 10:55:48 UTC
 
-**Total :** 36 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -31,7 +31,6 @@
 | Fontaine-Française | `21277` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Martainville | `27393` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-02-19 | 🔴 districtID manquant - Consulter rapport de validation |
-| Gandelain | `61182` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Labastide-Villefranche | `64291` | 2026-02-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Cormeilles-en-Parisis | `95176` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-02-19 | 🔴 Seuil de suppression dépassé |
