@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/02/2026 à 13:09:07 UTC
+**Dernière mise à jour :** 23/02/2026 à 14:49:31 UTC
 
-**Dernière mise à jour du markdown :** 23/02/2026 à 13:09:07 UTC
+**Dernière mise à jour du markdown :** 23/02/2026 à 14:49:31 UTC
 
-**Total :** 35 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Sérignan | `34299` | 2026-02-23 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Tours | `37261` | 2026-02-21 | 🔴 Erreur interne - contacter le support |
 | Noirétable | `42159` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
 | La Chambonie | `42045` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
 | Saint-Robert | `47273` | 2026-02-20 | 🔴 Erreur interne - contacter le support |
