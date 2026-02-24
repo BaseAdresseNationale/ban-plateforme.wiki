@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/02/2026 à 19:04:47 UTC
+**Dernière mise à jour :** 24/02/2026 à 20:37:53 UTC
 
-**Dernière mise à jour du markdown :** 24/02/2026 à 19:04:47 UTC
+**Dernière mise à jour du markdown :** 24/02/2026 à 20:37:53 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Talmont-Saint-Hilaire | `85288` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Sérotin | `89369` | 2026-02-24 | 🔴 Seuil de suppression dépassé |
 | Châteaurenard | `13027` | 2026-02-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Talmont-Saint-Hilaire | `85288` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-23 | 🔴 Seuil de suppression dépassé |
 | Noirétable | `42159` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
 | La Chambonie | `42045` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
