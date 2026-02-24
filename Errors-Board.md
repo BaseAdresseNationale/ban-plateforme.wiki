@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/02/2026 à 13:10:20 UTC
+**Dernière mise à jour :** 24/02/2026 à 14:51:42 UTC
 
-**Dernière mise à jour du markdown :** 24/02/2026 à 13:10:20 UTC
+**Dernière mise à jour du markdown :** 24/02/2026 à 14:51:42 UTC
 
 **Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Châteaurenard | `13027` | 2026-02-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châteaurenard | `13027` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-23 | 🔴 Seuil de suppression dépassé |
