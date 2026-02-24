@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/02/2026 à 14:51:42 UTC
+**Dernière mise à jour :** 24/02/2026 à 16:00:07 UTC
 
-**Dernière mise à jour du markdown :** 24/02/2026 à 14:51:42 UTC
+**Dernière mise à jour du markdown :** 24/02/2026 à 16:00:07 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Sérotin | `89369` | 2026-02-24 | 🔴 Seuil de suppression dépassé |
 | Châteaurenard | `13027` | 2026-02-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
