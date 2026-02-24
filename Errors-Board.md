@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/02/2026 à 10:51:39 UTC
+**Dernière mise à jour :** 24/02/2026 à 11:41:32 UTC
 
-**Dernière mise à jour du markdown :** 24/02/2026 à 10:51:39 UTC
+**Dernière mise à jour du markdown :** 24/02/2026 à 11:41:32 UTC
 
 **Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gilette | `06066` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteaurenard | `13027` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -17,7 +18,6 @@
 | Saint-Robert | `47273` | 2026-02-20 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-02-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-02-20 | 🔴 Seuil de suppression dépassé |
-| Sainte-Marie | `97418` | 2026-02-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Bonnet-le-Courreau | `42205` | 2026-02-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Étienne-le-Molard | `42219` | 2026-02-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-02-19 | 🔴 Erreur interne - contacter le support |
