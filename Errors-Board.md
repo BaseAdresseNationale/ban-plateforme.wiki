@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/02/2026 à 08:52:22 UTC
+**Dernière mise à jour :** 25/02/2026 à 09:56:12 UTC
 
-**Dernière mise à jour du markdown :** 25/02/2026 à 08:52:22 UTC
+**Dernière mise à jour du markdown :** 25/02/2026 à 09:56:12 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Vitry-sur-Seine | `94081` | 2026-02-25 | 🔴 Erreur interne - contacter le support |
+| Saint-Sérotin | `89369` | 2026-02-25 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Sérotin | `89369` | 2026-02-24 | 🔴 Seuil de suppression dépassé |
-| Châteaurenard | `13027` | 2026-02-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-02-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-23 | 🔴 Seuil de suppression dépassé |
 | Noirétable | `42159` | 2026-02-20 | 🔴 Erreur interne - contactez le support |
