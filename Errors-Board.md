@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/02/2026 à 11:40:39 UTC
+**Dernière mise à jour :** 26/02/2026 à 13:10:23 UTC
 
-**Dernière mise à jour du markdown :** 26/02/2026 à 11:40:39 UTC
+**Dernière mise à jour du markdown :** 26/02/2026 à 13:10:23 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Chapelle-Saint-Mesmin | `45075` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Domancy | `74103` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-02-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-02-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
