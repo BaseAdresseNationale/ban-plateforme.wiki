@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/03/2026 à 18:36:20 UTC
+**Dernière mise à jour :** 01/03/2026 à 19:23:41 UTC
 
-**Dernière mise à jour du markdown :** 01/03/2026 à 18:36:20 UTC
+**Dernière mise à jour du markdown :** 01/03/2026 à 19:23:41 UTC
 
-**Total :** 36 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -27,7 +27,6 @@
 | Plouguiel | `22221` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Chamalières | `63075` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | La Tour-sur-Orb | `34312` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fontaine-Française | `21277` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
