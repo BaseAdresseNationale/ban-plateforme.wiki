@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/03/2026 à 09:52:48 UTC
+**Dernière mise à jour :** 02/03/2026 à 10:44:43 UTC
 
-**Dernière mise à jour du markdown :** 02/03/2026 à 09:52:48 UTC
+**Dernière mise à jour du markdown :** 02/03/2026 à 10:44:43 UTC
 
 **Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chamalières | `63075` | 2026-03-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beyssenac | `19025` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
@@ -25,7 +26,6 @@
 | Saint-Étienne-le-Molard | `42219` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-02-26 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
-| Chamalières | `63075` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Goincourt | `60277` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Tour-sur-Orb | `34312` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-02-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
