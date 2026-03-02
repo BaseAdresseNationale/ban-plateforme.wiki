@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/03/2026 à 22:29:18 UTC
+**Dernière mise à jour :** 02/03/2026 à 23:28:00 UTC
 
-**Dernière mise à jour du markdown :** 02/03/2026 à 22:29:18 UTC
+**Dernière mise à jour du markdown :** 02/03/2026 à 23:28:00 UTC
 
-**Total :** 34 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -16,12 +16,9 @@
 | Saint-Sérotin | `89369` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
-| La Chambonie | `42045` | 2026-02-26 | 🔴 Erreur interne - contactez le support |
-| Noirétable | `42159` | 2026-02-26 | 🔴 Erreur interne - contactez le support |
 | Saint-Robert | `47273` | 2026-02-26 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
-| Saint-Bonnet-le-Courreau | `42205` | 2026-02-26 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Étienne-le-Molard | `42219` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-02-26 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
