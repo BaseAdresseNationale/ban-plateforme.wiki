@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/03/2026 à 13:02:41 UTC
+**Dernière mise à jour :** 02/03/2026 à 14:42:51 UTC
 
-**Dernière mise à jour du markdown :** 02/03/2026 à 13:02:41 UTC
+**Dernière mise à jour du markdown :** 02/03/2026 à 14:42:51 UTC
 
-**Total :** 35 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Chamalières | `63075` | 2026-03-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Beyssenac | `19025` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Mesmin | `45075` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Domancy | `74103` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Sérotin | `89369` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
