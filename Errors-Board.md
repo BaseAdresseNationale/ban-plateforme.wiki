@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/03/2026 à 07:43:09 UTC
+**Dernière mise à jour :** 03/03/2026 à 08:43:31 UTC
 
-**Dernière mise à jour du markdown :** 03/03/2026 à 07:43:09 UTC
+**Dernière mise à jour du markdown :** 03/03/2026 à 08:43:31 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sérignan | `34299` | 2026-03-03 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chamalières | `63075` | 2026-03-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,7 +16,6 @@
 | Domancy | `74103` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Sérotin | `89369` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sérignan | `34299` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Robert | `47273` | 2026-02-26 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-02-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-02-26 | 🔴 Seuil de suppression dépassé |
