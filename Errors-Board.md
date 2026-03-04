@@ -1,14 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/03/2026 à 10:38:15 UTC
+**Dernière mise à jour :** 04/03/2026 à 11:31:36 UTC
 
-**Dernière mise à jour du markdown :** 04/03/2026 à 10:38:15 UTC
+**Dernière mise à jour du markdown :** 04/03/2026 à 11:31:36 UTC
 
-**Total :** 42 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Clerjus | `88108` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Le Douhet | `17143` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Gaillac-d'Aveyron | `12107` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Roches-sur-Marne | `52429` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Charny Orée de Puisaye | `89086` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Sillars | `86262` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-04 | 🔴 addressID manquant - Consulter rapport de validation |
 | Audierne | `29003` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-Boiseau | `44166` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| La Montagne | `44101` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Mauves-sur-Loire | `44094` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Marimbault | `33270` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Saint-Paul-de-Vence | `06128` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Valderiès | `81306` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
