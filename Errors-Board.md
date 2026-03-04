@@ -1,13 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/03/2026 à 09:42:06 UTC
+**Dernière mise à jour :** 04/03/2026 à 10:38:15 UTC
 
-**Dernière mise à jour du markdown :** 04/03/2026 à 09:42:06 UTC
+**Dernière mise à jour du markdown :** 04/03/2026 à 10:38:15 UTC
 
-**Total :** 30 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Audierne | `29003` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Marimbault | `33270` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Paul-de-Vence | `06128` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Valderiès | `81306` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-André | `97409` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Val Buëch-Méouge | `05118` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Flers-en-Escrebieux | `59234` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Mirepoix-sur-Tarn | `31346` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Sylvestre-sur-Lot | `47280` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Paul-Trois-Châteaux | `26324` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Épinal | `88160` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Benoît | `97410` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-03-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
