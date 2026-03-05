@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 08:45:07 UTC
+**Dernière mise à jour :** 05/03/2026 à 09:44:56 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 08:45:07 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 09:44:56 UTC
 
-**Total :** 38 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ustaritz | `64547` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-04 | 🔴 addressID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
