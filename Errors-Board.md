@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 13:04:07 UTC
+**Dernière mise à jour :** 05/03/2026 à 14:47:29 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 13:04:07 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 14:47:29 UTC
 
-**Total :** 37 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Gourdon-Murat | `19087` | 2026-03-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lavieu | `42117` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-04 | 🔴 addressID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -37,7 +39,6 @@
 | Chabeuil | `26064` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Saint-Hilarion | `78557` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Roches-sur-Marne | `52429` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Angers | `49007` | 2026-03-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
