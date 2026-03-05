@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 11:02:00 UTC
+**Dernière mise à jour :** 05/03/2026 à 11:34:48 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 11:02:00 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 11:34:48 UTC
 
-**Total :** 38 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -27,7 +27,6 @@
 | Châteauvieux | `05037` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-03-04 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Martainville | `27393` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-03-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ouzous | `65352` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
 | Saint-Pierre-en-Faucigny | `74250` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
