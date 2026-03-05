@@ -1,44 +1,35 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 14:47:29 UTC
+**Dernière mise à jour :** 05/03/2026 à 15:52:06 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 14:47:29 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 15:52:06 UTC
 
-**Total :** 38 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lavieu | `42117` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-05 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-03-05 | 🔴 districtID manquant - Consulter rapport de validation |
-| Lavieu | `42117` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-04 | 🔴 addressID manquant - Consulter rapport de validation |
-| Talmont-Saint-Hilaire | `85288` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angles | `85004` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Chapelle-Saint-Mesmin | `45075` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Domancy | `74103` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Sérotin | `89369` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Robert | `47273` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
-| Villeneuve-sur-Lot | `47323` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
-| Plouguiel | `22221` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Tour-sur-Orb | `34312` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Fontaine-Française | `21277` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Labastide-Villefranche | `64291` | 2026-03-04 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Oucques La Nouvelle | `41171` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Châteauvieux | `05037` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sérignan | `34299` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
-| Corancy | `58082` | 2026-03-04 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Croutelle | `86088` | 2026-03-04 | 🔴 districtID manquant - Consulter rapport de validation |
-| Ouzous | `65352` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Saint-Pierre-en-Faucigny | `74250` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Marennes-Hiers-Brouage | `17219` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Ouzilly | `86184` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Saint-Chamond | `42207` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Lège-Cap-Ferret | `33236` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Chabeuil | `26064` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Saint-Hilarion | `78557` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
-| Roches-sur-Marne | `52429` | 2026-03-04 | 🔴 Erreur interne - contactez le support |
+| Talmont-Saint-Hilaire | `85288` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Angles | `85004` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sérignan | `34299` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| La Chapelle-Saint-Mesmin | `45075` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Domancy | `74103` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Sérotin | `89369` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Gilette | `06066` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Robert | `47273` | 2026-03-05 | 🔴 Erreur interne - contacter le support |
+| Villeneuve-sur-Lot | `47323` | 2026-03-05 | 🔴 Erreur interne - contacter le support |
+| Plouguiel | `22221` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Goincourt | `60277` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Tour-sur-Orb | `34312` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Corancy | `58082` | 2026-03-05 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Fontaine-Française | `21277` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Croutelle | `86088` | 2026-03-05 | 🔴 districtID manquant - Consulter rapport de validation |
+| Labastide-Villefranche | `64291` | 2026-03-05 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Oucques La Nouvelle | `41171` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
+| Châteauvieux | `05037` | 2026-03-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
