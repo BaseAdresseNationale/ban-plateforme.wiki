@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 06:55:12 UTC
+**Dernière mise à jour :** 05/03/2026 à 07:43:02 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 06:55:12 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 07:43:02 UTC
 
-**Total :** 39 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -16,7 +16,6 @@
 | Saint-Sérotin | `89369` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Robert | `47273` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
-| Fourques-sur-Garonne | `47101` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Étienne-le-Molard | `42219` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
