@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/03/2026 à 11:34:48 UTC
+**Dernière mise à jour :** 05/03/2026 à 13:04:07 UTC
 
-**Dernière mise à jour du markdown :** 05/03/2026 à 11:34:48 UTC
+**Dernière mise à jour du markdown :** 05/03/2026 à 13:04:07 UTC
 
 **Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lavieu | `42117` | 2026-03-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-04 | 🔴 addressID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angles | `85004` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Saint-Sérotin | `89369` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Robert | `47273` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
-| Saint-Étienne-le-Molard | `42219` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve-sur-Lot | `47323` | 2026-03-04 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-03-04 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-03-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
