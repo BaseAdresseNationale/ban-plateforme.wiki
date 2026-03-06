@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/03/2026 à 12:59:51 UTC
+**Dernière mise à jour :** 06/03/2026 à 13:58:56 UTC
 
-**Dernière mise à jour du markdown :** 06/03/2026 à 12:59:51 UTC
+**Dernière mise à jour du markdown :** 06/03/2026 à 13:58:56 UTC
 
-**Total :** 28 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rodelle | `12201` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-06 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavieu | `42117` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
