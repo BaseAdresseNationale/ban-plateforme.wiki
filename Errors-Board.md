@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/03/2026 à 13:58:56 UTC
+**Dernière mise à jour :** 06/03/2026 à 14:49:13 UTC
 
-**Dernière mise à jour du markdown :** 06/03/2026 à 13:58:56 UTC
+**Dernière mise à jour du markdown :** 06/03/2026 à 14:49:13 UTC
 
 **Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rodelle | `12201` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-06 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavieu | `42117` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Angers | `49007` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-03-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sérignan | `34299` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Mesmin | `45075` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
