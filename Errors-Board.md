@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/03/2026 à 05:37:37 UTC
+**Dernière mise à jour :** 07/03/2026 à 06:43:15 UTC
 
-**Dernière mise à jour du markdown :** 07/03/2026 à 05:37:37 UTC
+**Dernière mise à jour du markdown :** 07/03/2026 à 06:43:15 UTC
 
-**Total :** 29 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lugan | `12134` | 2026-03-07 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Angers | `49007` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rodelle | `12201` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
