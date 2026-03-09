@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/03/2026 à 13:07:26 UTC
+**Dernière mise à jour :** 09/03/2026 à 14:52:49 UTC
 
-**Dernière mise à jour du markdown :** 09/03/2026 à 13:07:26 UTC
+**Dernière mise à jour du markdown :** 09/03/2026 à 14:52:49 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-09 | 🔴 Seuil de suppression dépassé |
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lugan | `12134` | 2026-03-07 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rodelle | `12201` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-06 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavieu | `42117` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sérignan | `34299` | 2026-03-06 | 🔴 Seuil de suppression dépassé |
