@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/03/2026 à 11:35:20 UTC
+**Dernière mise à jour :** 09/03/2026 à 13:07:26 UTC
 
-**Dernière mise à jour du markdown :** 09/03/2026 à 11:35:20 UTC
+**Dernière mise à jour du markdown :** 09/03/2026 à 13:07:26 UTC
 
-**Total :** 30 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Eulalie-en-Royans | `26302` | 2026-03-09 | 🔴 Seuil de suppression dépassé |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lugan | `12134` | 2026-03-07 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
