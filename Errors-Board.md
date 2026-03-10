@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/03/2026 à 08:46:30 UTC
+**Dernière mise à jour :** 10/03/2026 à 09:47:02 UTC
 
-**Dernière mise à jour du markdown :** 10/03/2026 à 08:46:30 UTC
+**Dernière mise à jour du markdown :** 10/03/2026 à 09:47:02 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Didier-au-Mont-d'Or | `69194` | 2026-03-10 | 🔴 Erreur interne - contactez le support |
 | Saint-Priest | `69290` | 2026-03-10 | 🔴 Erreur interne - contactez le support |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-09 | 🔴 Seuil de suppression dépassé |
