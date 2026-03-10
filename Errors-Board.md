@@ -1,18 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/03/2026 à 14:51:06 UTC
+**Dernière mise à jour :** 10/03/2026 à 16:01:04 UTC
 
-**Dernière mise à jour du markdown :** 10/03/2026 à 14:51:06 UTC
+**Dernière mise à jour du markdown :** 10/03/2026 à 16:01:04 UTC
 
-**Total :** 33 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Villiers-Charlemagne | `53273` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lugan | `12134` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rodelle | `12201` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
