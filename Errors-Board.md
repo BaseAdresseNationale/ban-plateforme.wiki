@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/03/2026 à 13:04:43 UTC
+**Dernière mise à jour :** 10/03/2026 à 14:51:06 UTC
 
-**Dernière mise à jour du markdown :** 10/03/2026 à 13:04:43 UTC
+**Dernière mise à jour du markdown :** 10/03/2026 à 14:51:06 UTC
 
-**Total :** 31 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
+| Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
 | Talmont-Saint-Hilaire | `85288` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
