@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/03/2026 à 15:50:50 UTC
+**Dernière mise à jour :** 11/03/2026 à 16:54:40 UTC
 
-**Dernière mise à jour du markdown :** 11/03/2026 à 15:50:50 UTC
+**Dernière mise à jour du markdown :** 11/03/2026 à 16:54:40 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Auray | `56007` | 2026-03-11 | 🔴 Erreur interne - contacter le support |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
