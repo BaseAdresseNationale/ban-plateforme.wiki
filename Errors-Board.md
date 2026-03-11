@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/03/2026 à 10:41:09 UTC
+**Dernière mise à jour :** 11/03/2026 à 11:34:27 UTC
 
-**Dernière mise à jour du markdown :** 11/03/2026 à 10:41:09 UTC
+**Dernière mise à jour du markdown :** 11/03/2026 à 11:34:27 UTC
 
-**Total :** 34 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Auray | `56007` | 2026-03-11 | 🔴 Erreur interne - contacter le support |
 | Villiers-Charlemagne | `53273` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
