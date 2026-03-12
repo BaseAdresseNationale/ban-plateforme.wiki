@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/03/2026 à 11:32:36 UTC
+**Dernière mise à jour :** 12/03/2026 à 13:03:52 UTC
 
-**Dernière mise à jour du markdown :** 12/03/2026 à 11:32:36 UTC
+**Dernière mise à jour du markdown :** 12/03/2026 à 13:03:52 UTC
 
 **Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
-| Pruillé-le-Chétif | `72247` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fatines | `72129` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
