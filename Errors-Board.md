@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/03/2026 à 08:47:00 UTC
+**Dernière mise à jour :** 12/03/2026 à 09:44:55 UTC
 
-**Dernière mise à jour du markdown :** 12/03/2026 à 08:47:00 UTC
+**Dernière mise à jour du markdown :** 12/03/2026 à 09:44:55 UTC
 
-**Total :** 34 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Vierzon | `18279` | 2026-03-12 | 🔴 Erreur interne - contacter le support |
+| Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pruillé-le-Chétif | `72247` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
