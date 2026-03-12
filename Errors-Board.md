@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/03/2026 à 09:44:55 UTC
+**Dernière mise à jour :** 12/03/2026 à 10:40:40 UTC
 
-**Dernière mise à jour du markdown :** 12/03/2026 à 09:44:55 UTC
+**Dernière mise à jour du markdown :** 12/03/2026 à 10:40:40 UTC
 
-**Total :** 36 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Vierzon | `18279` | 2026-03-12 | 🔴 Erreur interne - contacter le support |
 | Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pruillé-le-Chétif | `72247` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
