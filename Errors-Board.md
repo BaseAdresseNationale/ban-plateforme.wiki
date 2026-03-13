@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/03/2026 à 13:02:27 UTC
+**Dernière mise à jour :** 13/03/2026 à 14:42:22 UTC
 
-**Dernière mise à jour du markdown :** 13/03/2026 à 13:02:27 UTC
+**Dernière mise à jour du markdown :** 13/03/2026 à 14:42:22 UTC
 
-**Total :** 36 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
+| Angers | `49007` | 2026-03-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
@@ -17,7 +19,6 @@
 | Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lugan | `12134` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rodelle | `12201` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
