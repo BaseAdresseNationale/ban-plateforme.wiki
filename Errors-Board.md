@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/03/2026 à 15:44:04 UTC
+**Dernière mise à jour :** 13/03/2026 à 16:42:00 UTC
 
-**Dernière mise à jour du markdown :** 13/03/2026 à 15:44:04 UTC
+**Dernière mise à jour du markdown :** 13/03/2026 à 16:42:00 UTC
 
 **Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
