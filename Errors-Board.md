@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/03/2026 à 09:41:03 UTC
+**Dernière mise à jour :** 13/03/2026 à 10:38:40 UTC
 
-**Dernière mise à jour du markdown :** 13/03/2026 à 09:41:03 UTC
+**Dernière mise à jour du markdown :** 13/03/2026 à 10:38:40 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
