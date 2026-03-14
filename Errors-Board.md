@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/03/2026 à 11:25:13 UTC
+**Dernière mise à jour :** 14/03/2026 à 12:55:27 UTC
 
-**Dernière mise à jour du markdown :** 14/03/2026 à 11:25:13 UTC
+**Dernière mise à jour du markdown :** 14/03/2026 à 12:55:27 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-03-14 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
@@ -27,7 +28,6 @@
 | La Chapelle-Saint-Mesmin | `45075` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Sérotin | `89369` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Robert | `47273` | 2026-03-10 | 🔴 Erreur interne - contacter le support |
 | Villeneuve-sur-Lot | `47323` | 2026-03-10 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
