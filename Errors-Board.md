@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/03/2026 à 23:29:49 UTC
+**Dernière mise à jour :** 14/03/2026 à 02:09:43 UTC
 
-**Dernière mise à jour du markdown :** 13/03/2026 à 23:29:49 UTC
+**Dernière mise à jour du markdown :** 14/03/2026 à 02:09:43 UTC
 
-**Total :** 37 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Maurepas | `78383` | 2026-03-14 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
