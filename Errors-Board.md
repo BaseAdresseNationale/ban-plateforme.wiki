@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/03/2026 à 13:16:45 UTC
+**Dernière mise à jour :** 16/03/2026 à 15:01:22 UTC
 
-**Dernière mise à jour du markdown :** 16/03/2026 à 13:16:45 UTC
+**Dernière mise à jour du markdown :** 16/03/2026 à 15:01:22 UTC
 
-**Total :** 38 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-16 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-03-14 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
@@ -24,7 +24,6 @@
 | Rodelle | `12201` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sérignan | `34299` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Mesmin | `45075` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Sérotin | `89369` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
