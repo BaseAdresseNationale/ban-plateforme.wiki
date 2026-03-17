@@ -1,30 +1,29 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/03/2026 à 13:16:02 UTC
+**Dernière mise à jour :** 17/03/2026 à 14:58:26 UTC
 
-**Dernière mise à jour du markdown :** 17/03/2026 à 13:16:02 UTC
+**Dernière mise à jour du markdown :** 17/03/2026 à 14:58:26 UTC
 
-**Total :** 37 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-03-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Jean-le-Blanc | `45286` | 2026-03-17 | 🔴 Droits manquants |
 | Maurepas | `78383` | 2026-03-17 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-16 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-03-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lavannes | `51318` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Saint-Jean-le-Blanc | `45286` | 2026-03-10 | 🔴 Droits manquants |
 | Sainte-Eulalie-en-Royans | `26302` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lugan | `12134` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Rodelle | `12201` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
-| La Chapelle-Saint-Mesmin | `45075` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Sérotin | `89369` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Robert | `47273` | 2026-03-10 | 🔴 Erreur interne - contacter le support |
