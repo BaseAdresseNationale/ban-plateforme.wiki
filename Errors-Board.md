@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/03/2026 à 19:02:30 UTC
+**Dernière mise à jour :** 18/03/2026 à 20:38:51 UTC
 
-**Dernière mise à jour du markdown :** 18/03/2026 à 19:02:30 UTC
+**Dernière mise à jour du markdown :** 18/03/2026 à 20:38:51 UTC
 
-**Total :** 36 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Petit-Mars | `44122` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
+| Montbert | `44102` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
+| Machecoul-Saint-Même | `44087` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
+| Guenrouet | `44068` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Jean-le-Blanc | `45286` | 2026-03-17 | 🔴 Droits manquants |
