@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/03/2026 à 13:08:45 UTC
+**Dernière mise à jour :** 19/03/2026 à 14:50:20 UTC
 
-**Dernière mise à jour du markdown :** 19/03/2026 à 13:08:45 UTC
+**Dernière mise à jour du markdown :** 19/03/2026 à 14:50:20 UTC
 
 **Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
+| Saran | `45302` | 2026-03-19 | 🔴 Droits manquants |
 | Petit-Mars | `44122` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Montbert | `44102` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Machecoul-Saint-Même | `44087` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Guenrouet | `44068` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-18 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saint-Jean-le-Blanc | `45286` | 2026-03-17 | 🔴 Droits manquants |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
