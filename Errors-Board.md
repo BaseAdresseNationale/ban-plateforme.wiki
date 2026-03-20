@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/03/2026 à 13:03:20 UTC
+**Dernière mise à jour :** 20/03/2026 à 14:42:27 UTC
 
-**Dernière mise à jour du markdown :** 20/03/2026 à 13:03:20 UTC
+**Dernière mise à jour du markdown :** 20/03/2026 à 14:42:27 UTC
 
 **Total :** 48 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Champs-sur-Marne | `77083` | 2026-03-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-20 | 🔴 addressID manquant - Consulter rapport de validation |
 | Bellevigne-en-Layon | `49345` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Augustin-des-Bois | `49266` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -22,7 +23,6 @@
 | Machecoul-Saint-Même | `44087` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | Guenrouet | `44068` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
 | La Chapelle-Launay | `44033` | 2026-03-19 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saran | `45302` | 2026-03-19 | 🔴 Droits manquants |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
