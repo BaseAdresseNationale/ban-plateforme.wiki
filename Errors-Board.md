@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/03/2026 à 14:56:29 UTC
+**Dernière mise à jour :** 23/03/2026 à 16:03:04 UTC
 
-**Dernière mise à jour du markdown :** 23/03/2026 à 14:56:29 UTC
+**Dernière mise à jour du markdown :** 23/03/2026 à 16:03:04 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-23 | 🔴 addressID manquant - Consulter rapport de validation |
+| Noyers-sur-Jabron | `04139` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
+| Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Robert | `47273` | 2026-03-23 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
