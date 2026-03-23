@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/03/2026 à 13:11:51 UTC
+**Dernière mise à jour :** 23/03/2026 à 14:56:29 UTC
 
-**Dernière mise à jour du markdown :** 23/03/2026 à 13:11:51 UTC
+**Dernière mise à jour du markdown :** 23/03/2026 à 14:56:29 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-23 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Robert | `47273` | 2026-03-23 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Firminy | `42095` | 2026-03-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lugan | `12134` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Rodelle | `12201` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
