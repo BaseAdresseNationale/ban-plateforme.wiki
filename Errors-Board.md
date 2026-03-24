@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/03/2026 à 16:14:15 UTC
+**Dernière mise à jour :** 24/03/2026 à 17:57:05 UTC
 
-**Dernière mise à jour du markdown :** 24/03/2026 à 16:14:15 UTC
+**Dernière mise à jour du markdown :** 24/03/2026 à 17:57:05 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -24,7 +24,6 @@
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Villeneuve-sur-Lot | `47323` | 2026-03-10 | 🔴 Erreur interne - contacter le support |
 | Plouguiel | `22221` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Tour-sur-Orb | `34312` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
