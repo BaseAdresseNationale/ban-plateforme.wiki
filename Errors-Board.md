@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/03/2026 à 17:57:05 UTC
+**Dernière mise à jour :** 24/03/2026 à 19:14:06 UTC
 
-**Dernière mise à jour du markdown :** 24/03/2026 à 17:57:05 UTC
+**Dernière mise à jour du markdown :** 24/03/2026 à 19:14:06 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Meistratzheim | `67286` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
