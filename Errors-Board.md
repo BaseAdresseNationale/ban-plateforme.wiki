@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/03/2026 à 11:51:01 UTC
+**Dernière mise à jour :** 24/03/2026 à 13:16:01 UTC
 
-**Dernière mise à jour du markdown :** 24/03/2026 à 11:51:01 UTC
+**Dernière mise à jour du markdown :** 24/03/2026 à 13:16:01 UTC
 
-**Total :** 34 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Ceillac | `05026` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
 | Cormeilles-en-Parisis | `95176` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-23 | 🔴 addressID manquant - Consulter rapport de validation |
-| Noyers-sur-Jabron | `04139` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Robert | `47273` | 2026-03-23 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-03-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
