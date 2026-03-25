@@ -1,15 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/03/2026 à 08:54:09 UTC
+**Dernière mise à jour :** 25/03/2026 à 09:55:36 UTC
 
-**Dernière mise à jour du markdown :** 25/03/2026 à 08:54:09 UTC
+**Dernière mise à jour du markdown :** 25/03/2026 à 09:55:36 UTC
 
-**Total :** 33 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Le Bouscat | `33069` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Ambès | `33004` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Bouliac | `33065` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Artigues-près-Bordeaux | `33013` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Ambarès-et-Lagrave | `33003` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Bassens | `33032` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Bruges | `33075` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Blanquefort | `33056` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Carbon-Blanc | `33096` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Meistratzheim | `67286` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
 | Ceillac | `05026` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
