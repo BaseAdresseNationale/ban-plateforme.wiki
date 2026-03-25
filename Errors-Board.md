@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/03/2026 à 13:14:38 UTC
+**Dernière mise à jour :** 25/03/2026 à 14:29:15 UTC
 
-**Dernière mise à jour du markdown :** 25/03/2026 à 13:14:38 UTC
+**Dernière mise à jour du markdown :** 25/03/2026 à 14:29:15 UTC
 
-**Total :** 44 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Fontaine-Française | `21277` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
+| Angers | `49007` | 2026-03-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
@@ -22,7 +22,6 @@
 | Carbon-Blanc | `33096` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
-| Angers | `49007` | 2026-03-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Meistratzheim | `67286` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
 | Ceillac | `05026` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
@@ -37,7 +36,6 @@
 | Lavieu | `42117` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
-| Plouguiel | `22221` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Tour-sur-Orb | `34312` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-03-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
