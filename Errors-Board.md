@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/03/2026 à 11:42:24 UTC
+**Dernière mise à jour :** 25/03/2026 à 13:14:38 UTC
 
-**Dernière mise à jour du markdown :** 25/03/2026 à 11:42:24 UTC
+**Dernière mise à jour du markdown :** 25/03/2026 à 13:14:38 UTC
 
 **Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontaine-Française | `21277` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
@@ -40,7 +41,6 @@
 | Goincourt | `60277` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Tour-sur-Orb | `34312` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-03-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Fontaine-Française | `21277` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Labastide-Villefranche | `64291` | 2026-03-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Oucques La Nouvelle | `41171` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
