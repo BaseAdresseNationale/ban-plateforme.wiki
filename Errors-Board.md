@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 17:03:53 UTC
+**Dernière mise à jour :** 26/03/2026 à 19:08:32 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 17:03:53 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 19:08:32 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Esprit | `97223` | 2026-03-26 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
