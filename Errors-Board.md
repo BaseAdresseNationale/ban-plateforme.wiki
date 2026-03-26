@@ -1,27 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 08:58:54 UTC
+**Dernière mise à jour :** 26/03/2026 à 10:08:29 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 08:58:54 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 10:08:29 UTC
 
-**Total :** 43 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Coarraze | `64191` | 2026-03-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Sérotin | `89369` | 2026-03-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Le Bouscat | `33069` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Ambès | `33004` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Bouliac | `33065` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Artigues-près-Bordeaux | `33013` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Bègles | `33039` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Ambarès-et-Lagrave | `33003` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Bassens | `33032` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Bruges | `33075` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Blanquefort | `33056` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
-| Carbon-Blanc | `33096` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
 | Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Meistratzheim | `67286` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
 | Ceillac | `05026` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
