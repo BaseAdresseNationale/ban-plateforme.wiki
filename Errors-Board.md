@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 10:08:29 UTC
+**Dernière mise à jour :** 26/03/2026 à 11:51:05 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 10:08:29 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 11:51:05 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Coarraze | `64191` | 2026-03-26 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Sérotin | `89369` | 2026-03-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
