@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 07:11:26 UTC
+**Dernière mise à jour :** 26/03/2026 à 08:58:54 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 07:11:26 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 08:58:54 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Sérotin | `89369` | 2026-03-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-25 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angers | `49007` | 2026-03-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-03-25 | 🔴 Seuil de suppression dépassé |
