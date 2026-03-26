@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 15:05:55 UTC
+**Dernière mise à jour :** 26/03/2026 à 17:03:53 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 15:05:55 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 17:03:53 UTC
 
-**Total :** 32 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -27,7 +27,6 @@
 | Gourdon-Murat | `19087` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-03-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Tour-sur-Orb | `34312` | 2026-03-10 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-03-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Croutelle | `86088` | 2026-03-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Labastide-Villefranche | `64291` | 2026-03-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
