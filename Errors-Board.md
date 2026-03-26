@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/03/2026 à 22:32:12 UTC
+**Dernière mise à jour :** 26/03/2026 à 23:34:22 UTC
 
-**Dernière mise à jour du markdown :** 26/03/2026 à 22:32:12 UTC
+**Dernière mise à jour du markdown :** 26/03/2026 à 23:34:22 UTC
 
-**Total :** 32 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angerville | `14012` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Esprit | `97223` | 2026-03-26 | 🔴 Erreur interne - contacter le support |
 | Angers | `49007` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-26 | 🔴 districtID manquant - Consulter rapport de validation |
