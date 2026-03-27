@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/03/2026 à 19:00:01 UTC
+**Dernière mise à jour :** 27/03/2026 à 19:46:07 UTC
 
-**Dernière mise à jour du markdown :** 27/03/2026 à 19:00:01 UTC
+**Dernière mise à jour du markdown :** 27/03/2026 à 19:46:07 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Peschadoires | `63276` | 2026-03-27 | 🔴 Seuil de suppression dépassé |
 | Angers | `49007` | 2026-03-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-27 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angerville | `14012` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,7 +20,6 @@
 | Firminy | `42095` | 2026-03-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Robert | `47273` | 2026-03-23 | 🔴 Erreur interne - contacter le support |
 | Gilette | `06066` | 2026-03-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Peschadoires | `63276` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-03-13 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Fatines | `72129` | 2026-03-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
