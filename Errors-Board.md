@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/03/2026 à 13:10:30 UTC
+**Dernière mise à jour :** 27/03/2026 à 14:51:56 UTC
 
-**Dernière mise à jour du markdown :** 27/03/2026 à 13:10:30 UTC
+**Dernière mise à jour du markdown :** 27/03/2026 à 14:51:56 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angers | `49007` | 2026-03-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-27 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angerville | `14012` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Esprit | `97223` | 2026-03-26 | 🔴 Erreur interne - contacter le support |
-| Angers | `49007` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Compiègne | `60159` | 2026-03-24 | 🔴 addressID manquant - Consulter rapport de validation |
 | Meistratzheim | `67286` | 2026-03-24 | 🔴 Seuil de suppression dépassé |
