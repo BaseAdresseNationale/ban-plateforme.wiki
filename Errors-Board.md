@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/03/2026 à 13:54:30 UTC
+**Dernière mise à jour :** 28/03/2026 à 14:33:13 UTC
 
-**Dernière mise à jour du markdown :** 28/03/2026 à 13:54:30 UTC
+**Dernière mise à jour du markdown :** 28/03/2026 à 14:33:13 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Peschadoires | `63276` | 2026-03-27 | 🔴 Seuil de suppression dépassé |
-| Angers | `49007` | 2026-03-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Cyr-sur-Loire | `37214` | 2026-03-27 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angerville | `14012` | 2026-03-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Esprit | `97223` | 2026-03-26 | 🔴 Erreur interne - contacter le support |
