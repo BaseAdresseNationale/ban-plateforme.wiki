@@ -1,18 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/03/2026 à 09:14:35 UTC
+**Dernière mise à jour :** 30/03/2026 à 11:03:26 UTC
 
-**Dernière mise à jour du markdown :** 30/03/2026 à 09:14:35 UTC
+**Dernière mise à jour du markdown :** 30/03/2026 à 11:03:26 UTC
 
-**Total :** 30 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Peschadoires | `63276` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
-| Saint-Cyr-sur-Loire | `37214` | 2026-03-29 | 🔴 addressID manquant - Consulter rapport de validation |
 | Angerville | `14012` | 2026-03-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Compiègne | `60159` | 2026-03-29 | 🔴 addressID manquant - Consulter rapport de validation |
 | Ceillac | `05026` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-03-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
