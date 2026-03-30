@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/03/2026 à 05:26:47 UTC
+**Dernière mise à jour :** 30/03/2026 à 07:46:00 UTC
 
-**Dernière mise à jour du markdown :** 30/03/2026 à 05:26:47 UTC
+**Dernière mise à jour du markdown :** 30/03/2026 à 07:46:00 UTC
 
-**Total :** 31 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,7 +13,6 @@
 | Angerville | `14012` | 2026-03-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Compiègne | `60159` | 2026-03-29 | 🔴 addressID manquant - Consulter rapport de validation |
-| Meistratzheim | `67286` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
 | Ceillac | `05026` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-03-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
