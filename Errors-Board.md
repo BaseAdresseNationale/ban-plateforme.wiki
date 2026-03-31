@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/03/2026 à 20:44:46 UTC
+**Dernière mise à jour :** 31/03/2026 à 21:40:12 UTC
 
-**Dernière mise à jour du markdown :** 31/03/2026 à 20:44:46 UTC
+**Dernière mise à jour du markdown :** 31/03/2026 à 21:40:12 UTC
 
-**Total :** 30 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -12,7 +12,6 @@
 | Courtemanche | `80220` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Peschadoires | `63276` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
-| Angerville | `14012` | 2026-03-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-03-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ceillac | `05026` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
