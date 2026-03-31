@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/03/2026 à 05:10:30 UTC
+**Dernière mise à jour :** 31/03/2026 à 07:18:08 UTC
 
-**Dernière mise à jour du markdown :** 31/03/2026 à 05:10:30 UTC
+**Dernière mise à jour du markdown :** 31/03/2026 à 07:18:08 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Turckheim | `68338` | 2026-03-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Wintzenheim | `68374` | 2026-03-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Courtemanche | `80220` | 2026-03-30 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-03-30 | 🔴 Seuil de suppression dépassé |
 | Peschadoires | `63276` | 2026-03-29 | 🔴 Seuil de suppression dépassé |
