@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/04/2026 à 09:06:55 UTC
+**Dernière mise à jour :** 01/04/2026 à 10:58:19 UTC
 
-**Dernière mise à jour du markdown :** 01/04/2026 à 09:06:55 UTC
+**Dernière mise à jour du markdown :** 01/04/2026 à 10:58:19 UTC
 
-**Total :** 31 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Crucey-Villages | `28120` | 2026-04-01 | 🔴 Erreur interne - contactez le support |
 | Saint-Lyphard | `44175` | 2026-04-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Wintzenheim | `68374` | 2026-03-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Courtemanche | `80220` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
