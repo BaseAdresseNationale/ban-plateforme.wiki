@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/04/2026 à 13:49:36 UTC
+**Dernière mise à jour :** 01/04/2026 à 15:05:56 UTC
 
-**Dernière mise à jour du markdown :** 01/04/2026 à 13:49:36 UTC
+**Dernière mise à jour du markdown :** 01/04/2026 à 15:05:56 UTC
 
-**Total :** 29 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -24,7 +24,6 @@
 | Lavieu | `42117` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-03-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
-| Saint-Robert | `47273` | 2026-03-31 | 🔴 Erreur interne - contacter le support |
 | Goincourt | `60277` | 2026-03-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-03-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Croutelle | `86088` | 2026-03-31 | 🔴 districtID manquant - Consulter rapport de validation |
