@@ -1,13 +1,98 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/04/2026 à 11:47:36 UTC
+**Dernière mise à jour :** 02/04/2026 à 13:17:44 UTC
 
-**Dernière mise à jour du markdown :** 02/04/2026 à 11:47:36 UTC
+**Dernière mise à jour du markdown :** 02/04/2026 à 13:17:44 UTC
 
-**Total :** 339 erreurs
+**Total :** 421 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cruas | `07076` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Aix-les-Bains | `73008` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Châteauneuf-les-Martigues | `13026` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Francheleins | `01165` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Vendôme | `41269` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| La Neuville-Chant-d'Oisel | `76464` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Rédené | `29234` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-Buèges | `34264` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Le Fauga | `31181` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Cournonterral | `34088` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-Maurienne | `73248` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Le Coteau | `42071` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Antonin-Noble-Val | `82155` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Longueville | `50277` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Maubourguet | `65304` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Montmachoux | `77313` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Chirongui | `97606` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Séez | `73285` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Cézac | `46069` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Forges de Lanouée | `56102` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Darnétal | `76212` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Tain-l'Hermitage | `26347` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Arsague | `40011` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Die | `26113` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Lapalisse | `03138` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Bagnolet | `93006` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Sulpice-et-Cameyrac | `33483` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Trizac | `15243` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Nogent-sur-Seine | `10268` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| La Ferté-sous-Jouarre | `77183` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Paul-de-Vence | `06128` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Auxonne | `21038` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Cauville-sur-Mer | `76167` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-Routot | `76563` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Étretat | `76254` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Gonfreville-l'Orcher | `76305` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Gainneville | `76296` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Le Havre | `76351` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Pierrefiques | `76501` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Les Trois-Pierres | `76714` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Romain-de-Colbosc | `76647` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Saturnin-lès-Apt | `84118` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Boulogne-sur-Mer | `62160` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Audenge | `33019` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| La Londe-les-Maures | `83071` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Oraison | `04143` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Fillière | `74282` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Tignieu-Jameyzieu | `38507` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Jonquières | `34122` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Malo | `35288` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Georges-d'Oléron | `17337` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Mireval | `34159` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Sainte-Marie-aux-Chênes | `57620` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-Maruéjols-et-Avéjan | `30266` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Argelès-sur-Mer | `66008` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Surzur | `56248` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Mauzé-sur-le-Mignon | `79170` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Just-de-Claix | `38409` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Broons | `22020` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Montlouis-sur-Loire | `37156` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Montélimar | `26198` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Pierre-de-Genebroz | `73275` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Évran | `22056` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Bourgueil | `37031` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Gilette | `06066` | 2026-04-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Soulac-sur-Mer | `33514` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| La Chapelle-des-Marais | `44030` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Pornichet | `44132` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Steenvoorde | `59580` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Rion-des-Landes | `40243` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Brison-Saint-Innocent | `73059` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Ambazac | `87002` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Concarneau | `29039` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Massieux | `01238` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Pierrefeu-du-Var | `83091` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Hilaire-le-Petit | `51487` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Dinard | `35093` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Solliès-Pont | `83130` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Monthou-sur-Cher | `41146` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-la-Rivière | `50490` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Perpignan | `66136` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Chazelles-sur-Lyon | `42059` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Roz-sur-Couesnon | `35247` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Berville-la-Campagne | `27063` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
+| Millau | `12145` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Pommeuse | `77371` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Saint-Vincent-de-Tyrosse | `40284` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Romans-sur-Isère | `26281` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
@@ -49,7 +134,6 @@
 | Dunkerque | `59183` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Grézac | `17183` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Mamoudzou | `97611` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
-| Tain-l'Hermitage | `26347` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Liffré | `35152` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | La Plaine-des-Palmistes | `97406` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Le Vigan | `30350` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
@@ -146,7 +230,6 @@
 | Petosse | `85174` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Les Pineaux | `85175` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | L'Orbrie | `85167` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
-| Saint-Hilaire-le-Petit | `51487` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | L'Oie | `85165` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Rives-d'Autise | `85162` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Palluau | `85169` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
@@ -327,7 +410,6 @@
 | Coarraze | `64191` | 2026-03-31 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ceillac | `05026` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-03-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-03-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Lugan | `12134` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
