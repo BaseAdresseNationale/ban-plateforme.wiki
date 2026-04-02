@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/04/2026 à 05:04:03 UTC
+**Dernière mise à jour :** 02/04/2026 à 07:15:24 UTC
 
-**Dernière mise à jour du markdown :** 02/04/2026 à 05:04:03 UTC
+**Dernière mise à jour du markdown :** 02/04/2026 à 07:15:24 UTC
 
-**Total :** 28 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 13e Arrondissement | `13213` | 2026-04-02 | 🔴 addressID manquant - Consulter rapport de validation |
+| Marseille 12e Arrondissement | `13212` | 2026-04-02 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Courtemanche | `80220` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
 | Oucques La Nouvelle | `41171` | 2026-03-31 | 🔴 Seuil de suppression dépassé |
