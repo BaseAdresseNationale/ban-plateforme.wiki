@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/04/2026 à 15:39:44 UTC
+**Dernière mise à jour :** 03/04/2026 à 16:41:50 UTC
 
-**Dernière mise à jour du markdown :** 03/04/2026 à 15:39:44 UTC
+**Dernière mise à jour du markdown :** 03/04/2026 à 16:41:50 UTC
 
 **Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Latresne | `33234` | 2026-04-03 | 🔴 Seuil de suppression dépassé |
 | Poleymieux-au-Mont-d'Or | `69153` | 2026-04-03 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 12e Arrondissement | `13212` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -21,7 +22,6 @@
 | Coarraze | `64191` | 2026-04-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ceillac | `05026` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
-| Latresne | `33234` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Lugan | `12134` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Rodelle | `12201` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
