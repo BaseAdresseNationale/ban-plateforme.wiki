@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/04/2026 à 09:56:39 UTC
+**Dernière mise à jour :** 03/04/2026 à 10:50:39 UTC
 
-**Dernière mise à jour du markdown :** 03/04/2026 à 09:56:39 UTC
+**Dernière mise à jour du markdown :** 03/04/2026 à 10:50:39 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Chaponnay | `69270` | 2026-04-03 | 🔴 Erreur interne - contactez le support |
 | Poleymieux-au-Mont-d'Or | `69153` | 2026-04-03 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 12e Arrondissement | `13212` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
