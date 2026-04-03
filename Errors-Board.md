@@ -1,19 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/04/2026 à 05:06:10 UTC
+**Dernière mise à jour :** 03/04/2026 à 07:12:18 UTC
 
-**Dernière mise à jour du markdown :** 03/04/2026 à 05:06:10 UTC
+**Dernière mise à jour du markdown :** 03/04/2026 à 07:12:18 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Poleymieux-au-Mont-d'Or | `69153` | 2026-04-03 | 🔴 Seuil de suppression dépassé |
+| Marseille 13e Arrondissement | `13213` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
+| Marseille 12e Arrondissement | `13212` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-04-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint Aulaye-Puymangou | `24376` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Nanthiat | `24305` | 2026-04-02 | 🔴 Erreur interne - contactez le support |
 | Oucques La Nouvelle | `41171` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
-| Marseille 13e Arrondissement | `13213` | 2026-04-02 | 🔴 addressID manquant - Consulter rapport de validation |
-| Marseille 12e Arrondissement | `13212` | 2026-04-02 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Courtemanche | `80220` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Peschadoires | `63276` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
