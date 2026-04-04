@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/04/2026 à 04:51:08 UTC
+**Dernière mise à jour :** 04/04/2026 à 05:57:38 UTC
 
-**Dernière mise à jour du markdown :** 04/04/2026 à 04:51:08 UTC
+**Dernière mise à jour du markdown :** 04/04/2026 à 05:57:38 UTC
 
-**Total :** 32 erreurs
+**Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,7 +20,6 @@
 | Courtemanche | `80220` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Peschadoires | `63276` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-04-02 | 🔴 districtID manquant - Consulter rapport de validation |
-| Ceillac | `05026` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Lugan | `12134` | 2026-04-02 | 🔴 Seuil de suppression dépassé |
