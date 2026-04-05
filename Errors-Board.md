@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/04/2026 à 05:13:17 UTC
+**Dernière mise à jour :** 05/04/2026 à 07:09:49 UTC
 
-**Dernière mise à jour du markdown :** 05/04/2026 à 05:13:17 UTC
+**Dernière mise à jour du markdown :** 05/04/2026 à 07:09:49 UTC
 
 **Total :** 31 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Poleymieux-au-Mont-d'Or | `69153` | 2026-04-04 | 🔴 Seuil de suppression dépassé |
+| Poleymieux-au-Mont-d'Or | `69153` | 2026-04-05 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-04-03 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 12e Arrondissement | `13212` | 2026-04-03 | 🔴 addressID manquant - Consulter rapport de validation |
