@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/04/2026 à 15:10:21 UTC
+**Dernière mise à jour :** 07/04/2026 à 17:01:07 UTC
 
-**Dernière mise à jour du markdown :** 07/04/2026 à 15:10:21 UTC
+**Dernière mise à jour du markdown :** 07/04/2026 à 17:01:07 UTC
 
-**Total :** 27 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chèzeneuve | `38102` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
 | Pargues | `10278` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
