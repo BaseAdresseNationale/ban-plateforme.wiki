@@ -1,17 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/04/2026 à 11:56:57 UTC
+**Dernière mise à jour :** 07/04/2026 à 13:45:21 UTC
 
-**Dernière mise à jour du markdown :** 07/04/2026 à 11:56:57 UTC
+**Dernière mise à jour du markdown :** 07/04/2026 à 13:45:21 UTC
 
-**Total :** 29 erreurs
+**Total :** 27 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Pargues | `10278` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Marseille 13e Arrondissement | `13213` | 2026-04-07 | 🔴 addressID manquant - Consulter rapport de validation |
-| Marseille 12e Arrondissement | `13212` | 2026-04-07 | 🔴 addressID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
