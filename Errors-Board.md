@@ -1,8 +1,8 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/04/2026 à 09:03:29 UTC
+**Dernière mise à jour :** 08/04/2026 à 10:58:11 UTC
 
-**Dernière mise à jour du markdown :** 08/04/2026 à 09:03:29 UTC
+**Dernière mise à jour du markdown :** 08/04/2026 à 10:58:11 UTC
 
 **Total :** 29 erreurs
 
@@ -10,26 +10,26 @@
 |---------|-----|------|------------------|
 | Saint-Lyphard | `44175` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 8e Arrondissement | `13208` | 2026-04-08 | 🔴 addressID manquant - Consulter rapport de validation |
-| Chèzeneuve | `38102` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Pargues | `10278` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Latresne | `33234` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Oucques La Nouvelle | `41171` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Courtemanche | `80220` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Peschadoires | `63276` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Coarraze | `64191` | 2026-04-07 | 🔴 districtID manquant - Consulter rapport de validation |
-| Firminy | `42095` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-04-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Lugan | `12134` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Rodelle | `12201` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Lavieu | `42117` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Gourdon-Murat | `19087` | 2026-04-07 | 🔴 districtID manquant - Consulter rapport de validation |
-| Domancy | `74103` | 2026-04-07 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-04-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Croutelle | `86088` | 2026-04-07 | 🔴 districtID manquant - Consulter rapport de validation |
-| Labastide-Villefranche | `64291` | 2026-04-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-04-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Chèzeneuve | `38102` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Pargues | `10278` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Latresne | `33234` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Gilette | `06066` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Oucques La Nouvelle | `41171` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Courtemanche | `80220` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Peschadoires | `63276` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Coarraze | `64191` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
+| Firminy | `42095` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Pruillé-le-Chétif | `72247` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Lugan | `12134` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Rodelle | `12201` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Lavieu | `42117` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Gourdon-Murat | `19087` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
+| Domancy | `74103` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
+| Goincourt | `60277` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Croutelle | `86088` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
+| Labastide-Villefranche | `64291` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Châteauvieux | `05037` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulon | `83137` | 2026-01-14 | 🔴 Erreur interne - contacter le support |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
