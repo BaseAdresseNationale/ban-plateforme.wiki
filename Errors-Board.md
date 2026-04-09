@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/04/2026 à 07:25:20 UTC
+**Dernière mise à jour :** 09/04/2026 à 09:10:18 UTC
 
-**Dernière mise à jour du markdown :** 09/04/2026 à 07:25:20 UTC
+**Dernière mise à jour du markdown :** 09/04/2026 à 09:10:18 UTC
 
-**Total :** 28 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rouvroy | `02659` | 2026-04-09 | 🔴 Seuil de suppression dépassé |
 | Marseille 8e Arrondissement | `13208` | 2026-04-09 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chèzeneuve | `38102` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
