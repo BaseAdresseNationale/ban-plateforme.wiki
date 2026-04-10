@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/04/2026 à 15:55:04 UTC
+**Dernière mise à jour :** 10/04/2026 à 16:53:49 UTC
 
-**Dernière mise à jour du markdown :** 10/04/2026 à 15:55:04 UTC
+**Dernière mise à jour du markdown :** 10/04/2026 à 16:53:49 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Peschadoires | `63276` | 2026-04-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-04-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 13e Arrondissement | `13213` | 2026-04-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 8e Arrondissement | `13208` | 2026-04-10 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -17,7 +18,6 @@
 | Gilette | `06066` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Courtemanche | `80220` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
-| Peschadoires | `63276` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
