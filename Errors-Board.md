@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/04/2026 à 05:26:38 UTC
+**Dernière mise à jour :** 10/04/2026 à 07:44:29 UTC
 
-**Dernière mise à jour du markdown :** 10/04/2026 à 05:26:38 UTC
+**Dernière mise à jour du markdown :** 10/04/2026 à 07:44:29 UTC
 
-**Total :** 29 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Lyphard | `44175` | 2026-04-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Marseille 13e Arrondissement | `13213` | 2026-04-10 | 🔴 addressID manquant - Consulter rapport de validation |
+| Marseille 8e Arrondissement | `13208` | 2026-04-10 | 🔴 addressID manquant - Consulter rapport de validation |
 | Rouvroy | `02659` | 2026-04-09 | 🔴 Seuil de suppression dépassé |
-| Marseille 8e Arrondissement | `13208` | 2026-04-09 | 🔴 addressID manquant - Consulter rapport de validation |
-| Saint-Lyphard | `44175` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Chèzeneuve | `38102` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
