@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/04/2026 à 05:43:28 UTC
+**Dernière mise à jour :** 13/04/2026 à 08:06:30 UTC
 
-**Dernière mise à jour du markdown :** 13/04/2026 à 05:43:28 UTC
+**Dernière mise à jour du markdown :** 13/04/2026 à 08:06:30 UTC
 
-**Total :** 28 erreurs
+**Total :** 26 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,8 +20,6 @@
 | Coarraze | `64191` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Firminy | `42095` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Lugan | `12134` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
-| Rodelle | `12201` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Lavieu | `42117` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
