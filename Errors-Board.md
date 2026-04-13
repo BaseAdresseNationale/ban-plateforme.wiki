@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/04/2026 à 12:04:18 UTC
+**Dernière mise à jour :** 13/04/2026 à 14:50:23 UTC
 
-**Dernière mise à jour du markdown :** 13/04/2026 à 12:04:18 UTC
+**Dernière mise à jour du markdown :** 13/04/2026 à 14:50:23 UTC
 
-**Total :** 26 erreurs
+**Total :** 25 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,7 +20,6 @@
 | Courtemanche | `80220` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pruillé-le-Chétif | `72247` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Lavieu | `42117` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
