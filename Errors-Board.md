@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/04/2026 à 10:47:25 UTC
+**Dernière mise à jour :** 13/04/2026 à 12:04:18 UTC
 
-**Dernière mise à jour du markdown :** 13/04/2026 à 10:47:25 UTC
+**Dernière mise à jour du markdown :** 13/04/2026 à 12:04:18 UTC
 
 **Total :** 26 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Firminy | `42095` | 2026-04-13 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 8e Arrondissement | `13208` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Marseille 4e Arrondissement | `13204` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
@@ -18,7 +19,6 @@
 | Oucques La Nouvelle | `41171` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Courtemanche | `80220` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
-| Firminy | `42095` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-08 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Lavieu | `42117` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Gourdon-Murat | `19087` | 2026-04-08 | 🔴 districtID manquant - Consulter rapport de validation |
