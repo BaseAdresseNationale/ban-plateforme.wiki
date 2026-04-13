@@ -1,19 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/04/2026 à 02:50:50 UTC
+**Dernière mise à jour :** 13/04/2026 à 05:43:28 UTC
 
-**Dernière mise à jour du markdown :** 13/04/2026 à 02:50:50 UTC
+**Dernière mise à jour du markdown :** 13/04/2026 à 05:43:28 UTC
 
-**Total :** 30 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Marseille 13e Arrondissement | `13213` | 2026-04-12 | 🔴 addressID manquant - Consulter rapport de validation |
-| Marseille 8e Arrondissement | `13208` | 2026-04-12 | 🔴 addressID manquant - Consulter rapport de validation |
-| Marseille 4e Arrondissement | `13204` | 2026-04-12 | 🔴 addressID manquant - Consulter rapport de validation |
-| Peschadoires | `63276` | 2026-04-10 | 🔴 Seuil de suppression dépassé |
+| Marseille 13e Arrondissement | `13213` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
+| Marseille 8e Arrondissement | `13208` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
+| Marseille 4e Arrondissement | `13204` | 2026-04-13 | 🔴 addressID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rouvroy | `02659` | 2026-04-09 | 🔴 Seuil de suppression dépassé |
 | Chèzeneuve | `38102` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Latresne | `33234` | 2026-04-08 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
