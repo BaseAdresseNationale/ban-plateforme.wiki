@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/04/2026 à 13:27:48 UTC
+**Dernière mise à jour :** 15/04/2026 à 15:05:27 UTC
 
-**Dernière mise à jour du markdown :** 15/04/2026 à 13:27:48 UTC
+**Dernière mise à jour du markdown :** 15/04/2026 à 15:05:27 UTC
 
-**Total :** 26 erreurs
+**Total :** 27 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Hermeray | `78307` | 2026-04-15 | 🔴 Seuil de suppression dépassé |
 | Larmor-Plage | `56107` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lanvaudan | `56104` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Marseille 13e Arrondissement | `13213` | 2026-04-14 | 🔴 addressID manquant - Consulter rapport de validation |
