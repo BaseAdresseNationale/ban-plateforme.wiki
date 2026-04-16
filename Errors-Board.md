@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/04/2026 à 11:04:39 UTC
+**Dernière mise à jour :** 16/04/2026 à 13:49:04 UTC
 
-**Dernière mise à jour du markdown :** 16/04/2026 à 11:04:39 UTC
+**Dernière mise à jour du markdown :** 16/04/2026 à 13:49:04 UTC
 
-**Total :** 24 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Hermeray | `78307` | 2026-04-15 | 🔴 Seuil de suppression dépassé |
 | Larmor-Plage | `56107` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lanvaudan | `56104` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
