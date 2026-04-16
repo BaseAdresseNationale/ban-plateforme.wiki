@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/04/2026 à 17:16:44 UTC
+**Dernière mise à jour :** 16/04/2026 à 19:17:48 UTC
 
-**Dernière mise à jour du markdown :** 16/04/2026 à 17:16:44 UTC
+**Dernière mise à jour du markdown :** 16/04/2026 à 19:17:48 UTC
 
-**Total :** 24 erreurs
+**Total :** 25 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-04-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Raismes | `59491` | 2026-04-16 | 🔴 Erreur interne - contacter le support |
 | Larmor-Plage | `56107` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lanvaudan | `56104` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
