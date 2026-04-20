@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/04/2026 à 12:05:05 UTC
+**Dernière mise à jour :** 20/04/2026 à 14:51:55 UTC
 
-**Dernière mise à jour du markdown :** 20/04/2026 à 12:05:05 UTC
+**Dernière mise à jour du markdown :** 20/04/2026 à 14:51:55 UTC
 
 **Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-04-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Lyphard | `44175` | 2026-04-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
@@ -17,7 +18,6 @@
 | Gilette | `06066` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
 | Courtemanche | `80220` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
-| Coarraze | `64191` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pruillé-le-Chétif | `72247` | 2026-04-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
