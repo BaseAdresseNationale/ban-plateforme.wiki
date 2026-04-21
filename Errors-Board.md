@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/04/2026 à 19:15:02 UTC
+**Dernière mise à jour :** 21/04/2026 à 20:54:43 UTC
 
-**Dernière mise à jour du markdown :** 21/04/2026 à 19:15:02 UTC
+**Dernière mise à jour du markdown :** 21/04/2026 à 20:54:43 UTC
 
 **Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Les Brouzils | `85038` | 2026-04-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-04-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Lyphard | `44175` | 2026-04-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
