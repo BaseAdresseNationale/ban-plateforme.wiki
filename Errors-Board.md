@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/04/2026 à 17:03:30 UTC
+**Dernière mise à jour :** 22/04/2026 à 19:16:03 UTC
 
-**Dernière mise à jour du markdown :** 22/04/2026 à 17:03:30 UTC
+**Dernière mise à jour du markdown :** 22/04/2026 à 19:16:03 UTC
 
-**Total :** 23 erreurs
+**Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Capesterre-de-Marie-Galante | `97108` | 2026-04-22 | 🔴 Erreur interne - contacter le support |
 | Bourgogne-Fresne | `51075` | 2026-04-22 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-04-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
 | Chèzeneuve | `38102` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
