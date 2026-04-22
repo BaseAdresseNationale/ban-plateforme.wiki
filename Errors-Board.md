@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/04/2026 à 05:27:12 UTC
+**Dernière mise à jour :** 22/04/2026 à 07:50:15 UTC
 
-**Dernière mise à jour du markdown :** 22/04/2026 à 05:27:12 UTC
+**Dernière mise à jour du markdown :** 22/04/2026 à 07:50:15 UTC
 
 **Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-04-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Lyphard | `44175` | 2026-04-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
 | Larmor-Plage | `56107` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lanvaudan | `56104` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
