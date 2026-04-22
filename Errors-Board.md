@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/04/2026 à 15:15:01 UTC
+**Dernière mise à jour :** 22/04/2026 à 17:03:30 UTC
 
-**Dernière mise à jour du markdown :** 22/04/2026 à 15:15:01 UTC
+**Dernière mise à jour du markdown :** 22/04/2026 à 17:03:30 UTC
 
-**Total :** 25 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,8 +13,6 @@
 | Les Brouzils | `85038` | 2026-04-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
-| Larmor-Plage | `56107` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Lanvaudan | `56104` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Chèzeneuve | `38102` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
