@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/04/2026 à 11:06:54 UTC
+**Dernière mise à jour :** 22/04/2026 à 13:44:34 UTC
 
-**Dernière mise à jour du markdown :** 22/04/2026 à 11:06:54 UTC
+**Dernière mise à jour du markdown :** 22/04/2026 à 13:44:34 UTC
 
-**Total :** 24 erreurs
+**Total :** 25 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bourgogne-Fresne | `51075` | 2026-04-22 | 🔴 Seuil de suppression dépassé |
 | Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-04-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
