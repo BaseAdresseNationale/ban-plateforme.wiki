@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/04/2026 à 07:57:08 UTC
+**Dernière mise à jour :** 23/04/2026 à 09:50:23 UTC
 
-**Dernière mise à jour du markdown :** 23/04/2026 à 07:57:08 UTC
+**Dernière mise à jour du markdown :** 23/04/2026 à 09:50:23 UTC
 
-**Total :** 25 erreurs
+**Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -25,7 +25,6 @@
 | Goincourt | `60277` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-04-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Croutelle | `86088` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Labastide-Villefranche | `64291` | 2026-04-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
