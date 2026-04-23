@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/04/2026 à 11:11:03 UTC
+**Dernière mise à jour :** 23/04/2026 à 13:47:14 UTC
 
-**Dernière mise à jour du markdown :** 23/04/2026 à 11:11:03 UTC
+**Dernière mise à jour du markdown :** 23/04/2026 à 13:47:14 UTC
 
-**Total :** 24 erreurs
+**Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Bourgogne-Fresne | `51075` | 2026-04-23 | 🔴 Seuil de suppression dépassé |
-| Meymac | `19136` | 2026-04-23 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Capesterre-de-Marie-Galante | `97108` | 2026-04-22 | 🔴 Erreur interne - contacter le support |
 | Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
