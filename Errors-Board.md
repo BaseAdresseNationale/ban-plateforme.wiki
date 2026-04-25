@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/04/2026 à 18:55:51 UTC
+**Dernière mise à jour :** 25/04/2026 à 19:46:13 UTC
 
-**Dernière mise à jour du markdown :** 25/04/2026 à 18:55:51 UTC
+**Dernière mise à jour du markdown :** 25/04/2026 à 19:46:13 UTC
 
 **Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Les Brouzils | `85038` | 2026-04-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-04-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourgogne-Fresne | `51075` | 2026-04-23 | 🔴 Seuil de suppression dépassé |
 | Capesterre-de-Marie-Galante | `97108` | 2026-04-22 | 🔴 Erreur interne - contacter le support |
 | Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
