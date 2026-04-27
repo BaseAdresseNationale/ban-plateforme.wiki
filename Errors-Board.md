@@ -1,30 +1,30 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/04/2026 à 08:36:07 UTC
+**Dernière mise à jour :** 27/04/2026 à 11:06:05 UTC
 
-**Dernière mise à jour du markdown :** 27/04/2026 à 08:36:07 UTC
+**Dernière mise à jour du markdown :** 27/04/2026 à 11:06:05 UTC
 
 **Total :** 23 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Les Brouzils | `85038` | 2026-04-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourgogne-Fresne | `51075` | 2026-04-23 | 🔴 Seuil de suppression dépassé |
-| Capesterre-de-Marie-Galante | `97108` | 2026-04-22 | 🔴 Erreur interne - contacter le support |
-| Saint-Lyphard | `44175` | 2026-04-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Coarraze | `64191` | 2026-04-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Latresne | `33234` | 2026-04-17 | 🔴 Seuil de suppression dépassé |
-| Chèzeneuve | `38102` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Oucques La Nouvelle | `41171` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
-| Courtemanche | `80220` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-04-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Gourdon-Murat | `19087` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Domancy | `74103` | 2026-04-14 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-04-14 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Croutelle | `86088` | 2026-04-14 | 🔴 districtID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-04-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Jatxou | `64282` | 2026-04-27 | 🔴 districtID manquant - Consulter rapport de validation |
+| Les Brouzils | `85038` | 2026-04-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourgogne-Fresne | `51075` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Saint-Lyphard | `44175` | 2026-04-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coarraze | `64191` | 2026-04-27 | 🔴 districtID manquant - Consulter rapport de validation |
+| Latresne | `33234` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Chèzeneuve | `38102` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Gilette | `06066` | 2026-04-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Oucques La Nouvelle | `41171` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Courtemanche | `80220` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Pruillé-le-Chétif | `72247` | 2026-04-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Gourdon-Murat | `19087` | 2026-04-27 | 🔴 districtID manquant - Consulter rapport de validation |
+| Domancy | `74103` | 2026-04-27 | 🔴 Seuil de suppression dépassé |
+| Goincourt | `60277` | 2026-04-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-04-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Croutelle | `86088` | 2026-04-27 | 🔴 districtID manquant - Consulter rapport de validation |
+| Châteauvieux | `05037` | 2026-04-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-01-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
