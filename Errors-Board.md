@@ -1,13 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/04/2026 à 21:03:53 UTC
+**Dernière mise à jour :** 27/04/2026 à 22:54:15 UTC
 
-**Dernière mise à jour du markdown :** 27/04/2026 à 21:03:53 UTC
+**Dernière mise à jour du markdown :** 27/04/2026 à 22:54:15 UTC
 
 **Total :** 500 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Plougastel-Daoulas | `29189` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Schœlcher | `97229` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Amiens | `80021` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Montfaucon | `46204` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Mios | `33284` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Saint-Joseph | `97224` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
+| Bénaménil | `54061` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Vix | `85303` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Chanverrie | `85302` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Triaize | `85297` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
@@ -501,10 +508,3 @@
 | Bourlon | `62164` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Quiberville-sur-Mer | `76515` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Quenza | `2A254` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Le Vauclin | `97232` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Grand-Santi | `97357` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Cerizay | `79062` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Bouzigues | `34039` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Entraigues-sur-la-Sorgue | `84043` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Bais | `35014` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Thoissey | `01420` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
