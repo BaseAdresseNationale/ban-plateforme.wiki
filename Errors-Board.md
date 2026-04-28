@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/04/2026 à 18:18:26 UTC
+**Dernière mise à jour :** 28/04/2026 à 20:17:18 UTC
 
-**Dernière mise à jour du markdown :** 28/04/2026 à 18:18:26 UTC
+**Dernière mise à jour du markdown :** 28/04/2026 à 20:17:18 UTC
 
 **Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Jatxou | `64282` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Droisy | `27206` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Colombier-le-Jeune | `07068` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Bourgogne-Fresne | `51075` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
