@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/04/2026 à 23:55:00 UTC
+**Dernière mise à jour :** 28/04/2026 à 03:24:45 UTC
 
-**Dernière mise à jour du markdown :** 27/04/2026 à 23:55:00 UTC
+**Dernière mise à jour du markdown :** 28/04/2026 à 03:24:45 UTC
 
 **Total :** 500 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Barthélemy | `97701` | 2026-04-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Pierre-d'Oléron | `17385` | 2026-04-28 | 🔴 Erreur interne - contactez le support |
 | Saint-Arnoult-des-Bois | `28324` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Saint-Marcellin-en-Forez | `42256` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Sainte-Anne | `97128` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
@@ -506,5 +508,3 @@
 | Le Cellier | `44028` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Boussay | `44022` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
 | Casson | `44027` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Bouée | `44019` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
-| Bouvron | `44023` | 2026-04-27 | 🔴 Erreur interne - contactez le support |
