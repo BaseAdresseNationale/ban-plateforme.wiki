@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/04/2026 à 18:11:37 UTC
+**Dernière mise à jour :** 29/04/2026 à 20:09:55 UTC
 
-**Dernière mise à jour du markdown :** 29/04/2026 à 18:11:37 UTC
+**Dernière mise à jour du markdown :** 29/04/2026 à 20:09:55 UTC
 
 **Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Les Brouzils | `85038` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-04-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oucques La Nouvelle | `41171` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Colombier-le-Jeune | `07068` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Bourgogne-Fresne | `51075` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
