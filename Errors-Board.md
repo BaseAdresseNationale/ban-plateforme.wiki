@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/04/2026 à 17:22:41 UTC
+**Dernière mise à jour :** 30/04/2026 à 19:24:45 UTC
 
-**Dernière mise à jour du markdown :** 30/04/2026 à 17:22:41 UTC
+**Dernière mise à jour du markdown :** 30/04/2026 à 19:24:45 UTC
 
 **Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-04-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-04-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-04-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Serres-Sainte-Marie | `64521` | 2026-04-30 | 🔴 Seuil de suppression dépassé |
 | Casteide-Cami | `64171` | 2026-04-30 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-04-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Chèzeneuve | `38102` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
