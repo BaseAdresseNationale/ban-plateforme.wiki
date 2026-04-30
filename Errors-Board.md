@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/04/2026 à 11:37:27 UTC
+**Dernière mise à jour :** 30/04/2026 à 13:59:15 UTC
 
-**Dernière mise à jour du markdown :** 30/04/2026 à 11:37:27 UTC
+**Dernière mise à jour du markdown :** 30/04/2026 à 13:59:15 UTC
 
-**Total :** 23 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,7 +13,6 @@
 | Mourenx | `64410` | 2026-04-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Casteide-Cami | `64171` | 2026-04-30 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-04-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Oucques La Nouvelle | `41171` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Chèzeneuve | `38102` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
