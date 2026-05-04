@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/05/2026 à 06:38:53 UTC
+**Dernière mise à jour :** 04/05/2026 à 09:20:54 UTC
 
-**Dernière mise à jour du markdown :** 04/05/2026 à 06:38:53 UTC
+**Dernière mise à jour du markdown :** 04/05/2026 à 09:20:54 UTC
 
 **Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sérignan | `34299` | 2026-05-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-05-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Coarraze | `64191` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Chèzeneuve | `38102` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Courtemanche | `80220` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-04-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Domancy | `74103` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
