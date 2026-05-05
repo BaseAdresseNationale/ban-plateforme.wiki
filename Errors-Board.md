@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/05/2026 à 19:22:07 UTC
+**Dernière mise à jour :** 05/05/2026 à 21:04:07 UTC
 
-**Dernière mise à jour du markdown :** 05/05/2026 à 19:22:07 UTC
+**Dernière mise à jour du markdown :** 05/05/2026 à 21:04:07 UTC
 
-**Total :** 19 erreurs
+**Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Montauban | `82121` | 2026-05-05 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
