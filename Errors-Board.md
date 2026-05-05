@@ -1,18 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/05/2026 à 05:44:47 UTC
+**Dernière mise à jour :** 05/05/2026 à 07:27:01 UTC
 
-**Dernière mise à jour du markdown :** 05/05/2026 à 05:44:47 UTC
+**Dernière mise à jour du markdown :** 05/05/2026 à 07:27:01 UTC
 
-**Total :** 21 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Les Brouzils | `85038` | 2026-05-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Serres-Sainte-Marie | `64521` | 2026-05-04 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-05-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Casteide-Cami | `64171` | 2026-05-04 | 🔴 Seuil de suppression dépassé |
 | Montagoudin | `33291` | 2026-05-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-05-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
