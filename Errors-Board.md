@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/05/2026 à 11:48:30 UTC
+**Dernière mise à jour :** 06/05/2026 à 14:17:03 UTC
 
-**Dernière mise à jour du markdown :** 06/05/2026 à 11:48:30 UTC
+**Dernière mise à jour du markdown :** 06/05/2026 à 14:17:03 UTC
 
-**Total :** 20 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -18,7 +18,6 @@
 | Gilette | `06066` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-04-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
-| Domancy | `74103` | 2026-04-28 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-04-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-04-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Croutelle | `86088` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
