@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/05/2026 à 16:41:54 UTC
+**Dernière mise à jour :** 06/05/2026 à 18:17:15 UTC
 
-**Dernière mise à jour du markdown :** 06/05/2026 à 16:41:54 UTC
+**Dernière mise à jour du markdown :** 06/05/2026 à 18:17:15 UTC
 
 **Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Castetner | `64179` | 2026-05-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-05-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Amans-des-Cots | `12209` | 2026-05-06 | 🔴 Seuil de suppression dépassé |
 | Montauban | `82121` | 2026-05-05 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-05-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montagoudin | `33291` | 2026-05-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-05-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-04-28 | 🔴 districtID manquant - Consulter rapport de validation |
