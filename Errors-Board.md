@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/05/2026 à 19:04:21 UTC
+**Dernière mise à jour :** 09/05/2026 à 20:46:07 UTC
 
-**Dernière mise à jour du markdown :** 09/05/2026 à 19:04:21 UTC
+**Dernière mise à jour du markdown :** 09/05/2026 à 20:46:07 UTC
 
 **Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-05-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-05-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-05-07 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Amans-des-Cots | `12209` | 2026-05-06 | 🔴 Seuil de suppression dépassé |
 | Montauban | `82121` | 2026-05-05 | 🔴 Seuil de suppression dépassé |
