@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/05/2026 à 12:17:02 UTC
+**Dernière mise à jour :** 11/05/2026 à 14:56:22 UTC
 
-**Dernière mise à jour du markdown :** 11/05/2026 à 12:17:02 UTC
+**Dernière mise à jour du markdown :** 11/05/2026 à 14:56:22 UTC
 
-**Total :** 20 erreurs
+**Total :** 21 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Almont-les-Junies | `12004` | 2026-05-11 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-05-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-05-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
