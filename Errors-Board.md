@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/05/2026 à 19:54:52 UTC
+**Dernière mise à jour :** 12/05/2026 à 21:21:09 UTC
 
-**Dernière mise à jour du markdown :** 12/05/2026 à 19:54:52 UTC
+**Dernière mise à jour du markdown :** 12/05/2026 à 21:21:09 UTC
 
-**Total :** 21 erreurs
+**Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,7 +15,6 @@
 | Almont-les-Junies | `12004` | 2026-05-11 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-05-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Amans-des-Cots | `12209` | 2026-05-11 | 🔴 Seuil de suppression dépassé |
-| Montauban | `82121` | 2026-05-11 | 🔴 Seuil de suppression dépassé |
 | Montagoudin | `33291` | 2026-05-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2026-05-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-05-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
