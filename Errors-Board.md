@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/05/2026 à 18:02:40 UTC
+**Dernière mise à jour :** 13/05/2026 à 20:46:09 UTC
 
-**Dernière mise à jour du markdown :** 13/05/2026 à 18:02:40 UTC
+**Dernière mise à jour du markdown :** 13/05/2026 à 20:46:09 UTC
 
 **Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-05-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Almont-les-Junies | `12004` | 2026-05-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-05-13 | 🔴 districtID manquant - Consulter rapport de validation |
