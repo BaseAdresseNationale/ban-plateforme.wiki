@@ -1,21 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/05/2026 à 10:07:02 UTC
+**Dernière mise à jour :** 18/05/2026 à 14:29:56 UTC
 
-**Dernière mise à jour du markdown :** 18/05/2026 à 10:07:02 UTC
+**Dernière mise à jour du markdown :** 18/05/2026 à 14:29:56 UTC
 
-**Total :** 20 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Les Brouzils | `85038` | 2026-05-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-05-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-05-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Almont-les-Junies | `12004` | 2026-05-13 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-05-13 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Amans-des-Cots | `12209` | 2026-05-13 | 🔴 Seuil de suppression dépassé |
-| Montagoudin | `33291` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gilette | `06066` | 2026-05-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-05-13 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-05-13 | 🔴 districtID manquant - Consulter rapport de validation |
