@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/05/2026 à 12:41:06 UTC
+**Dernière mise à jour :** 21/05/2026 à 15:30:32 UTC
 
-**Dernière mise à jour du markdown :** 21/05/2026 à 12:41:06 UTC
+**Dernière mise à jour du markdown :** 21/05/2026 à 15:30:32 UTC
 
-**Total :** 18 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Neuvic | `19148` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
