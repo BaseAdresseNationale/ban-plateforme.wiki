@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/05/2026 à 09:27:59 UTC
+**Dernière mise à jour :** 22/05/2026 à 12:20:07 UTC
 
-**Dernière mise à jour du markdown :** 22/05/2026 à 09:27:59 UTC
+**Dernière mise à jour du markdown :** 22/05/2026 à 12:20:07 UTC
 
-**Total :** 19 erreurs
+**Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lamentin | `97115` | 2026-05-22 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
