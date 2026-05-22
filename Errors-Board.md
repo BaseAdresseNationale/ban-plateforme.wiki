@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/05/2026 à 12:20:07 UTC
+**Dernière mise à jour :** 22/05/2026 à 15:48:32 UTC
 
-**Dernière mise à jour du markdown :** 22/05/2026 à 12:20:07 UTC
+**Dernière mise à jour du markdown :** 22/05/2026 à 15:48:32 UTC
 
-**Total :** 20 erreurs
+**Total :** 21 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Abymes | `97101` | 2026-05-22 | 🔴 Erreur interne - contacter le support |
+| Croutelle | `86088` | 2026-05-22 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lamentin | `97115` | 2026-05-22 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,7 +23,6 @@
 | Gourdon-Murat | `19087` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-05-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Croutelle | `86088` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
