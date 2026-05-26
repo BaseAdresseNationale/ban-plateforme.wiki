@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/05/2026 à 07:50:14 UTC
+**Dernière mise à jour :** 26/05/2026 à 15:34:17 UTC
 
-**Dernière mise à jour du markdown :** 26/05/2026 à 07:50:14 UTC
+**Dernière mise à jour du markdown :** 26/05/2026 à 15:34:17 UTC
 
-**Total :** 20 erreurs
+**Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -12,11 +12,9 @@
 | Mourenx | `64410` | 2026-05-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Abymes | `97101` | 2026-05-22 | 🔴 Erreur interne - contacter le support |
-| Croutelle | `86088` | 2026-05-22 | 🔴 districtID manquant - Consulter rapport de validation |
 | Neuvic | `19148` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sérignan | `34299` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Amans-des-Cots | `12209` | 2026-05-21 | 🔴 Seuil de suppression dépassé |
 | Gilette | `06066` | 2026-05-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-05-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-05-21 | 🔴 districtID manquant - Consulter rapport de validation |
