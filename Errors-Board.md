@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/05/2026 à 05:16:34 UTC
+**Dernière mise à jour :** 27/05/2026 à 09:53:26 UTC
 
-**Dernière mise à jour du markdown :** 27/05/2026 à 05:16:34 UTC
+**Dernière mise à jour du markdown :** 27/05/2026 à 09:53:26 UTC
 
-**Total :** 18 erreurs
+**Total :** 22 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Carpiquet | `14137` | 2026-05-27 | 🔴 Erreur interne - contactez le support |
+| Pierrefiche | `48112` | 2026-05-27 | 🔴 Erreur interne - contactez le support |
+| Paroy | `25445` | 2026-05-27 | 🔴 Erreur interne - contactez le support |
+| La Baule-Escoublac | `44055` | 2026-05-27 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-05-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
