@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/05/2026 à 18:03:20 UTC
+**Dernière mise à jour :** 31/05/2026 à 20:10:10 UTC
 
-**Dernière mise à jour du markdown :** 31/05/2026 à 18:03:20 UTC
+**Dernière mise à jour du markdown :** 31/05/2026 à 20:10:10 UTC
 
 **Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-05-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-05-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-05-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-05-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-05-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-05-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-05-27 | 🔴 districtID manquant - Consulter rapport de validation |
