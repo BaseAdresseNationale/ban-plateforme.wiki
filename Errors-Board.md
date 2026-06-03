@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/06/2026 à 04:17:35 UTC
+**Dernière mise à jour :** 03/06/2026 à 09:26:36 UTC
 
-**Dernière mise à jour du markdown :** 03/06/2026 à 04:17:35 UTC
+**Dernière mise à jour du markdown :** 03/06/2026 à 09:26:36 UTC
 
-**Total :** 19 erreurs
+**Total :** 21 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lampaul-Plouarzel | `29098` | 2026-06-03 | 🔴 Erreur interne - contacter le support |
+| Saint-Jacques-de-la-Lande | `35281` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-06-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
