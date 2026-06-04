@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/06/2026 à 08:49:44 UTC
+**Dernière mise à jour :** 04/06/2026 à 11:54:56 UTC
 
-**Dernière mise à jour du markdown :** 04/06/2026 à 08:49:44 UTC
+**Dernière mise à jour du markdown :** 04/06/2026 à 11:54:56 UTC
 
 **Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cuxac-d'Aude | `11116` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Lampaul-Plouarzel | `29098` | 2026-06-03 | 🔴 Erreur interne - contacter le support |
 | Bourg-en-Bresse | `01053` | 2026-06-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sérignan | `34299` | 2026-06-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
