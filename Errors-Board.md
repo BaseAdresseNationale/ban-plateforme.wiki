@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/06/2026 à 11:54:56 UTC
+**Dernière mise à jour :** 04/06/2026 à 15:18:17 UTC
 
-**Dernière mise à jour du markdown :** 04/06/2026 à 11:54:56 UTC
+**Dernière mise à jour du markdown :** 04/06/2026 à 15:18:17 UTC
 
-**Total :** 20 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Cuxac-d'Aude | `11116` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
