@@ -1,19 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/06/2026 à 05:18:04 UTC
+**Dernière mise à jour :** 05/06/2026 à 09:53:23 UTC
 
-**Dernière mise à jour du markdown :** 05/06/2026 à 05:18:04 UTC
+**Dernière mise à jour du markdown :** 05/06/2026 à 09:53:23 UTC
 
-**Total :** 18 erreurs
+**Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Neuvic | `19148` | 2026-06-05 | 🔴 Seuil de suppression dépassé |
+| Le Soler | `66195` | 2026-06-05 | 🔴 Erreur interne - contacter le support |
 | Mourenx | `64410` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourg-en-Bresse | `01053` | 2026-06-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Neuvic | `19148` | 2026-06-01 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-06-01 | 🔴 districtID manquant - Consulter rapport de validation |
 | Gilette | `06066` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-06-01 | 🔴 mainTopoID manquant - Consulter rapport de validation |
