@@ -1,27 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/06/2026 à 12:38:40 UTC
+**Dernière mise à jour :** 05/06/2026 à 15:55:01 UTC
 
-**Dernière mise à jour du markdown :** 05/06/2026 à 12:38:40 UTC
+**Dernière mise à jour du markdown :** 05/06/2026 à 15:55:01 UTC
 
-**Total :** 19 erreurs
+**Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Neuvic | `19148` | 2026-06-05 | 🔴 Seuil de suppression dépassé |
-| Le Soler | `66195` | 2026-06-05 | 🔴 Erreur interne - contacter le support |
-| Mourenx | `64410` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-06-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bourg-en-Bresse | `01053` | 2026-06-02 | 🔴 districtID manquant - Consulter rapport de validation |
-| Avrillé | `49015` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Coarraze | `64191` | 2026-06-01 | 🔴 districtID manquant - Consulter rapport de validation |
-| Gilette | `06066` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pruillé-le-Chétif | `72247` | 2026-06-01 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Gourdon-Murat | `19087` | 2026-06-01 | 🔴 districtID manquant - Consulter rapport de validation |
-| Goincourt | `60277` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-06-01 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-06-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bourg-en-Bresse | `01053` | 2026-06-05 | 🔴 districtID manquant - Consulter rapport de validation |
+| Avrillé | `49015` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coarraze | `64191` | 2026-06-05 | 🔴 districtID manquant - Consulter rapport de validation |
+| Gilette | `06066` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Pruillé-le-Chétif | `72247` | 2026-06-05 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Gourdon-Murat | `19087` | 2026-06-05 | 🔴 districtID manquant - Consulter rapport de validation |
+| Goincourt | `60277` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-06-05 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Châteauvieux | `05037` | 2026-06-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
