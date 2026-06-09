@@ -1,16 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/06/2026 à 09:46:47 UTC
+**Dernière mise à jour :** 09/06/2026 à 12:38:31 UTC
 
-**Dernière mise à jour du markdown :** 09/06/2026 à 09:46:47 UTC
+**Dernière mise à jour du markdown :** 09/06/2026 à 12:38:31 UTC
 
-**Total :** 23 erreurs
+**Total :** 21 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Courtomer | `61133` | 2026-06-09 | 🔴 Erreur interne - contacter le support |
-| Asnières-sur-Nouère | `16019` | 2026-06-09 | 🔴 Seuil de suppression dépassé |
-| Longwy | `54323` | 2026-06-09 | 🔴 Erreur interne - contacter le support |
 | Saint-Paul | `97415` | 2026-06-09 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-06-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
