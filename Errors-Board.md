@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/06/2026 à 00:15:37 UTC
+**Dernière mise à jour :** 10/06/2026 à 05:19:39 UTC
 
-**Dernière mise à jour du markdown :** 10/06/2026 à 00:15:37 UTC
+**Dernière mise à jour du markdown :** 10/06/2026 à 05:19:39 UTC
 
-**Total :** 19 erreurs
+**Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sète | `34301` | 2026-06-10 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-06-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-06-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
