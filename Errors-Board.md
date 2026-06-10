@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/06/2026 à 17:57:35 UTC
+**Dernière mise à jour :** 10/06/2026 à 20:41:03 UTC
 
-**Dernière mise à jour du markdown :** 10/06/2026 à 17:57:35 UTC
+**Dernière mise à jour du markdown :** 10/06/2026 à 20:41:03 UTC
 
 **Total :** 20 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-06-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-06-10 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-06-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Élie | `97358` | 2026-06-09 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-06-09 | 🔴 Seuil de suppression dépassé |
