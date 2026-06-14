@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/06/2026 à 16:22:45 UTC
+**Dernière mise à jour :** 14/06/2026 à 18:13:59 UTC
 
-**Dernière mise à jour du markdown :** 14/06/2026 à 16:22:45 UTC
+**Dernière mise à jour du markdown :** 14/06/2026 à 18:13:59 UTC
 
 **Total :** 19 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Mourenx | `64410` | 2026-06-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-06-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-06-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Parçay-Meslay | `37179` | 2026-06-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-06-11 | 🔴 Seuil de suppression dépassé |
