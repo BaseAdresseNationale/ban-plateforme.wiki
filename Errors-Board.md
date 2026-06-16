@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/06/2026 à 04:20:38 UTC
+**Dernière mise à jour :** 16/06/2026 à 10:08:32 UTC
 
-**Dernière mise à jour du markdown :** 16/06/2026 à 04:20:38 UTC
+**Dernière mise à jour du markdown :** 16/06/2026 à 10:08:32 UTC
 
-**Total :** 19 erreurs
+**Total :** 18 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -16,7 +16,6 @@
 | Saint-Élie | `97358` | 2026-06-11 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-06-11 | 🔴 Seuil de suppression dépassé |
-| Gilette | `06066` | 2026-06-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-06-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-06-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-06-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
