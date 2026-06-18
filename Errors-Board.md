@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/06/2026 à 16:34:00 UTC
+**Dernière mise à jour :** 18/06/2026 à 19:29:31 UTC
 
-**Dernière mise à jour du markdown :** 18/06/2026 à 16:34:00 UTC
+**Dernière mise à jour du markdown :** 18/06/2026 à 19:29:31 UTC
 
-**Total :** 109 erreurs
+**Total :** 108 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -31,7 +31,6 @@
 | Fouras | `17168` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Plagne | `31422` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Ganges | `34111` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Brech | `56023` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Pleugriffet | `56160` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Landujan | `35143` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Remiremont | `88383` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
