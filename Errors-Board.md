@@ -1,14 +1,40 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/06/2026 à 12:53:30 UTC
+**Dernière mise à jour :** 18/06/2026 à 16:34:00 UTC
 
-**Dernière mise à jour du markdown :** 18/06/2026 à 12:53:30 UTC
+**Dernière mise à jour du markdown :** 18/06/2026 à 16:34:00 UTC
 
-**Total :** 101 erreurs
+**Total :** 109 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Oyonnax | `01283` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Parçay-Meslay | `37179` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coarraze | `64191` | 2026-06-18 | 🔴 districtID manquant - Consulter rapport de validation |
+| Sète | `34301` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
+| Saint-Élie | `97358` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
+| Avrillé | `49015` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Neuvic | `19148` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
+| Pruillé-le-Chétif | `72247` | 2026-06-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Gourdon-Murat | `19087` | 2026-06-18 | 🔴 districtID manquant - Consulter rapport de validation |
+| Goincourt | `60277` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-06-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Châteauvieux | `05037` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sartrouville | `78586` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Saint-Germain-les-Vergnes | `19207` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Branscourt | `51081` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Petreto-Bicchisano | `2A211` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Grans | `13044` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Garges-lès-Gonesse | `95268` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Brézins | `38058` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Fouras | `17168` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Plagne | `31422` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Ganges | `34111` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Brech | `56023` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Pleugriffet | `56160` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Landujan | `35143` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
+| Remiremont | `88383` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Vaiges | `53267` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Saint-Augustin | `17311` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Saint-Christoly-Médoc | `33383` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
@@ -19,7 +45,6 @@
 | Marsilly | `17222` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Bulgnéville | `88079` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | La Haye-de-Routot | `27319` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Morteau | `25411` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Libourne | `33243` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | La Tour-du-Crieu | `09312` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Pont-à-Mousson | `54431` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
@@ -80,30 +105,13 @@
 | Montivilliers | `76447` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
-| Saint-Saturnin-lès-Apt | `84118` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Gex | `01173` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Clohars-Carnoët | `29031` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Saint-Quentin-Fallavier | `38449` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Baziège | `31048` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Chailly-en-Brie | `77070` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Callian | `83029` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Douchy-Montcorbon | `45129` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Crest | `26108` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Saint-Marcel | `56228` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Fréhel | `22179` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Parçay-Meslay | `37179` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Coarraze | `64191` | 2026-06-18 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sète | `34301` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
-| Saint-Élie | `97358` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
-| Avrillé | `49015` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Neuvic | `19148` | 2026-06-18 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-06-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Gourdon-Murat | `19087` | 2026-06-18 | 🔴 districtID manquant - Consulter rapport de validation |
-| Goincourt | `60277` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-06-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
