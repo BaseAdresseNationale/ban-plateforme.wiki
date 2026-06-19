@@ -1,13 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/06/2026 à 11:24:23 UTC
+**Dernière mise à jour :** 19/06/2026 à 15:21:03 UTC
 
-**Dernière mise à jour du markdown :** 19/06/2026 à 11:24:23 UTC
+**Dernière mise à jour du markdown :** 19/06/2026 à 15:21:03 UTC
 
 **Total :** 71 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontaine-la-Mallet | `76270` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Cerlangue | `76169` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
@@ -15,21 +25,16 @@
 | Heuqueville | `76361` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Hermeville | `76357` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Fontenay | `76275` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Fongueusemare | `76268` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Gommerville | `76303` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Vigor-d'Ymonville | `76657` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Gilles-de-la-Neuville | `76586` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Sainneville | `76551` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Sandouville | `76660` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Vincent-Cramesnil | `76658` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
@@ -39,22 +44,18 @@
 | Rolleville | `76534` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Jouin-Bruneval | `76595` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Beaurepaire | `76064` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Épretot | `76239` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Cuverville | `76206` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Criquetot-l'Esneval | `76196` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Angerville-l'Orcher | `76014` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Notre-Dame-du-Bec | `76477` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Oudalle | `76489` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Octeville-sur-Mer | `76481` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
@@ -62,7 +63,6 @@
 | Sainte-Marie-au-Bosc | `76609` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-06-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sète | `34301` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
