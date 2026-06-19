@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/06/2026 à 15:21:03 UTC
+**Dernière mise à jour :** 19/06/2026 à 17:59:52 UTC
 
-**Dernière mise à jour du markdown :** 19/06/2026 à 15:21:03 UTC
+**Dernière mise à jour du markdown :** 19/06/2026 à 17:59:52 UTC
 
-**Total :** 71 erreurs
+**Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Villepinte | `93078` | 2026-06-19 | 🔴 Erreur interne - contacter le support |
 | Fontaine-la-Mallet | `76270` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
@@ -18,8 +21,6 @@
 | Le Havre | `76351` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Cerlangue | `76169` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Gonneville-la-Mallet | `76307` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Heuqueville | `76361` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
