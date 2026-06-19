@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/06/2026 à 00:27:33 UTC
+**Dernière mise à jour :** 19/06/2026 à 06:21:27 UTC
 
-**Dernière mise à jour du markdown :** 19/06/2026 à 00:27:33 UTC
+**Dernière mise à jour du markdown :** 19/06/2026 à 06:21:27 UTC
 
-**Total :** 108 erreurs
+**Total :** 107 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -22,7 +22,6 @@
 | Corancy | `58082` | 2026-06-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-06-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sartrouville | `78586` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
-| Saint-Germain-les-Vergnes | `19207` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Branscourt | `51081` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Petreto-Bicchisano | `2A211` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
 | Grans | `13044` | 2026-06-18 | 🔴 Erreur interne - contactez le support |
