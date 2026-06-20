@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/06/2026 à 16:19:52 UTC
+**Dernière mise à jour :** 20/06/2026 à 18:12:31 UTC
 
-**Dernière mise à jour du markdown :** 20/06/2026 à 16:19:52 UTC
+**Dernière mise à jour du markdown :** 20/06/2026 à 18:12:31 UTC
 
 **Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Avrillé | `49015` | 2026-06-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-la-Mallet | `76270` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
@@ -68,7 +69,6 @@
 | Coarraze | `64191` | 2026-06-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sète | `34301` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Élie | `97358` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Avrillé | `49015` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-06-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Gourdon-Murat | `19087` | 2026-06-19 | 🔴 districtID manquant - Consulter rapport de validation |
