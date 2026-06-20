@@ -1,25 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/06/2026 à 11:56:15 UTC
+**Dernière mise à jour :** 20/06/2026 à 14:12:57 UTC
 
-**Dernière mise à jour du markdown :** 20/06/2026 à 11:56:15 UTC
+**Dernière mise à jour du markdown :** 20/06/2026 à 14:12:57 UTC
 
-**Total :** 71 erreurs
+**Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontaine-la-Mallet | `76270` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
+| Stains | `93072` | 2026-06-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fontaine-la-Mallet | `76270` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | La Cerlangue | `76169` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Gonneville-la-Mallet | `76307` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Heuqueville | `76361` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
