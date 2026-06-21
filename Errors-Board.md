@@ -1,24 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/06/2026 à 10:30:13 UTC
+**Dernière mise à jour :** 21/06/2026 à 13:06:59 UTC
 
-**Dernière mise à jour du markdown :** 21/06/2026 à 10:30:13 UTC
+**Dernière mise à jour du markdown :** 21/06/2026 à 13:06:59 UTC
 
 **Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontaine-la-Mallet | `76270` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-06-21 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fontaine-la-Mallet | `76270` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-06-20 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-06-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
