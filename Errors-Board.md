@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/06/2026 à 05:02:00 UTC
+**Dernière mise à jour :** 23/06/2026 à 09:41:27 UTC
 
-**Dernière mise à jour du markdown :** 23/06/2026 à 05:02:00 UTC
+**Dernière mise à jour du markdown :** 23/06/2026 à 09:41:27 UTC
 
 **Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-06-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-06-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontaine-la-Mallet | `76270` | 2026-06-22 | 🔴 Seuil de suppression dépassé |
@@ -65,7 +66,6 @@
 | Sainte-Marie-au-Bosc | `76609` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-06-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-06-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Sète | `34301` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Élie | `97358` | 2026-06-19 | 🔴 Seuil de suppression dépassé |
