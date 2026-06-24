@@ -1,27 +1,35 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/06/2026 à 11:45:17 UTC
+**Dernière mise à jour :** 24/06/2026 à 14:33:42 UTC
 
-**Dernière mise à jour du markdown :** 24/06/2026 à 11:45:17 UTC
+**Dernière mise à jour du markdown :** 24/06/2026 à 14:33:42 UTC
 
-**Total :** 73 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Albi | `81004` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Saint-André | `97409` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Saint-Paul | `97415` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Blois | `41018` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fontaine-la-Mallet | `76270` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Pierrefiques | `76501` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Nantes | `44109` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Nazaire | `44184` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Havre | `76351` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Cerlangue | `76169` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
