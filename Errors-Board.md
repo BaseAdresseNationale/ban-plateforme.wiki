@@ -1,19 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/06/2026 à 14:33:42 UTC
+**Dernière mise à jour :** 24/06/2026 à 17:05:33 UTC
 
-**Dernière mise à jour du markdown :** 24/06/2026 à 14:33:42 UTC
+**Dernière mise à jour du markdown :** 24/06/2026 à 17:05:33 UTC
 
-**Total :** 81 erreurs
+**Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Laval | `53130` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Angers | `49007` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Anglet | `64024` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
+| Nantes | `44109` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Albi | `81004` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-André | `97409` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Paul | `97415` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Blois | `41018` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fontaine-la-Mallet | `76270` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
@@ -24,11 +30,8 @@
 | Cauville-sur-Mer | `76167` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Nantes | `44109` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Rezé | `44143` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Nazaire | `44184` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
