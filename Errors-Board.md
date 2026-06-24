@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/06/2026 à 17:05:33 UTC
+**Dernière mise à jour :** 24/06/2026 à 19:47:46 UTC
 
-**Dernière mise à jour du markdown :** 24/06/2026 à 17:05:33 UTC
+**Dernière mise à jour du markdown :** 24/06/2026 à 19:47:46 UTC
 
-**Total :** 84 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Sables-d'Olonne | `85194` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| La Roche-sur-Yon | `85191` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Cholet | `49099` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Pornic | `44131` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
+| Nouméa | `98818` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laval | `53130` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
