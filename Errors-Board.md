@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/06/2026 à 21:43:53 UTC
+**Dernière mise à jour :** 25/06/2026 à 23:19:09 UTC
 
-**Dernière mise à jour du markdown :** 25/06/2026 à 21:43:53 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 23:19:09 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
