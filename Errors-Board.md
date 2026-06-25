@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/06/2026 à 23:04:22 UTC
+**Dernière mise à jour :** 25/06/2026 à 03:41:48 UTC
 
-**Dernière mise à jour du markdown :** 24/06/2026 à 23:04:22 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 03:41:48 UTC
 
-**Total :** 89 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
 | Les Sables-d'Olonne | `85194` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | La Roche-sur-Yon | `85191` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Cholet | `49099` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
@@ -19,7 +20,6 @@
 | Angers | `49007` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Anglet | `64024` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Nantes | `44109` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Albi | `81004` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-André | `97409` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
@@ -35,7 +35,6 @@
 | Cauville-sur-Mer | `76167` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Rezé | `44143` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Nazaire | `44184` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
