@@ -1,17 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/06/2026 à 07:43:42 UTC
+**Dernière mise à jour :** 25/06/2026 à 10:43:15 UTC
 
-**Dernière mise à jour du markdown :** 25/06/2026 à 07:43:42 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 10:43:15 UTC
 
-**Total :** 87 erreurs
+**Total :** 86 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Galmier | `42222` | 2026-06-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
+| Saint-Galmier | `42222` | 2026-06-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | La Roche-sur-Yon | `85191` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Cholet | `49099` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Pornic | `44131` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Nouméa | `98818` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
