@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/06/2026 à 16:25:55 UTC
+**Dernière mise à jour :** 25/06/2026 à 19:05:01 UTC
 
-**Dernière mise à jour du markdown :** 25/06/2026 à 16:25:55 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 19:05:01 UTC
 
-**Total :** 81 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
@@ -20,14 +22,9 @@
 | Cauville-sur-Mer | `76167` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Pornic | `44131` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Nouméa | `98818` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laval | `53130` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Angers | `49007` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
-| Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Nazaire | `44184` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
