@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/06/2026 à 03:41:48 UTC
+**Dernière mise à jour :** 25/06/2026 à 07:43:42 UTC
 
-**Dernière mise à jour du markdown :** 25/06/2026 à 03:41:48 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 07:43:42 UTC
 
-**Total :** 88 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Galmier | `42222` | 2026-06-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-06-25 | 🔴 Erreur interne - contactez le support |
-| Les Sables-d'Olonne | `85194` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | La Roche-sur-Yon | `85191` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Cholet | `49099` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Pornic | `44131` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
@@ -22,7 +22,6 @@
 | Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Albi | `81004` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Saint-André | `97409` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Paul | `97415` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Blois | `41018` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Fontaine-la-Mallet | `76270` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
