@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/06/2026 à 13:19:57 UTC
+**Dernière mise à jour :** 25/06/2026 à 16:25:55 UTC
 
-**Dernière mise à jour du markdown :** 25/06/2026 à 13:19:57 UTC
+**Dernière mise à jour du markdown :** 25/06/2026 à 16:25:55 UTC
 
-**Total :** 84 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,17 +20,14 @@
 | Cauville-sur-Mer | `76167` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| La Roche-sur-Yon | `85191` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Pornic | `44131` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Nouméa | `98818` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laval | `53130` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Angers | `49007` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Anglet | `64024` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Sainte-Sigolène | `43224` | 2026-06-24 | 🔴 Seuil de suppression dépassé |
 | Sainte-Anne | `97128` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
-| Saint-Paul | `97415` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Nazaire | `44184` | 2026-06-24 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
