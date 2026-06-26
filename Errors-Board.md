@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/06/2026 à 03:52:23 UTC
+**Dernière mise à jour :** 26/06/2026 à 07:55:00 UTC
 
-**Dernière mise à jour du markdown :** 26/06/2026 à 03:52:23 UTC
+**Dernière mise à jour du markdown :** 26/06/2026 à 07:55:00 UTC
 
-**Total :** 81 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,7 +15,6 @@
 | Mourenx | `64410` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-06-25 | 🔴 Seuil de suppression dépassé |
