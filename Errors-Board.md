@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/06/2026 à 09:36:41 UTC
+**Dernière mise à jour :** 26/06/2026 à 09:49:05 UTC
 
-**Dernière mise à jour du markdown :** 26/06/2026 à 09:36:41 UTC
+**Dernière mise à jour du markdown :** 26/06/2026 à 09:49:05 UTC
 
-**Total :** 80 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
@@ -76,13 +79,6 @@
 | Châteauvieux | `05037` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-06-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-06-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Saint-Paul | `97415` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Orvault | `44114` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Sainte-Luce-sur-Loire | `44172` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Couëron | `44047` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
