@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/06/2026 à 13:12:31 UTC
+**Dernière mise à jour :** 26/06/2026 à 16:18:12 UTC
 
-**Dernière mise à jour du markdown :** 26/06/2026 à 13:12:31 UTC
+**Dernière mise à jour du markdown :** 26/06/2026 à 16:18:12 UTC
 
-**Total :** 76 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
+| Le Poinçonnet | `36159` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
@@ -18,7 +20,6 @@
 | Saint-Aubin-Routot | `76563` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-06-26 | 🔴 districtID manquant - Consulter rapport de validation |
