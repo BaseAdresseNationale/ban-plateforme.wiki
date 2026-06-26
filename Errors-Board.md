@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/06/2026 à 09:49:05 UTC
+**Dernière mise à jour :** 26/06/2026 à 09:53:53 UTC
 
-**Dernière mise à jour du markdown :** 26/06/2026 à 09:49:05 UTC
+**Dernière mise à jour du markdown :** 26/06/2026 à 09:53:53 UTC
 
-**Total :** 76 erreurs
+**Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -21,7 +21,6 @@
 | Cauville-sur-Mer | `76167` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-26 | 🔴 districtID manquant - Consulter rapport de validation |
-| Eu | `76255` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
 | Sainte-Sigolène | `43224` | 2026-06-26 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Nompatelize | `88328` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
