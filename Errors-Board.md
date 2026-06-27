@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/06/2026 à 00:09:09 UTC
+**Dernière mise à jour :** 27/06/2026 à 04:54:02 UTC
 
-**Dernière mise à jour du markdown :** 27/06/2026 à 00:09:09 UTC
+**Dernière mise à jour du markdown :** 27/06/2026 à 04:54:02 UTC
 
-**Total :** 78 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-27 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Poinçonnet | `36159` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
@@ -19,7 +22,6 @@
 | Saint-Aubin-Routot | `76563` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-06-27 | 🔴 Erreur interne - contactez le support |
 | Sainte-Sigolène | `43224` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -77,10 +79,6 @@
 | Châteauvieux | `05037` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-06-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-06-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Héric | `44073` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Lucq-de-Béarn | `64359` | 2026-06-26 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
