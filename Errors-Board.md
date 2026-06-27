@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/06/2026 à 16:05:30 UTC
+**Dernière mise à jour :** 27/06/2026 à 18:04:43 UTC
 
-**Dernière mise à jour du markdown :** 27/06/2026 à 16:05:30 UTC
+**Dernière mise à jour du markdown :** 27/06/2026 à 18:04:43 UTC
 
 **Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
@@ -19,8 +21,6 @@
 | Pierrefiques | `76501` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-06-27 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Poinçonnet | `36159` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Sainte-Sigolène | `43224` | 2026-06-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-27 | 🔴 districtID manquant - Consulter rapport de validation |
