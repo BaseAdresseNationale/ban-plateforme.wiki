@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/06/2026 à 00:03:49 UTC
+**Dernière mise à jour :** 28/06/2026 à 05:17:30 UTC
 
-**Dernière mise à jour du markdown :** 28/06/2026 à 00:03:49 UTC
+**Dernière mise à jour du markdown :** 28/06/2026 à 05:17:30 UTC
 
 **Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-06-28 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
@@ -20,7 +21,6 @@
 | Saint-Aubin-Routot | `76563` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-06-28 | 🔴 Erreur interne - contactez le support |
 | Le Poinçonnet | `36159` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Sigolène | `43224` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
