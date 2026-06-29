@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/06/2026 à 04:04:28 UTC
+**Dernière mise à jour :** 29/06/2026 à 09:26:14 UTC
 
-**Dernière mise à jour du markdown :** 29/06/2026 à 04:04:28 UTC
+**Dernière mise à jour du markdown :** 29/06/2026 à 09:26:14 UTC
 
-**Total :** 76 erreurs
+**Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -37,7 +37,6 @@
 | Saint-Martin-du-Manoir | `76616` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Turretot | `76716` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
-| Saint-Laurent-de-Brèvedent | `76596` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Jouin-Bruneval | `76595` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
