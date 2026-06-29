@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/06/2026 à 14:04:42 UTC
+**Dernière mise à jour :** 29/06/2026 à 17:37:34 UTC
 
-**Dernière mise à jour du markdown :** 29/06/2026 à 14:04:42 UTC
+**Dernière mise à jour du markdown :** 29/06/2026 à 17:37:34 UTC
 
 **Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Breuschwickersheim | `67065` | 2026-06-29 | 🔴 Erreur interne - contactez le support |
 | Fontaine-la-Mallet | `76270` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
@@ -76,8 +78,6 @@
 | Châteauvieux | `05037` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-06-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-06-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
