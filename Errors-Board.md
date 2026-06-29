@@ -1,17 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/06/2026 à 09:26:14 UTC
+**Dernière mise à jour :** 29/06/2026 à 14:04:42 UTC
 
-**Dernière mise à jour du markdown :** 29/06/2026 à 09:26:14 UTC
+**Dernière mise à jour du markdown :** 29/06/2026 à 14:04:42 UTC
 
 **Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Breuschwickersheim | `67065` | 2026-06-29 | 🔴 Erreur interne - contactez le support |
+| Fontaine-la-Mallet | `76270` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-06-29 | 🔴 Erreur interne - contactez le support |
 | Le Poinçonnet | `36159` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-06-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sainte-Sigolène | `43224` | 2026-06-29 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-06-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -68,16 +78,6 @@
 | Corancy | `58082` | 2026-06-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fontaine-la-Mallet | `76270` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-06-28 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
