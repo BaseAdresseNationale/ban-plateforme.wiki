@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/06/2026 à 05:04:22 UTC
+**Dernière mise à jour :** 30/06/2026 à 09:38:20 UTC
 
-**Dernière mise à jour du markdown :** 30/06/2026 à 05:04:22 UTC
+**Dernière mise à jour du markdown :** 30/06/2026 à 09:38:20 UTC
 
-**Total :** 74 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-André | `97409` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
+| Firmi | `12100` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
+| Le Poinçonnet | `36159` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
+| Parçay-Meslay | `37179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,11 +25,9 @@
 | Saint-Aubin-Routot | `76563` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
-| Le Poinçonnet | `36159` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-06-30 | 🔴 districtID manquant - Consulter rapport de validation |
-| Parçay-Meslay | `37179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Cerlangue | `76169` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Gonneville-la-Mallet | `76307` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Heuqueville | `76361` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
