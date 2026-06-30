@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/06/2026 à 09:38:20 UTC
+**Dernière mise à jour :** 30/06/2026 à 12:09:28 UTC
 
-**Dernière mise à jour du markdown :** 30/06/2026 à 09:38:20 UTC
+**Dernière mise à jour du markdown :** 30/06/2026 à 12:09:28 UTC
 
-**Total :** 76 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Hendaye | `64260` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Saint-André | `97409` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Firmi | `12100` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Le Poinçonnet | `36159` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
