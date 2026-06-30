@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/06/2026 à 15:28:58 UTC
+**Dernière mise à jour :** 30/06/2026 à 17:55:45 UTC
 
-**Dernière mise à jour du markdown :** 30/06/2026 à 15:28:58 UTC
+**Dernière mise à jour du markdown :** 30/06/2026 à 17:55:45 UTC
 
-**Total :** 75 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Dinard | `35093` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Lanquais | `24228` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Fontaine-la-Mallet | `76270` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
@@ -22,10 +26,8 @@
 | Le Poinçonnet | `36159` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Firmi | `12100` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-06-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Gonneville-la-Mallet | `76307` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
 | La Cerlangue | `76169` | 2026-06-30 | 🔴 Seuil de suppression dépassé |
