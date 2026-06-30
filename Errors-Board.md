@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/06/2026 à 17:55:45 UTC
+**Dernière mise à jour :** 30/06/2026 à 20:02:03 UTC
 
-**Dernière mise à jour du markdown :** 30/06/2026 à 17:55:45 UTC
+**Dernière mise à jour du markdown :** 30/06/2026 à 20:02:03 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sigournais | `85282` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Dinard | `35093` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-06-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
