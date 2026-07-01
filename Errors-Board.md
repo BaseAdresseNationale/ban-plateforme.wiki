@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/07/2026 à 15:42:34 UTC
+**Dernière mise à jour :** 01/07/2026 à 17:57:34 UTC
 
-**Dernière mise à jour du markdown :** 01/07/2026 à 15:42:34 UTC
+**Dernière mise à jour du markdown :** 01/07/2026 à 17:57:34 UTC
 
 **Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Anglet | `64024` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Fontaine-la-Mallet | `76270` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
@@ -24,8 +26,6 @@
 | Bordeaux | `33063` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marclopt | `42135` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Firmi | `12100` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
