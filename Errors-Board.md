@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/07/2026 à 09:49:43 UTC
+**Dernière mise à jour :** 01/07/2026 à 12:33:50 UTC
 
-**Dernière mise à jour du markdown :** 01/07/2026 à 09:49:43 UTC
+**Dernière mise à jour du markdown :** 01/07/2026 à 12:33:50 UTC
 
-**Total :** 80 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Geoire-en-Valdaine | `38386` | 2026-07-01 | 🔴 districtID manquant - Consulter rapport de validation |
-| Le Poinçonnet | `36159` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Chandon | `42048` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
@@ -28,7 +28,6 @@
 | Cauville-sur-Mer | `76167` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Firmi | `12100` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-07-01 | 🔴 districtID manquant - Consulter rapport de validation |
