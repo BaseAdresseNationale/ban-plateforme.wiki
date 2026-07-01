@@ -1,17 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/07/2026 à 00:05:18 UTC
+**Dernière mise à jour :** 01/07/2026 à 05:21:38 UTC
 
-**Dernière mise à jour du markdown :** 01/07/2026 à 00:05:18 UTC
+**Dernière mise à jour du markdown :** 01/07/2026 à 05:21:38 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marclopt | `42135` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-07-01 | 🔴 Erreur interne - contactez le support |
 | Fontaine-la-Mallet | `76270` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-01 | 🔴 Seuil de suppression dépassé |
@@ -79,7 +81,6 @@
 | Goincourt | `60277` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-07-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-01 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Sigournais | `85282` | 2026-06-30 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
