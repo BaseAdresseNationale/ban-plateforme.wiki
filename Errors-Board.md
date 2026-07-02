@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/07/2026 à 18:25:22 UTC
+**Dernière mise à jour :** 02/07/2026 à 20:18:56 UTC
 
-**Dernière mise à jour du markdown :** 02/07/2026 à 18:25:22 UTC
+**Dernière mise à jour du markdown :** 02/07/2026 à 20:18:56 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Couffé | `44048` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-02 | 🔴 districtID manquant - Consulter rapport de validation |
