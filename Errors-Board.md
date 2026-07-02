@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/07/2026 à 14:03:23 UTC
+**Dernière mise à jour :** 02/07/2026 à 16:49:36 UTC
 
-**Dernière mise à jour du markdown :** 02/07/2026 à 14:03:23 UTC
+**Dernière mise à jour du markdown :** 02/07/2026 à 16:49:36 UTC
 
-**Total :** 78 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -20,7 +20,6 @@
 | Étretat | `76254` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
-| Robion | `84099` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Plouguin | `29196` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulouse | `31555` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
