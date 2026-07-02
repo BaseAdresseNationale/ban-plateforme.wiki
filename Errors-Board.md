@@ -1,14 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/07/2026 à 08:17:15 UTC
+**Dernière mise à jour :** 02/07/2026 à 11:34:19 UTC
 
-**Dernière mise à jour du markdown :** 02/07/2026 à 08:17:15 UTC
+**Dernière mise à jour du markdown :** 02/07/2026 à 11:34:19 UTC
 
-**Total :** 76 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Dijon | `21231` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
+| Robion | `84099` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
+| Plouguin | `29196` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
+| Fenouillet | `31182` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Toulouse | `31555` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Saint-Pierre | `97416` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
