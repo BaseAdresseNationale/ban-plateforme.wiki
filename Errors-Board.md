@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/07/2026 à 16:49:36 UTC
+**Dernière mise à jour :** 02/07/2026 à 18:25:22 UTC
 
-**Dernière mise à jour du markdown :** 02/07/2026 à 16:49:36 UTC
+**Dernière mise à jour du markdown :** 02/07/2026 à 18:25:22 UTC
 
 **Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pierrefiques | `76501` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
@@ -24,8 +26,6 @@
 | Fenouillet | `31182` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Toulouse | `31555` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
