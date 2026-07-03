@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/07/2026 à 00:06:38 UTC
+**Dernière mise à jour :** 03/07/2026 à 04:42:02 UTC
 
-**Dernière mise à jour du markdown :** 03/07/2026 à 00:06:38 UTC
+**Dernière mise à jour du markdown :** 03/07/2026 à 04:42:02 UTC
 
 **Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Carquefou | `44026` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Croutelle | `86088` | 2026-07-03 | 🔴 districtID manquant - Consulter rapport de validation |
+| Le Havre | `76351` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
@@ -20,7 +26,6 @@
 | Gainneville | `76296` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Brive-la-Gaillarde | `19031` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-07-03 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -75,11 +80,6 @@
 | Gourdon-Murat | `19087` | 2026-07-03 | 🔴 districtID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Couffé | `44048` | 2026-07-02 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Croutelle | `86088` | 2026-07-02 | 🔴 districtID manquant - Consulter rapport de validation |
-| Le Havre | `76351` | 2026-07-02 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
