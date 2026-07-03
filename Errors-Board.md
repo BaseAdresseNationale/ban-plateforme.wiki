@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/07/2026 à 16:24:56 UTC
+**Dernière mise à jour :** 03/07/2026 à 18:12:53 UTC
 
-**Dernière mise à jour du markdown :** 03/07/2026 à 16:24:56 UTC
+**Dernière mise à jour du markdown :** 03/07/2026 à 18:12:53 UTC
 
 **Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontenay-sous-Bois | `94033` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
@@ -20,8 +22,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Carquefou | `44026` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-03 | 🔴 districtID manquant - Consulter rapport de validation |
 | Épouville | `76238` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
