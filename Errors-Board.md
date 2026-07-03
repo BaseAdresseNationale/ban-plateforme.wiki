@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/07/2026 à 14:07:43 UTC
+**Dernière mise à jour :** 03/07/2026 à 16:24:56 UTC
 
-**Dernière mise à jour du markdown :** 03/07/2026 à 14:07:43 UTC
+**Dernière mise à jour du markdown :** 03/07/2026 à 16:24:56 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontenay-sous-Bois | `94033` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
