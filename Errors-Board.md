@@ -1,29 +1,28 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/07/2026 à 11:32:59 UTC
+**Dernière mise à jour :** 03/07/2026 à 14:07:43 UTC
 
-**Dernière mise à jour du markdown :** 03/07/2026 à 11:32:59 UTC
+**Dernière mise à jour du markdown :** 03/07/2026 à 14:07:43 UTC
 
-**Total :** 78 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Paul | `97415` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
+| Pierrefiques | `76501` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Carquefou | `44026` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-03 | 🔴 districtID manquant - Consulter rapport de validation |
-| Le Havre | `76351` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-07-03 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Brive-la-Gaillarde | `19031` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
