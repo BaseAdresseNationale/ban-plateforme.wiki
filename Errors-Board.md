@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/07/2026 à 18:12:53 UTC
+**Dernière mise à jour :** 03/07/2026 à 20:14:37 UTC
 
-**Dernière mise à jour du markdown :** 03/07/2026 à 18:12:53 UTC
+**Dernière mise à jour du markdown :** 03/07/2026 à 20:14:37 UTC
 
-**Total :** 78 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Marceau | `72297` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fontenay-sous-Bois | `94033` | 2026-07-03 | 🔴 Erreur interne - contactez le support |
