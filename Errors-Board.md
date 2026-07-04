@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/07/2026 à 18:02:20 UTC
+**Dernière mise à jour :** 04/07/2026 à 20:08:59 UTC
 
-**Dernière mise à jour du markdown :** 04/07/2026 à 18:02:20 UTC
+**Dernière mise à jour du markdown :** 04/07/2026 à 20:08:59 UTC
 
-**Total :** 75 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Bazoge | `72024` | 2026-07-04 | 🔴 Erreur interne - contactez le support |
+| Auvers-le-Hamon | `72016` | 2026-07-04 | 🔴 Erreur interne - contactez le support |
+| Fay-de-Bretagne | `44056` | 2026-07-04 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
