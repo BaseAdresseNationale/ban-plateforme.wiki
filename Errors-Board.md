@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/07/2026 à 16:03:17 UTC
+**Dernière mise à jour :** 04/07/2026 à 18:02:20 UTC
 
-**Dernière mise à jour du markdown :** 04/07/2026 à 16:03:17 UTC
+**Dernière mise à jour du markdown :** 04/07/2026 à 18:02:20 UTC
 
 **Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
@@ -18,8 +20,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-07-04 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Épouville | `76238` | 2026-07-04 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fenouillet | `31182` | 2026-07-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
