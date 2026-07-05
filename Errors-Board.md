@@ -1,25 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/07/2026 à 12:16:41 UTC
+**Dernière mise à jour :** 05/07/2026 à 14:44:16 UTC
 
-**Dernière mise à jour du markdown :** 05/07/2026 à 12:16:41 UTC
+**Dernière mise à jour du markdown :** 05/07/2026 à 14:44:16 UTC
 
 **Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Mourenx | `64410` | 2026-07-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
-| Binic-Étables-sur-Mer | `22055` | 2026-07-05 | 🔴 Erreur interne - contactez le support |
 | Étretat | `76254` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
+| Mourenx | `64410` | 2026-07-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Binic-Étables-sur-Mer | `22055` | 2026-07-05 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-05 | 🔴 Erreur interne - contactez le support |
 | Épouville | `76238` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-05 | 🔴 districtID manquant - Consulter rapport de validation |
