@@ -1,26 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/07/2026 à 10:24:47 UTC
+**Dernière mise à jour :** 06/07/2026 à 14:26:27 UTC
 
-**Dernière mise à jour du markdown :** 06/07/2026 à 10:24:47 UTC
+**Dernière mise à jour du markdown :** 06/07/2026 à 14:26:27 UTC
 
 **Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
-| Le Havre | `76351` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
+| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
+| Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Épouville | `76238` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-06 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -78,7 +79,6 @@
 | Goincourt | `60277` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-05 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
