@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/07/2026 à 00:07:21 UTC
+**Dernière mise à jour :** 06/07/2026 à 05:12:38 UTC
 
-**Dernière mise à jour du markdown :** 06/07/2026 à 00:07:21 UTC
+**Dernière mise à jour du markdown :** 06/07/2026 à 05:12:38 UTC
 
-**Total :** 75 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
@@ -16,7 +18,6 @@
 | Cauville-sur-Mer | `76167` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Étretat | `76254` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
