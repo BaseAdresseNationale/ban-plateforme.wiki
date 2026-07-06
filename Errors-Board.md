@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/07/2026 à 17:44:12 UTC
+**Dernière mise à jour :** 06/07/2026 à 19:59:07 UTC
 
-**Dernière mise à jour du markdown :** 06/07/2026 à 17:44:12 UTC
+**Dernière mise à jour du markdown :** 06/07/2026 à 19:59:07 UTC
 
-**Total :** 77 erreurs
+**Total :** 78 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Nalliers | `85159` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
