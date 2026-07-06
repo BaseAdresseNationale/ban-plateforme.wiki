@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/07/2026 à 14:26:27 UTC
+**Dernière mise à jour :** 06/07/2026 à 17:44:12 UTC
 
-**Dernière mise à jour du markdown :** 06/07/2026 à 14:26:27 UTC
+**Dernière mise à jour du markdown :** 06/07/2026 à 17:44:12 UTC
 
-**Total :** 76 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
+| Millau | `12145` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
+| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
@@ -17,10 +22,6 @@
 | Fontaine-la-Mallet | `76270` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Épouville | `76238` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
