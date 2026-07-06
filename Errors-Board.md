@@ -1,17 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/07/2026 à 05:12:38 UTC
+**Dernière mise à jour :** 06/07/2026 à 10:24:47 UTC
 
-**Dernière mise à jour du markdown :** 06/07/2026 à 05:12:38 UTC
+**Dernière mise à jour du markdown :** 06/07/2026 à 10:24:47 UTC
 
 **Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
-| Couëron | `44047` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
+| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
@@ -24,7 +25,6 @@
 | Épouville | `76238` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Gainneville | `76296` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-07-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Gonneville-la-Mallet | `76307` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
