@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/07/2026 à 13:23:31 UTC
+**Dernière mise à jour :** 07/07/2026 à 16:32:01 UTC
 
-**Dernière mise à jour du markdown :** 07/07/2026 à 13:23:31 UTC
+**Dernière mise à jour du markdown :** 07/07/2026 à 16:32:01 UTC
 
-**Total :** 82 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Uze | `26332` | 2026-07-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
@@ -83,7 +85,6 @@
 | Nalliers | `85159` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Millau | `12145` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
