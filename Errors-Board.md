@@ -1,13 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/07/2026 à 10:58:10 UTC
+**Dernière mise à jour :** 07/07/2026 à 13:23:31 UTC
 
-**Dernière mise à jour du markdown :** 07/07/2026 à 10:58:10 UTC
+**Dernière mise à jour du markdown :** 07/07/2026 à 13:23:31 UTC
 
-**Total :** 81 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Havre | `76351` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
+| Hôpital-Camfrout | `29080` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
 | Parçay-Meslay | `37179` | 2026-07-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Jonquières-Saint-Vincent | `30135` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
@@ -75,15 +85,6 @@
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Millau | `12145` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
-| Pierrefiques | `76501` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
