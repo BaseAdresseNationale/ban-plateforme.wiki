@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/07/2026 à 07:39:51 UTC
+**Dernière mise à jour :** 07/07/2026 à 10:58:10 UTC
 
-**Dernière mise à jour du markdown :** 07/07/2026 à 07:39:51 UTC
+**Dernière mise à jour du markdown :** 07/07/2026 à 10:58:10 UTC
 
-**Total :** 80 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-07-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Jonquières-Saint-Vincent | `30135` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-07 | 🔴 Erreur interne - contactez le support |
 | Bouillac | `12030` | 2026-07-07 | 🔴 Seuil de suppression dépassé |
@@ -73,7 +75,6 @@
 | Castetner | `64179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Millau | `12145` | 2026-07-06 | 🔴 Erreur interne - contactez le support |
-| Parçay-Meslay | `37179` | 2026-07-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-06 | 🔴 Seuil de suppression dépassé |
