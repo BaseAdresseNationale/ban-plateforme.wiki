@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/07/2026 à 08:30:21 UTC
+**Dernière mise à jour :** 08/07/2026 à 11:05:31 UTC
 
-**Dernière mise à jour du markdown :** 08/07/2026 à 08:30:21 UTC
+**Dernière mise à jour du markdown :** 08/07/2026 à 11:05:31 UTC
 
-**Total :** 80 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Perpignan | `66136` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
