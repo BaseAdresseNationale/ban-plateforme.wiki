@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/07/2026 à 02:48:12 UTC
+**Dernière mise à jour :** 08/07/2026 à 05:52:39 UTC
 
-**Dernière mise à jour du markdown :** 08/07/2026 à 02:48:12 UTC
+**Dernière mise à jour du markdown :** 08/07/2026 à 05:52:39 UTC
 
-**Total :** 78 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -22,7 +25,6 @@
 | Étretat | `76254` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Bouillac | `12030` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
