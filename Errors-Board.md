@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/07/2026 à 16:39:37 UTC
+**Dernière mise à jour :** 08/07/2026 à 18:17:59 UTC
 
-**Dernière mise à jour du markdown :** 08/07/2026 à 16:39:37 UTC
+**Dernière mise à jour du markdown :** 08/07/2026 à 18:17:59 UTC
 
 **Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Maxime | `83115` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Zonza | `2A362` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
@@ -23,8 +25,6 @@
 | Bordeaux | `33063` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
