@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/07/2026 à 14:11:33 UTC
+**Dernière mise à jour :** 08/07/2026 à 16:39:37 UTC
 
-**Dernière mise à jour du markdown :** 08/07/2026 à 14:11:33 UTC
+**Dernière mise à jour du markdown :** 08/07/2026 à 16:39:37 UTC
 
-**Total :** 81 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Maxime | `83115` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
+| Zonza | `2A362` | 2026-07-08 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-08 | 🔴 Seuil de suppression dépassé |
