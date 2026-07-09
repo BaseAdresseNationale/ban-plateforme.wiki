@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/07/2026 à 08:29:18 UTC
+**Dernière mise à jour :** 09/07/2026 à 12:06:53 UTC
 
-**Dernière mise à jour du markdown :** 09/07/2026 à 08:29:18 UTC
+**Dernière mise à jour du markdown :** 09/07/2026 à 12:06:53 UTC
 
-**Total :** 80 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Verton | `62849` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
+| Bourges | `18033` | 2026-07-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-07-09 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-09 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-09 | 🔴 Erreur interne - contactez le support |
@@ -23,7 +25,6 @@
 | Étretat | `76254` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-07-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-07-09 | 🔴 Seuil de suppression dépassé |
