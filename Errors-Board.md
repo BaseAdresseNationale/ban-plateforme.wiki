@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/07/2026 à 16:25:43 UTC
+**Dernière mise à jour :** 10/07/2026 à 18:23:40 UTC
 
-**Dernière mise à jour du markdown :** 10/07/2026 à 16:25:43 UTC
+**Dernière mise à jour du markdown :** 10/07/2026 à 18:23:40 UTC
 
 **Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-10 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-10 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-10 | 🔴 Seuil de suppression dépassé |
@@ -21,8 +23,6 @@
 | Orvault | `44114` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Cholet | `49099` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mamoudzou | `97611` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
