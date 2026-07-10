@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/07/2026 à 18:23:40 UTC
+**Dernière mise à jour :** 10/07/2026 à 20:23:35 UTC
 
-**Dernière mise à jour du markdown :** 10/07/2026 à 18:23:40 UTC
+**Dernière mise à jour du markdown :** 10/07/2026 à 20:23:35 UTC
 
-**Total :** 84 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -22,7 +22,6 @@
 | Koungou | `97610` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
-| Cholet | `49099` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Mamoudzou | `97611` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-10 | 🔴 Erreur interne - contactez le support |
