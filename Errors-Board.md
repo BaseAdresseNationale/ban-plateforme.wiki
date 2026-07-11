@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/07/2026 à 19:04:48 UTC
+**Dernière mise à jour :** 11/07/2026 à 20:49:43 UTC
 
-**Dernière mise à jour du markdown :** 11/07/2026 à 19:04:48 UTC
+**Dernière mise à jour du markdown :** 11/07/2026 à 20:49:43 UTC
 
-**Total :** 79 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Chantonnay | `85051` | 2026-07-11 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-11 | 🔴 Seuil de suppression dépassé |
