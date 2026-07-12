@@ -1,26 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/07/2026 à 11:10:30 UTC
+**Dernière mise à jour :** 12/07/2026 à 13:21:52 UTC
 
-**Dernière mise à jour du markdown :** 12/07/2026 à 11:10:30 UTC
+**Dernière mise à jour du markdown :** 12/07/2026 à 13:21:52 UTC
 
 **Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-07-12 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
-| Bourges | `18033` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-07-12 | 🔴 Erreur interne - contactez le support |
+| Bourges | `18033` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
