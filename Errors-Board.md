@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/07/2026 à 16:03:17 UTC
+**Dernière mise à jour :** 12/07/2026 à 17:58:40 UTC
 
-**Dernière mise à jour du markdown :** 12/07/2026 à 16:03:17 UTC
+**Dernière mise à jour du markdown :** 12/07/2026 à 17:58:40 UTC
 
 **Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
@@ -19,8 +21,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-07-12 | 🔴 Erreur interne - contactez le support |
 | Bourges | `18033` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-12 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
