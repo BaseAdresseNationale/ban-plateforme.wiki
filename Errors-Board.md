@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/07/2026 à 16:34:32 UTC
+**Dernière mise à jour :** 13/07/2026 à 18:43:39 UTC
 
-**Dernière mise à jour du markdown :** 13/07/2026 à 16:34:32 UTC
+**Dernière mise à jour du markdown :** 13/07/2026 à 18:43:39 UTC
 
-**Total :** 94 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-13 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-07-13 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-13 | 🔴 Seuil de suppression dépassé |
@@ -31,11 +33,6 @@
 | Carquefou | `44026` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
 | La Chapelle-sur-Erdre | `44035` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
-| Orthez | `64430` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
-| Ancenis-Saint-Géréon | `44003` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
-| Castétis | `64177` | 2026-07-13 | 🔴 Erreur interne - contactez le support |
-| Castetner | `64179` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourges | `18033` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
