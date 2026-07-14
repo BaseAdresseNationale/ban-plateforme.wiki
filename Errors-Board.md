@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/07/2026 à 02:34:54 UTC
+**Dernière mise à jour :** 14/07/2026 à 05:31:45 UTC
 
-**Dernière mise à jour du markdown :** 14/07/2026 à 02:34:54 UTC
+**Dernière mise à jour du markdown :** 14/07/2026 à 05:31:45 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -23,7 +24,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
 | Carquefou | `44026` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
 | Bourges | `18033` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
