@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/07/2026 à 16:15:32 UTC
+**Dernière mise à jour :** 14/07/2026 à 18:03:55 UTC
 
-**Dernière mise à jour du markdown :** 14/07/2026 à 16:15:32 UTC
+**Dernière mise à jour du markdown :** 14/07/2026 à 18:03:55 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
@@ -19,8 +21,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-14 | 🔴 Seuil de suppression dépassé |
 | Carquefou | `44026` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-07-14 | 🔴 Erreur interne - contactez le support |
