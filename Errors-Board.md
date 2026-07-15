@@ -1,15 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/07/2026 à 02:33:29 UTC
+**Dernière mise à jour :** 15/07/2026 à 05:32:46 UTC
 
-**Dernière mise à jour du markdown :** 15/07/2026 à 02:33:29 UTC
+**Dernière mise à jour du markdown :** 15/07/2026 à 05:32:46 UTC
 
-**Total :** 81 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ancenis-Saint-Géréon | `44003` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Bègles | `33039` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Vertou | `44215` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| La Chapelle-sur-Erdre | `44035` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
+| Ancenis-Saint-Géréon | `44003` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Castetner | `64179` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
