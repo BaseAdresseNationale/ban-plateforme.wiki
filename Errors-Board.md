@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/07/2026 à 08:12:23 UTC
+**Dernière mise à jour :** 15/07/2026 à 10:50:48 UTC
 
-**Dernière mise à jour du markdown :** 15/07/2026 à 08:12:23 UTC
+**Dernière mise à jour du markdown :** 15/07/2026 à 10:50:48 UTC
 
-**Total :** 89 erreurs
+**Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Christoly-Médoc | `33383` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Vertou | `44215` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
