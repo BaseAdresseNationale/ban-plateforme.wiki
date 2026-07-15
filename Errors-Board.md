@@ -1,13 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/07/2026 à 12:15:36 UTC
+**Dernière mise à jour :** 15/07/2026 à 14:51:11 UTC
 
-**Dernière mise à jour du markdown :** 15/07/2026 à 12:15:36 UTC
+**Dernière mise à jour du markdown :** 15/07/2026 à 14:51:11 UTC
 
 **Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Havre | `76351` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Christoly-Médoc | `33383` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
@@ -20,16 +29,7 @@
 | Bordeaux | `33063` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Ancenis-Saint-Géréon | `44003` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Havre | `76351` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Castetner | `64179` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Maurepas | `78383` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Bourges | `18033` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
