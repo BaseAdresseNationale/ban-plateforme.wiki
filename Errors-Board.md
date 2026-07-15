@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/07/2026 à 16:22:38 UTC
+**Dernière mise à jour :** 15/07/2026 à 18:08:13 UTC
 
-**Dernière mise à jour du markdown :** 15/07/2026 à 16:22:38 UTC
+**Dernière mise à jour du markdown :** 15/07/2026 à 18:08:13 UTC
 
 **Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
@@ -28,8 +30,6 @@
 | Bouguenais | `44020` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
 | Ancenis-Saint-Géréon | `44003` | 2026-07-15 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-15 | 🔴 Seuil de suppression dépassé |
 | Bourges | `18033` | 2026-07-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
