@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/07/2026 à 09:14:52 UTC
+**Dernière mise à jour :** 16/07/2026 à 11:40:03 UTC
 
-**Dernière mise à jour du markdown :** 16/07/2026 à 09:14:52 UTC
+**Dernière mise à jour du markdown :** 16/07/2026 à 11:40:03 UTC
 
 **Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Couëron | `44047` | 2026-07-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -24,7 +25,6 @@
 | Bourges | `18033` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
