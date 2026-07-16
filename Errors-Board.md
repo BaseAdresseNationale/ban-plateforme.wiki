@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/07/2026 à 17:17:10 UTC
+**Dernière mise à jour :** 16/07/2026 à 19:12:34 UTC
 
-**Dernière mise à jour du markdown :** 16/07/2026 à 17:17:10 UTC
+**Dernière mise à jour du markdown :** 16/07/2026 à 19:12:34 UTC
 
-**Total :** 82 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Angles | `85004` | 2026-07-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
