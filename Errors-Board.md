@@ -1,13 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/07/2026 à 22:11:04 UTC
+**Dernière mise à jour :** 17/07/2026 à 00:00:09 UTC
 
-**Dernière mise à jour du markdown :** 16/07/2026 à 22:11:04 UTC
+**Dernière mise à jour du markdown :** 17/07/2026 à 00:00:09 UTC
 
-**Total :** 83 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Neuvic | `19148` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
+| Coarraze | `64191` | 2026-07-17 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Élie | `97358` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
+| Pruillé-le-Chétif | `72247` | 2026-07-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Gourdon-Murat | `19087` | 2026-07-17 | 🔴 districtID manquant - Consulter rapport de validation |
+| Goincourt | `60277` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Châteauvieux | `05037` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-07-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Angles | `85004` | 2026-07-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -72,20 +80,11 @@
 | Octeville-sur-Mer | `76481` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Oudalle | `76489` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
-| Sète | `34301` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
-| Neuvic | `19148` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
-| Coarraze | `64191` | 2026-07-16 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Élie | `97358` | 2026-07-16 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-07-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Goincourt | `60277` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Gourdon-Murat | `19087` | 2026-07-16 | 🔴 districtID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-07-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-07-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
