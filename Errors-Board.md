@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/07/2026 à 15:13:59 UTC
+**Dernière mise à jour :** 17/07/2026 à 17:13:05 UTC
 
-**Dernière mise à jour du markdown :** 17/07/2026 à 15:13:59 UTC
+**Dernière mise à jour du markdown :** 17/07/2026 à 17:13:05 UTC
 
-**Total :** 90 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Locmaria-Plouzané | `29130` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
@@ -26,8 +29,6 @@
 | Carquefou | `44026` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-17 | 🔴 Seuil de suppression dépassé |
