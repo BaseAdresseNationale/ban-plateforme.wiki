@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/07/2026 à 02:34:47 UTC
+**Dernière mise à jour :** 18/07/2026 à 05:27:13 UTC
 
-**Dernière mise à jour du markdown :** 18/07/2026 à 02:34:47 UTC
+**Dernière mise à jour du markdown :** 18/07/2026 à 05:27:13 UTC
 
-**Total :** 91 erreurs
+**Total :** 92 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Gradignan | `33192` | 2026-07-18 | 🔴 Erreur interne - contactez le support |
 | Bourges | `18033` | 2026-07-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
