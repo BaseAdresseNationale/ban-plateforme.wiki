@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/07/2026 à 15:58:16 UTC
+**Dernière mise à jour :** 18/07/2026 à 17:05:37 UTC
 
-**Dernière mise à jour du markdown :** 18/07/2026 à 15:58:16 UTC
+**Dernière mise à jour du markdown :** 18/07/2026 à 17:05:37 UTC
 
 **Total :** 92 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Castetner | `64179` | 2026-07-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
@@ -82,7 +83,6 @@
 | Châteauvieux | `05037` | 2026-07-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-18 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Locmaria-Plouzané | `29130` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
 | Parçay-Meslay | `37179` | 2026-07-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Nantes | `44109` | 2026-07-17 | 🔴 Erreur interne - contactez le support |
