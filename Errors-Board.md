@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/07/2026 à 17:05:37 UTC
+**Dernière mise à jour :** 18/07/2026 à 19:05:54 UTC
 
-**Dernière mise à jour du markdown :** 18/07/2026 à 17:05:37 UTC
+**Dernière mise à jour du markdown :** 18/07/2026 à 19:05:54 UTC
 
-**Total :** 92 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Varennes-sur-Loire | `49361` | 2026-07-18 | 🔴 Erreur interne - contactez le support |
 | Castetner | `64179` | 2026-07-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-18 | 🔴 Seuil de suppression dépassé |
