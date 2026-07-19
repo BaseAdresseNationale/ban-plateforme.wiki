@@ -1,24 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/07/2026 à 11:59:07 UTC
+**Dernière mise à jour :** 19/07/2026 à 13:43:23 UTC
 
-**Dernière mise à jour du markdown :** 19/07/2026 à 11:59:07 UTC
+**Dernière mise à jour du markdown :** 19/07/2026 à 13:43:23 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-07-19 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
-| Castetner | `64179` | 2026-07-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-07-19 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-07-19 | 🔴 Erreur interne - contactez le support |
+| Castetner | `64179` | 2026-07-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ploufragan | `22215` | 2026-07-19 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
