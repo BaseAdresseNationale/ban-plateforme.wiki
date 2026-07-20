@@ -1,13 +1,40 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/07/2026 à 13:06:54 UTC
+**Dernière mise à jour :** 20/07/2026 à 15:50:55 UTC
 
-**Dernière mise à jour du markdown :** 20/07/2026 à 13:06:54 UTC
+**Dernière mise à jour du markdown :** 20/07/2026 à 15:50:55 UTC
 
-**Total :** 94 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Tilleul | `76693` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| La Remuée | `76522` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Notre-Dame-du-Bec | `76477` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Mannevillette | `76409` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Manéglise | `76404` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Sainte-Marie-au-Bosc | `76609` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Octeville-sur-Mer | `76481` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Montivilliers | `76447` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Villainville | `76741` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Vergetot | `76734` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Vincent-Cramesnil | `76658` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Turretot | `76716` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Les Trois-Pierres | `76714` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Cuverville | `76206` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Criquetot-l'Esneval | `76196` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Bénouville | `76079` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Bordeaux-Saint-Clair | `76117` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Beaurepaire | `76064` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-Routot | `76563` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Angerville-l'Orcher | `76014` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Le Havre | `76351` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Anglesqueville-l'Esneval | `76017` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Étainhus | `76250` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Sandouville | `76660` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Martin-du-Bec | `76615` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Sainte-Adresse | `76552` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
@@ -47,14 +74,9 @@
 | La Chapelle-sur-Erdre | `44035` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
-| Le Havre | `76351` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Trois-Pierres | `76714` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fourques-sur-Garonne | `47101` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Bourges | `18033` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
@@ -65,30 +87,7 @@
 | Fenouillet | `31182` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-07-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sandouville | `76660` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Martin-du-Bec | `76615` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Vergetot | `76734` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Villainville | `76741` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Vincent-Cramesnil | `76658` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Sainte-Adresse | `76552` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Turretot | `76716` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Bordeaux-Saint-Clair | `76117` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Bénouville | `76079` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Beaurepaire | `76064` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Étainhus | `76250` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Criquetot-l'Esneval | `76196` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Cuverville | `76206` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Angerville-l'Orcher | `76014` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Anglesqueville-l'Esneval | `76017` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Notre-Dame-du-Bec | `76477` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Mannevillette | `76409` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Octeville-sur-Mer | `76481` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| La Remuée | `76522` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Manéglise | `76404` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Montivilliers | `76447` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Sainte-Marie-au-Bosc | `76609` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Le Tilleul | `76693` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-07-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Neuvic | `19148` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Élie | `97358` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
