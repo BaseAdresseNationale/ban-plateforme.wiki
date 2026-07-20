@@ -1,13 +1,39 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/07/2026 à 10:12:12 UTC
+**Dernière mise à jour :** 20/07/2026 à 13:06:54 UTC
 
-**Dernière mise à jour du markdown :** 20/07/2026 à 10:12:12 UTC
+**Dernière mise à jour du markdown :** 20/07/2026 à 13:06:54 UTC
 
-**Total :** 93 erreurs
+**Total :** 94 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rolleville | `76534` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Pierrefiques | `76501` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| La Poterie-Cap-d'Antifer | `76508` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Oudalle | `76489` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Gilles-de-la-Neuville | `76586` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Martin-du-Manoir | `76616` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Laurent-de-Brèvedent | `76596` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Jouin-Bruneval | `76595` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Saint-Vigor-d'Ymonville | `76657` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Sainneville | `76551` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Gonneville-la-Mallet | `76307` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Gainneville | `76296` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Fontenay | `76275` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Fongueusemare | `76268` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Épouville | `76238` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Épretot | `76239` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Gommerville | `76303` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Graimbouville | `76314` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| La Cerlangue | `76169` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Heuqueville | `76361` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Hermeville | `76357` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
+| Harfleur | `76341` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Nantes | `44109` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
@@ -27,11 +53,6 @@
 | Les Trois-Pierres | `76714` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Aubin-Routot | `76563` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Bourges | `18033` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -39,39 +60,21 @@
 | Verton | `62849` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Épouville | `76238` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-07-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| La Cerlangue | `76169` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Gonneville-la-Mallet | `76307` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Heuqueville | `76361` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Fontenay | `76275` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Harfleur | `76341` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Hermeville | `76357` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Fongueusemare | `76268` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Gommerville | `76303` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Gilles-de-la-Neuville | `76586` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Vigor-d'Ymonville | `76657` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Graimbouville | `76314` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Sainneville | `76551` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Sandouville | `76660` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Saint-Vincent-Cramesnil | `76658` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Martin-du-Manoir | `76616` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Turretot | `76716` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Saint-Jouin-Bruneval | `76595` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Rolleville | `76534` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Beaurepaire | `76064` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Épretot | `76239` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Criquetot-l'Esneval | `76196` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Cuverville | `76206` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
@@ -80,9 +83,7 @@
 | Sète | `34301` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Notre-Dame-du-Bec | `76477` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| La Poterie-Cap-d'Antifer | `76508` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Octeville-sur-Mer | `76481` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Oudalle | `76489` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
