@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/07/2026 à 15:50:55 UTC
+**Dernière mise à jour :** 20/07/2026 à 18:04:20 UTC
 
-**Dernière mise à jour du markdown :** 20/07/2026 à 15:50:55 UTC
+**Dernière mise à jour du markdown :** 20/07/2026 à 18:04:20 UTC
 
 **Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Tilleul | `76693` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Notre-Dame-du-Bec | `76477` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
@@ -74,8 +76,6 @@
 | La Chapelle-sur-Erdre | `44035` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourges | `18033` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
