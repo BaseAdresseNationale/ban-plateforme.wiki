@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/07/2026 à 03:53:07 UTC
+**Dernière mise à jour :** 20/07/2026 à 06:47:30 UTC
 
-**Dernière mise à jour du markdown :** 20/07/2026 à 03:53:07 UTC
+**Dernière mise à jour du markdown :** 20/07/2026 à 06:47:30 UTC
 
-**Total :** 95 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -32,8 +32,6 @@
 | Pierrefiques | `76501` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
-| Marseille 7e Arrondissement | `13207` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
-| Marseille 9e Arrondissement | `13209` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Parçay-Meslay | `37179` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fourques-sur-Garonne | `47101` | 2026-07-20 | 🔴 Seuil de suppression dépassé |
 | Bourges | `18033` | 2026-07-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
