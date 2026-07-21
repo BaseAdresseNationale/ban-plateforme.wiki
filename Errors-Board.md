@@ -1,13 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/07/2026 à 02:46:52 UTC
+**Dernière mise à jour :** 21/07/2026 à 05:52:04 UTC
 
-**Dernière mise à jour du markdown :** 21/07/2026 à 02:46:52 UTC
+**Dernière mise à jour du markdown :** 21/07/2026 à 05:52:04 UTC
 
-**Total :** 85 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bègles | `33039` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montivilliers | `76447` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
@@ -63,10 +72,6 @@
 | Heuqueville | `76361` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Hermeville | `76357` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
-| Saint-Herblain | `44162` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
-| Bouguenais | `44020` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
-| Bègles | `33039` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bourges | `18033` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -87,7 +92,6 @@
 | Gourdon-Murat | `19087` | 2026-07-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-21 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Saint-Sébastien-sur-Loire | `44190` | 2026-07-20 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
