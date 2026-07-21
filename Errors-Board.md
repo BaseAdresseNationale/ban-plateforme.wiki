@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/07/2026 à 05:52:04 UTC
+**Dernière mise à jour :** 21/07/2026 à 08:31:02 UTC
 
-**Dernière mise à jour du markdown :** 21/07/2026 à 05:52:04 UTC
+**Dernière mise à jour du markdown :** 21/07/2026 à 08:31:02 UTC
 
-**Total :** 89 erreurs
+**Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Tampon | `97422` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
