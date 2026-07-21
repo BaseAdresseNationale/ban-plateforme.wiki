@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/07/2026 à 13:52:40 UTC
+**Dernière mise à jour :** 21/07/2026 à 15:44:22 UTC
 
-**Dernière mise à jour du markdown :** 21/07/2026 à 13:52:40 UTC
+**Dernière mise à jour du markdown :** 21/07/2026 à 15:44:22 UTC
 
-**Total :** 91 erreurs
+**Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fenouillet | `31182` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Harfleur | `76341` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Sainneville | `76551` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
@@ -25,7 +26,6 @@
 | Saint-Martin-du-Manoir | `76616` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
-| Moirans | `38239` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Le Tampon | `97422` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
@@ -79,7 +79,6 @@
 | Parçay-Meslay | `37179` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fenouillet | `31182` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bouillac | `12030` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-07-21 | 🔴 districtID manquant - Consulter rapport de validation |
