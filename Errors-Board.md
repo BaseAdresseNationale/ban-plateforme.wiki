@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/07/2026 à 15:44:22 UTC
+**Dernière mise à jour :** 21/07/2026 à 17:21:00 UTC
 
-**Dernière mise à jour du markdown :** 21/07/2026 à 15:44:22 UTC
+**Dernière mise à jour du markdown :** 21/07/2026 à 17:21:00 UTC
 
-**Total :** 90 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Châtenay-Malabry | `92019` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Harfleur | `76341` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
@@ -36,8 +39,6 @@
 | Thouaré-sur-Loire | `44204` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-07-21 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montivilliers | `76447` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-07-21 | 🔴 Seuil de suppression dépassé |
