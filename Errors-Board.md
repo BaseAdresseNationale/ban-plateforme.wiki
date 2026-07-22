@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/07/2026 à 06:28:48 UTC
+**Dernière mise à jour :** 22/07/2026 à 09:26:34 UTC
 
-**Dernière mise à jour du markdown :** 22/07/2026 à 06:28:48 UTC
+**Dernière mise à jour du markdown :** 22/07/2026 à 09:26:34 UTC
 
-**Total :** 82 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Brieuc | `22278` | 2026-07-22 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-22 | 🔴 Erreur interne - contactez le support |
+| Saint-André | `97409` | 2026-07-22 | 🔴 Erreur interne - contactez le support |
+| Saint-Brieuc | `22278` | 2026-07-22 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-07-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
