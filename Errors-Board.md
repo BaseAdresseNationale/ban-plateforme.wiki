@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/07/2026 à 10:18:47 UTC
+**Dernière mise à jour :** 24/07/2026 à 12:19:09 UTC
 
-**Dernière mise à jour du markdown :** 24/07/2026 à 10:18:47 UTC
+**Dernière mise à jour du markdown :** 24/07/2026 à 12:19:09 UTC
 
 **Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Verton | `62849` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Le Château-d'Oléron | `17093` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Pluzunet | `22245` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-07-24 | 🔴 Erreur interne - contactez le support |
@@ -68,7 +69,6 @@
 | Heuqueville | `76361` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Hermeville | `76357` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
