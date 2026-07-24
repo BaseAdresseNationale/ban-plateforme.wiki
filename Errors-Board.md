@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/07/2026 à 07:31:27 UTC
+**Dernière mise à jour :** 24/07/2026 à 10:18:47 UTC
 
-**Dernière mise à jour du markdown :** 24/07/2026 à 07:31:27 UTC
+**Dernière mise à jour du markdown :** 24/07/2026 à 10:18:47 UTC
 
-**Total :** 82 erreurs
+**Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Château-d'Oléron | `17093` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
+| Pluzunet | `22245` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-07-24 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Harfleur | `76341` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
