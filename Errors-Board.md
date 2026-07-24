@@ -1,16 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/07/2026 à 16:43:41 UTC
+**Dernière mise à jour :** 24/07/2026 à 18:18:05 UTC
 
-**Dernière mise à jour du markdown :** 24/07/2026 à 16:43:41 UTC
+**Dernière mise à jour du markdown :** 24/07/2026 à 18:18:05 UTC
 
 **Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-24 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Le Château-d'Oléron | `17093` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-07-24 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Harfleur | `76341` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
@@ -83,8 +85,6 @@
 | Gourdon-Murat | `19087` | 2026-07-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-24 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-07-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Colleret | `59151` | 2026-07-23 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
