@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/07/2026 à 16:58:48 UTC
+**Dernière mise à jour :** 25/07/2026 à 18:01:50 UTC
 
-**Dernière mise à jour du markdown :** 25/07/2026 à 16:58:48 UTC
+**Dernière mise à jour du markdown :** 25/07/2026 à 18:01:50 UTC
 
 **Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
 | Wittenheim | `68376` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Le Château-d'Oléron | `17093` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
