@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/07/2026 à 04:10:58 UTC
+**Dernière mise à jour :** 25/07/2026 à 07:17:46 UTC
 
-**Dernière mise à jour du markdown :** 25/07/2026 à 04:10:58 UTC
+**Dernière mise à jour du markdown :** 25/07/2026 à 07:17:46 UTC
 
-**Total :** 86 erreurs
+**Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -14,8 +14,6 @@
 | Verton | `62849` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
 | Wittenheim | `68376` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Le Château-d'Oléron | `17093` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
-| Marseille 15e Arrondissement | `13215` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
-| Rennes | `35238` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Bruz | `35047` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Gonfreville-l'Orcher | `76305` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
