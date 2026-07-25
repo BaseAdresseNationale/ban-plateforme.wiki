@@ -1,13 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/07/2026 à 00:04:02 UTC
+**Dernière mise à jour :** 25/07/2026 à 04:10:58 UTC
 
-**Dernière mise à jour du markdown :** 25/07/2026 à 00:04:02 UTC
+**Dernière mise à jour du markdown :** 25/07/2026 à 04:10:58 UTC
 
-**Total :** 82 erreurs
+**Total :** 86 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
+| Wittenheim | `68376` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
+| Le Château-d'Oléron | `17093` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
+| Marseille 15e Arrondissement | `13215` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
+| Rennes | `35238` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
+| Bruz | `35047` | 2026-07-25 | 🔴 Erreur interne - contactez le support |
 | Gonfreville-l'Orcher | `76305` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Romain-de-Colbosc | `76647` | 2026-07-25 | 🔴 Seuil de suppression dépassé |
@@ -80,11 +89,6 @@
 | Châteauvieux | `05037` | 2026-07-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gourdon-Murat | `19087` | 2026-07-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-07-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bordeaux | `33063` | 2026-07-24 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
-| Le Château-d'Oléron | `17093` | 2026-07-24 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
