@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/07/2026 à 00:06:29 UTC
+**Dernière mise à jour :** 26/07/2026 à 04:26:15 UTC
 
-**Dernière mise à jour du markdown :** 26/07/2026 à 00:06:29 UTC
+**Dernière mise à jour du markdown :** 26/07/2026 à 04:26:15 UTC
 
 **Total :** 85 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-07-26 | 🔴 Erreur interne - contactez le support |
 | Sucé-sur-Erdre | `44201` | 2026-07-26 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rennes | `35238` | 2026-07-26 | 🔴 Erreur interne - contactez le support |
 | Marseille 16e Arrondissement | `13216` | 2026-07-26 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-07-26 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-07-26 | 🔴 Seuil de suppression dépassé |
 | Le Château-d'Oléron | `17093` | 2026-07-26 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
