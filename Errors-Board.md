@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/07/2026 à 16:58:05 UTC
+**Dernière mise à jour :** 27/07/2026 à 18:40:20 UTC
 
-**Dernière mise à jour du markdown :** 27/07/2026 à 16:58:05 UTC
+**Dernière mise à jour du markdown :** 27/07/2026 à 18:40:20 UTC
 
 **Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Le Château-d'Oléron | `17093` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
@@ -26,7 +29,6 @@
 | Carquefou | `44026` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Saint-Jean-de-Boiseau | `44166` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Vigor-d'Ymonville | `76657` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Épretot | `76239` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
@@ -96,8 +98,6 @@
 | Goincourt | `60277` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
