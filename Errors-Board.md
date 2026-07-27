@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/07/2026 à 03:17:43 UTC
+**Dernière mise à jour :** 27/07/2026 à 07:32:49 UTC
 
-**Dernière mise à jour du markdown :** 27/07/2026 à 03:17:43 UTC
+**Dernière mise à jour du markdown :** 27/07/2026 à 07:32:49 UTC
 
-**Total :** 97 erreurs
+**Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -90,13 +90,11 @@
 | Saint-Galmier | `42222` | 2026-07-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
-| Neuvic | `19148` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-07-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-07-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Gourdon-Murat | `19087` | 2026-07-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-07-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
