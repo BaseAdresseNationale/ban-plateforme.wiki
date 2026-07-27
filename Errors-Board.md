@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/07/2026 à 07:32:49 UTC
+**Dernière mise à jour :** 27/07/2026 à 11:23:16 UTC
 
-**Dernière mise à jour du markdown :** 27/07/2026 à 07:32:49 UTC
+**Dernière mise à jour du markdown :** 27/07/2026 à 11:23:16 UTC
 
 **Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Château-d'Oléron | `17093` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
@@ -27,7 +28,6 @@
 | Fenouillet | `31182` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Vigor-d'Ymonville | `76657` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
-| Le Château-d'Oléron | `17093` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Épretot | `76239` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
