@@ -1,13 +1,31 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/07/2026 à 00:02:42 UTC
+**Dernière mise à jour :** 28/07/2026 à 04:10:47 UTC
 
-**Dernière mise à jour du markdown :** 28/07/2026 à 00:02:42 UTC
+**Dernière mise à jour du markdown :** 28/07/2026 à 04:10:47 UTC
 
-**Total :** 94 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bègles | `33039` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Villenave-d'Ornon | `33550` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Vertou | `44215` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
+| Le Château-d'Oléron | `17093` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gonfreville-l'Orcher | `76305` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
@@ -78,25 +96,6 @@
 | Pruillé-le-Chétif | `72247` | 2026-07-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-07-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Petit-Auverné | `44121` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
-| Le Château-d'Oléron | `17093` | 2026-07-27 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Nantes | `44109` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Rezé | `44143` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Orvault | `44114` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Saint-Herblain | `44162` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Vertou | `44215` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Saint-Sébastien-sur-Loire | `44190` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Sainte-Luce-sur-Loire | `44172` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Thouaré-sur-Loire | `44204` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Couëron | `44047` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Bouguenais | `44020` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| La Chapelle-sur-Erdre | `44035` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Carquefou | `44026` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
-| Saint-Jean-de-Boiseau | `44166` | 2026-07-27 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
