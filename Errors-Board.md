@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/07/2026 à 15:21:56 UTC
+**Dernière mise à jour :** 28/07/2026 à 17:35:19 UTC
 
-**Dernière mise à jour du markdown :** 28/07/2026 à 15:21:56 UTC
+**Dernière mise à jour du markdown :** 28/07/2026 à 17:35:19 UTC
 
 **Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Avrillé | `49015` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Manoir | `76616` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
@@ -29,14 +33,11 @@
 | Étainhus | `76250` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Octeville-sur-Mer | `76481` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
-| Verton | `62849` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bègles | `33039` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
 | Villenave-d'Ornon | `33550` | 2026-07-28 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Château-d'Oléron | `17093` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -76,7 +77,6 @@
 | Saint-Uze | `26332` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-07-28 | 🔴 Seuil de suppression dépassé |
-| Avrillé | `49015` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-07-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-07-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-07-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
