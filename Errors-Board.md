@@ -1,17 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/07/2026 à 16:21:34 UTC
+**Dernière mise à jour :** 29/07/2026 à 18:07:44 UTC
 
-**Dernière mise à jour du markdown :** 29/07/2026 à 16:21:34 UTC
+**Dernière mise à jour du markdown :** 29/07/2026 à 18:07:44 UTC
 
-**Total :** 81 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| La Turballe | `44211` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
-| Avrillé | `49015` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Château-Gontier-sur-Mayenne | `53062` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
+| La Turballe | `44211` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
+| Avrillé | `49015` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Manoir | `76616` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
