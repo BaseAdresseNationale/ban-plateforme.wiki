@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/07/2026 à 18:07:44 UTC
+**Dernière mise à jour :** 29/07/2026 à 20:12:34 UTC
 
-**Dernière mise à jour du markdown :** 29/07/2026 à 18:07:44 UTC
+**Dernière mise à jour du markdown :** 29/07/2026 à 20:12:34 UTC
 
-**Total :** 82 erreurs
+**Total :** 83 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Lucs-sur-Boulogne | `85129` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Château-Gontier-sur-Mayenne | `53062` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
