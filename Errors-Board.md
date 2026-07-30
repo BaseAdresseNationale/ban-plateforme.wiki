@@ -1,13 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/07/2026 à 22:01:11 UTC
+**Dernière mise à jour :** 30/07/2026 à 00:00:19 UTC
 
-**Dernière mise à jour du markdown :** 29/07/2026 à 22:01:11 UTC
+**Dernière mise à jour du markdown :** 30/07/2026 à 00:00:19 UTC
 
-**Total :** 83 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Uze | `26332` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bouillac | `12030` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
+| Croutelle | `86088` | 2026-07-30 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Galmier | `42222` | 2026-07-30 | 🔴 districtID manquant - Consulter rapport de validation |
+| Coarraze | `64191` | 2026-07-30 | 🔴 districtID manquant - Consulter rapport de validation |
+| Goincourt | `60277` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Élie | `97358` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
+| Châteauvieux | `05037` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Pruillé-le-Chétif | `72247` | 2026-07-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Corancy | `58082` | 2026-07-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Les Lucs-sur-Boulogne | `85129` | 2026-07-29 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -74,18 +84,7 @@
 | La Cerlangue | `76169` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
 | Heuqueville | `76361` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
 | Hermeville | `76357` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
-| Sète | `34301` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
-| Saint-Uze | `26332` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bouillac | `12030` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Croutelle | `86088` | 2026-07-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Galmier | `42222` | 2026-07-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Coarraze | `64191` | 2026-07-29 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Élie | `97358` | 2026-07-29 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châteauvieux | `05037` | 2026-07-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pruillé-le-Chétif | `72247` | 2026-07-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Corancy | `58082` | 2026-07-29 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
