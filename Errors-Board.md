@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/07/2026 à 18:16:29 UTC
+**Dernière mise à jour :** 30/07/2026 à 20:14:29 UTC
 
-**Dernière mise à jour du markdown :** 30/07/2026 à 18:16:29 UTC
+**Dernière mise à jour du markdown :** 30/07/2026 à 20:14:29 UTC
 
-**Total :** 82 erreurs
+**Total :** 85 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Laurent-sur-Sèvre | `85238` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
+| La Suze-sur-Sarthe | `72346` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
+| Le Cellier | `44028` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
