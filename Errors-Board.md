@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/07/2026 à 11:52:01 UTC
+**Dernière mise à jour :** 30/07/2026 à 14:04:06 UTC
 
-**Dernière mise à jour du markdown :** 30/07/2026 à 11:52:01 UTC
+**Dernière mise à jour du markdown :** 30/07/2026 à 14:04:06 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Quettreville-sur-Sienne | `50419` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
@@ -74,7 +75,6 @@
 | Heuqueville | `76361` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
 | Hermeville | `76357` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-07-30 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-07-30 | 🔴 districtID manquant - Consulter rapport de validation |
