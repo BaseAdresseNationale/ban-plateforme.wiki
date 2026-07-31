@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/07/2026 à 15:22:18 UTC
+**Dernière mise à jour :** 31/07/2026 à 17:38:49 UTC
 
-**Dernière mise à jour du markdown :** 31/07/2026 à 15:22:18 UTC
+**Dernière mise à jour du markdown :** 31/07/2026 à 17:38:49 UTC
 
 **Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Genêts | `50199` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Saint-James | `50487` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Saint-Martin-du-Bec | `76615` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
@@ -71,8 +73,6 @@
 | Couëron | `44047` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | La Garnache | `85096` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
