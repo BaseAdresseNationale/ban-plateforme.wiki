@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/07/2026 à 04:22:40 UTC
+**Dernière mise à jour :** 31/07/2026 à 07:50:34 UTC
 
-**Dernière mise à jour du markdown :** 31/07/2026 à 04:22:40 UTC
+**Dernière mise à jour du markdown :** 31/07/2026 à 07:50:34 UTC
 
-**Total :** 88 erreurs
+**Total :** 86 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -18,8 +18,6 @@
 | Mourenx | `64410` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Marseille 15e Arrondissement | `13215` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
-| Marseille 14e Arrondissement | `13214` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
