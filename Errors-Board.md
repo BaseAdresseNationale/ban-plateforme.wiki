@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/07/2026 à 07:50:34 UTC
+**Dernière mise à jour :** 31/07/2026 à 10:39:53 UTC
 
-**Dernière mise à jour du markdown :** 31/07/2026 à 07:50:34 UTC
+**Dernière mise à jour du markdown :** 31/07/2026 à 10:39:53 UTC
 
-**Total :** 86 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cherbourg-en-Cotentin | `50129` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Thouaré-sur-Loire | `44204` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
