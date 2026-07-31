@@ -1,14 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/07/2026 à 00:02:26 UTC
+**Dernière mise à jour :** 31/07/2026 à 04:22:40 UTC
 
-**Dernière mise à jour du markdown :** 31/07/2026 à 00:02:26 UTC
+**Dernière mise à jour du markdown :** 31/07/2026 à 04:22:40 UTC
 
-**Total :** 83 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Bordeaux | `33063` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| La Garnache | `85096` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Stains | `93072` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Marseille 15e Arrondissement | `13215` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
+| Marseille 14e Arrondissement | `13214` | 2026-07-31 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-07-31 | 🔴 Seuil de suppression dépassé |
@@ -80,12 +91,6 @@
 | Châteauvieux | `05037` | 2026-07-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-07-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-07-31 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Saint-Laurent-sur-Sèvre | `85238` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
-| La Suze-sur-Sarthe | `72346` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
-| Le Cellier | `44028` | 2026-07-30 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Stains | `93072` | 2026-07-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
