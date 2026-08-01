@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/08/2026 à 02:53:26 UTC
+**Dernière mise à jour :** 01/08/2026 à 05:55:31 UTC
 
-**Dernière mise à jour du markdown :** 01/08/2026 à 02:53:26 UTC
+**Dernière mise à jour du markdown :** 01/08/2026 à 05:55:31 UTC
 
 **Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
+| Saint-Vincent-de-Paul | `33487` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Martin-du-Bec | `76615` | 2026-08-01 | 🔴 Seuil de suppression dépassé |
@@ -63,8 +65,6 @@
 | Octeville-sur-Mer | `76481` | 2026-08-01 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-01 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-01 | 🔴 Seuil de suppression dépassé |
-| Le Taillan-Médoc | `33519` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
 | Stains | `93072` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bourges | `18033` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
