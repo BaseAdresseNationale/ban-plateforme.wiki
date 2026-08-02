@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/08/2026 à 00:04:24 UTC
+**Dernière mise à jour :** 02/08/2026 à 04:23:18 UTC
 
-**Dernière mise à jour du markdown :** 02/08/2026 à 00:04:24 UTC
+**Dernière mise à jour du markdown :** 02/08/2026 à 04:23:18 UTC
 
-**Total :** 82 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-02 | 🔴 Erreur interne - contactez le support |
 | Sainte-Adresse | `76552` | 2026-08-02 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-08-02 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-08-02 | 🔴 Seuil de suppression dépassé |
@@ -83,8 +84,6 @@
 | Mazé-Milon | `49194` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
-| Saint-Vincent-de-Paul | `33487` | 2026-08-01 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
