@@ -1,13 +1,36 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/08/2026 à 02:53:23 UTC
+**Dernière mise à jour :** 03/08/2026 à 06:24:01 UTC
 
-**Dernière mise à jour du markdown :** 03/08/2026 à 02:53:23 UTC
+**Dernière mise à jour du markdown :** 03/08/2026 à 06:24:01 UTC
 
-**Total :** 80 erreurs
+**Total :** 102 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Bègles | `33039` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Talence | `33522` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Gradignan | `33192` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Vertou | `44215` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Sautron | `44194` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| La Chapelle-sur-Erdre | `44035` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Martin-du-Bec | `76615` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
@@ -82,7 +105,6 @@
 | Corancy | `58082` | 2026-08-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-08-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-08-02 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
