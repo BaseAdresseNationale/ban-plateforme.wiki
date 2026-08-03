@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/08/2026 à 10:42:27 UTC
+**Dernière mise à jour :** 03/08/2026 à 13:40:59 UTC
 
-**Dernière mise à jour du markdown :** 03/08/2026 à 10:42:27 UTC
+**Dernière mise à jour du markdown :** 03/08/2026 à 13:40:59 UTC
 
-**Total :** 102 erreurs
+**Total :** 104 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Villeperdue | `37278` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Saint-Pierre | `97416` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Moye | `74192` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
@@ -21,8 +24,8 @@
 | Saint-Médard-en-Jalles | `33449` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Vertou | `44215` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Sautron | `44194` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
-| Thouaré-sur-Loire | `44204` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Rezé | `44143` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
@@ -89,7 +92,6 @@
 | Bourges | `18033` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Château-d'Oléron | `17093` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-08-03 | 🔴 Seuil de suppression dépassé |
