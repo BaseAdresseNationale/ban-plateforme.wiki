@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/08/2026 à 18:50:50 UTC
+**Dernière mise à jour :** 03/08/2026 à 20:26:29 UTC
 
-**Dernière mise à jour du markdown :** 03/08/2026 à 18:50:50 UTC
+**Dernière mise à jour du markdown :** 03/08/2026 à 20:26:29 UTC
 
-**Total :** 105 erreurs
+**Total :** 107 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Pexine | `85261` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Parcé-sur-Sarthe | `72228` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Fouras | `17168` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -27,8 +29,8 @@
 | Saint-Médard-en-Jalles | `33449` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Vertou | `44215` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Sautron | `44194` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
-| Rezé | `44143` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Thouaré-sur-Loire | `44204` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
