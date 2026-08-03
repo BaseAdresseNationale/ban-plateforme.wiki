@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/08/2026 à 16:25:47 UTC
+**Dernière mise à jour :** 03/08/2026 à 18:50:50 UTC
 
-**Dernière mise à jour du markdown :** 03/08/2026 à 16:25:47 UTC
+**Dernière mise à jour du markdown :** 03/08/2026 à 18:50:50 UTC
 
-**Total :** 104 erreurs
+**Total :** 105 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fouras | `17168` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeperdue | `37278` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Saint-Pierre | `97416` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Moye | `74192` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
@@ -105,8 +108,6 @@
 | Pruillé-le-Chétif | `72247` | 2026-08-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-08-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-03 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-08-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
