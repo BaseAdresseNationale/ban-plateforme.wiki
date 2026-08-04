@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/08/2026 à 07:39:41 UTC
+**Dernière mise à jour :** 04/08/2026 à 10:39:45 UTC
 
-**Dernière mise à jour du markdown :** 04/08/2026 à 07:39:41 UTC
+**Dernière mise à jour du markdown :** 04/08/2026 à 10:39:45 UTC
 
-**Total :** 91 erreurs
+**Total :** 92 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Nice | `06088` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Ambarès-et-Lagrave | `33003` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Blanquefort | `33056` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
