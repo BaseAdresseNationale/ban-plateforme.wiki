@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/08/2026 à 16:11:42 UTC
+**Dernière mise à jour :** 04/08/2026 à 18:27:22 UTC
 
-**Dernière mise à jour du markdown :** 04/08/2026 à 16:11:42 UTC
+**Dernière mise à jour du markdown :** 04/08/2026 à 18:27:22 UTC
 
 **Total :** 92 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mannevillette | `76409` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
@@ -41,8 +43,6 @@
 | Thouaré-sur-Loire | `44204` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Pessac | `33318` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villainville | `76741` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
