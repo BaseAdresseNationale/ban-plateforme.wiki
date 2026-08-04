@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/08/2026 à 18:27:22 UTC
+**Dernière mise à jour :** 04/08/2026 à 20:24:46 UTC
 
-**Dernière mise à jour du markdown :** 04/08/2026 à 18:27:22 UTC
+**Dernière mise à jour du markdown :** 04/08/2026 à 20:24:46 UTC
 
-**Total :** 92 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Fontaine-Saint-Martin | `72135` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mannevillette | `76409` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
