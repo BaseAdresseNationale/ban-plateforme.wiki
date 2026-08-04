@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/08/2026 à 10:39:45 UTC
+**Dernière mise à jour :** 04/08/2026 à 13:02:39 UTC
 
-**Dernière mise à jour du markdown :** 04/08/2026 à 10:39:45 UTC
+**Dernière mise à jour du markdown :** 04/08/2026 à 13:02:39 UTC
 
-**Total :** 92 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Maen Roch | `35257` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Nice | `06088` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Ambarès-et-Lagrave | `33003` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
