@@ -1,17 +1,28 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/08/2026 à 00:09:21 UTC
+**Dernière mise à jour :** 04/08/2026 à 04:14:11 UTC
 
-**Dernière mise à jour du markdown :** 04/08/2026 à 00:09:21 UTC
+**Dernière mise à jour du markdown :** 04/08/2026 à 04:14:11 UTC
 
-**Total :** 82 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Talence | `33522` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Bouscat | `33069` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Sainte-Adresse | `76552` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
@@ -29,8 +40,8 @@
 | Saint-Vigor-d'Ymonville | `76657` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Gilles-de-la-Neuville | `76586` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Sainneville | `76551` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Sandouville | `76660` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
@@ -83,8 +94,6 @@
 | Pruillé-le-Chétif | `72247` | 2026-08-04 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-04 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Sainte-Pexine | `85261` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
-| Parcé-sur-Sarthe | `72228` | 2026-08-03 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
