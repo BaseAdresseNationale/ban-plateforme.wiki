@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/08/2026 à 04:09:57 UTC
+**Dernière mise à jour :** 05/08/2026 à 07:39:12 UTC
 
-**Dernière mise à jour du markdown :** 05/08/2026 à 04:09:57 UTC
+**Dernière mise à jour du markdown :** 05/08/2026 à 07:39:12 UTC
 
 **Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Possession | `97408` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Blanquefort | `33056` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
@@ -45,7 +46,6 @@
 | Cauville-sur-Mer | `76167` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Criquetot-l'Esneval | `76196` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
-| Marseille 6e Arrondissement | `13206` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Saint-Martin-du-Bec | `76615` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
