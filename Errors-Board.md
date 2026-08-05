@@ -1,14 +1,51 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/08/2026 à 00:03:41 UTC
+**Dernière mise à jour :** 05/08/2026 à 04:09:57 UTC
 
-**Dernière mise à jour du markdown :** 05/08/2026 à 00:03:41 UTC
+**Dernière mise à jour du markdown :** 05/08/2026 à 04:09:57 UTC
 
-**Total :** 82 erreurs
+**Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Bordeaux | `33063` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Vertou | `44215` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Sautron | `44194` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| La Chapelle-sur-Erdre | `44035` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Havre | `76351` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Mannevillette | `76409` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Laurent-de-Brèvedent | `76596` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Manéglise | `76404` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Jouin-Bruneval | `76595` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| La Cerlangue | `76169` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Fontaine-la-Mallet | `76270` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Fontenay | `76275` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Gommerville | `76303` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Romain-de-Colbosc | `76647` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Vigor-d'Ymonville | `76657` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Sainneville | `76551` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Sainte-Adresse | `76552` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Saint-Martin-du-Manoir | `76616` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Octeville-sur-Mer | `76481` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Montivilliers | `76447` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Cauville-sur-Mer | `76167` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Épouville | `76238` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Criquetot-l'Esneval | `76196` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
+| Marseille 6e Arrondissement | `13206` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Saint-Martin-du-Bec | `76615` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
@@ -61,30 +98,6 @@
 | Goincourt | `60277` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-05 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Châteauvieux | `05037` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Fontaine-Saint-Martin | `72135` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mannevillette | `76409` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Manéglise | `76404` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Laurent-de-Brèvedent | `76596` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Jouin-Bruneval | `76595` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| La Cerlangue | `76169` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Gommerville | `76303` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Fontenay | `76275` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Vigor-d'Ymonville | `76657` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Sainneville | `76551` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Martin-du-Manoir | `76616` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Sainte-Adresse | `76552` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Octeville-sur-Mer | `76481` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Montivilliers | `76447` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Épouville | `76238` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Criquetot-l'Esneval | `76196` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-08-04 | 🔴 Seuil de suppression dépassé |
-| Nice | `06088` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
-| Ambarès-et-Lagrave | `33003` | 2026-08-04 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
