@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/08/2026 à 12:52:39 UTC
+**Dernière mise à jour :** 05/08/2026 à 15:13:22 UTC
 
-**Dernière mise à jour du markdown :** 05/08/2026 à 12:52:39 UTC
+**Dernière mise à jour du markdown :** 05/08/2026 à 15:13:22 UTC
 
-**Total :** 95 erreurs
+**Total :** 96 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Nanteuil-le-Haudouin | `60446` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
+| Gonfreville-l'Orcher | `76305` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | La Possession | `97408` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Blanquefort | `33056` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
@@ -61,7 +63,6 @@
 | Sandouville | `76660` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Fongueusemare | `76268` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Gonneville-la-Mallet | `76307` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
