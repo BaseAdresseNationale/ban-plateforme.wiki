@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/08/2026 à 15:13:22 UTC
+**Dernière mise à jour :** 05/08/2026 à 17:38:14 UTC
 
-**Dernière mise à jour du markdown :** 05/08/2026 à 15:13:22 UTC
+**Dernière mise à jour du markdown :** 05/08/2026 à 17:38:14 UTC
 
 **Total :** 96 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Nanteuil-le-Haudouin | `60446` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Gonfreville-l'Orcher | `76305` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | La Possession | `97408` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
@@ -27,8 +29,6 @@
 | Couëron | `44047` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | La Chapelle-sur-Erdre | `44035` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
