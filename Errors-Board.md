@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/08/2026 à 12:56:56 UTC
+**Dernière mise à jour :** 06/08/2026 à 15:18:28 UTC
 
-**Dernière mise à jour du markdown :** 06/08/2026 à 12:56:56 UTC
+**Dernière mise à jour du markdown :** 06/08/2026 à 15:18:28 UTC
 
 **Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Havre | `76351` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Ambarès-et-Lagrave | `33003` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
@@ -28,7 +29,6 @@
 | Fontaine-la-Mallet | `76270` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Gommerville | `76303` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | La Cerlangue | `76169` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Fontenay | `76275` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Vigor-d'Ymonville | `76657` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
