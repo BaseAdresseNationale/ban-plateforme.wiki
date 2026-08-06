@@ -1,16 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/08/2026 à 00:06:26 UTC
+**Dernière mise à jour :** 06/08/2026 à 04:13:14 UTC
 
-**Dernière mise à jour du markdown :** 06/08/2026 à 00:06:26 UTC
+**Dernière mise à jour du markdown :** 06/08/2026 à 04:13:14 UTC
 
-**Total :** 82 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bouguenais | `44020` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Rezé | `44143` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Gonfreville-l'Orcher | `76305` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
@@ -81,10 +90,6 @@
 | Saint-Élie | `97358` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-08-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-08-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Nanteuil-le-Haudouin | `60446` | 2026-08-05 | 🔴 Erreur interne - contactez le support |
-| Gonfreville-l'Orcher | `76305` | 2026-08-05 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
