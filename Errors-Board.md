@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/08/2026 à 07:40:15 UTC
+**Dernière mise à jour :** 06/08/2026 à 10:39:50 UTC
 
-**Dernière mise à jour du markdown :** 06/08/2026 à 07:40:15 UTC
+**Dernière mise à jour du markdown :** 06/08/2026 à 10:39:50 UTC
 
 **Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fenouillet | `31182` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Ambarès-et-Lagrave | `33003` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Eysines | `33162` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
@@ -78,7 +79,6 @@
 | Verton | `62849` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurepas | `78383` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fenouillet | `31182` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bouillac | `12030` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
