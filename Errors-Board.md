@@ -1,17 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/08/2026 à 10:06:39 UTC
+**Dernière mise à jour :** 07/08/2026 à 11:45:51 UTC
 
-**Dernière mise à jour du markdown :** 07/08/2026 à 10:06:39 UTC
+**Dernière mise à jour du markdown :** 07/08/2026 à 11:45:51 UTC
 
-**Total :** 87 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lespugue | `31295` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Poullaouen | `29227` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Roubaix | `59512` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
-| Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
