@@ -1,15 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/08/2026 à 07:16:48 UTC
+**Dernière mise à jour :** 07/08/2026 à 08:59:24 UTC
 
-**Dernière mise à jour du markdown :** 07/08/2026 à 07:16:48 UTC
+**Dernière mise à jour du markdown :** 07/08/2026 à 08:59:24 UTC
 
-**Total :** 86 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Roubaix | `59512` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
