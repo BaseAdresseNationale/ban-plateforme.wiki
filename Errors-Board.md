@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/08/2026 à 08:59:24 UTC
+**Dernière mise à jour :** 07/08/2026 à 10:06:39 UTC
 
-**Dernière mise à jour du markdown :** 07/08/2026 à 08:59:24 UTC
+**Dernière mise à jour du markdown :** 07/08/2026 à 10:06:39 UTC
 
 **Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Poullaouen | `29227` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Roubaix | `59512` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
-| Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
@@ -66,7 +67,6 @@
 | Épretot | `76239` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Cuverville | `76206` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
-| Bourges | `18033` | 2026-08-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Notre-Dame-du-Bec | `76477` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-08-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
