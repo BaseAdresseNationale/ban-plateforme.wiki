@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/08/2026 à 00:02:00 UTC
+**Dernière mise à jour :** 07/08/2026 à 03:49:18 UTC
 
-**Dernière mise à jour du markdown :** 07/08/2026 à 00:02:00 UTC
+**Dernière mise à jour du markdown :** 07/08/2026 à 03:49:18 UTC
 
-**Total :** 87 erreurs
+**Total :** 86 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Gonfreville-l'Orcher | `76305` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
@@ -84,12 +89,6 @@
 | Le Havre | `76351` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Nantes | `44109` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Blanquefort | `33056` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Mérignac | `33281` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Sainte-Luce-sur-Loire | `44172` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Couëron | `44047` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
-| Orvault | `44114` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
