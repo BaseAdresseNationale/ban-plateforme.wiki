@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/08/2026 à 17:50:47 UTC
+**Dernière mise à jour :** 07/08/2026 à 18:57:48 UTC
 
-**Dernière mise à jour du markdown :** 07/08/2026 à 17:50:47 UTC
+**Dernière mise à jour du markdown :** 07/08/2026 à 18:57:48 UTC
 
-**Total :** 88 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,8 +15,8 @@
 | Lespugue | `31295` | 2026-08-07 | 🔴 Seuil de suppression dépassé |
 | Poullaouen | `29227` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Roubaix | `59512` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
-| Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Saint-Sébastien-sur-Loire | `44190` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-08-07 | 🔴 Erreur interne - contactez le support |
@@ -86,7 +86,6 @@
 | Châteauvieux | `05037` | 2026-08-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-08-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-08-07 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Ligné | `44082` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Bourdeau | `73050` | 2026-08-06 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-08-06 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
