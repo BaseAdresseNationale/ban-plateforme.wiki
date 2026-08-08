@@ -1,21 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/08/2026 à 01:42:20 UTC
+**Dernière mise à jour :** 08/08/2026 à 03:26:06 UTC
 
-**Dernière mise à jour du markdown :** 08/08/2026 à 01:42:20 UTC
+**Dernière mise à jour du markdown :** 08/08/2026 à 03:26:06 UTC
 
-**Total :** 80 erreurs
+**Total :** 79 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-08 | 🔴 Erreur interne - contactez le support |
 | Pruillé-le-Chétif | `72247` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-08-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montivilliers | `76447` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
 | Angerville-l'Orcher | `76014` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
-| Ambarès-et-Lagrave | `33003` | 2026-08-08 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-08 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gonfreville-l'Orcher | `76305` | 2026-08-08 | 🔴 Seuil de suppression dépassé |
