@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/08/2026 à 01:48:16 UTC
+**Dernière mise à jour :** 09/08/2026 à 03:43:21 UTC
 
-**Dernière mise à jour du markdown :** 09/08/2026 à 01:48:16 UTC
+**Dernière mise à jour du markdown :** 09/08/2026 à 03:43:21 UTC
 
 **Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-09 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 7e Arrondissement | `13207` | 2026-08-09 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-09 | 🔴 Erreur interne - contactez le support |
 | Le Havre | `76351` | 2026-08-09 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-08-09 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-09 | 🔴 Seuil de suppression dépassé |
