@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/08/2026 à 17:51:26 UTC
+**Dernière mise à jour :** 10/08/2026 à 18:57:54 UTC
 
-**Dernière mise à jour du markdown :** 10/08/2026 à 17:51:26 UTC
+**Dernière mise à jour du markdown :** 10/08/2026 à 18:57:54 UTC
 
-**Total :** 86 erreurs
+**Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Mans | `72181` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
+| Drefféac | `44053` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrelatte | `26235` | 2026-08-10 | 🔴 Seuil de suppression dépassé |
@@ -87,7 +89,6 @@
 | Goincourt | `60277` | 2026-08-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-08-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-10 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Montbizot | `72205` | 2026-08-09 | 🔴 Erreur interne - contactez le support |
 | Étainhus | `76250` | 2026-08-09 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
