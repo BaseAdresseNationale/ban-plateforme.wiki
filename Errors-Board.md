@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/08/2026 à 13:09:38 UTC
+**Dernière mise à jour :** 10/08/2026 à 14:58:44 UTC
 
-**Dernière mise à jour du markdown :** 10/08/2026 à 13:09:38 UTC
+**Dernière mise à jour du markdown :** 10/08/2026 à 14:58:44 UTC
 
 **Total :** 86 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrelatte | `26235` | 2026-08-10 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Barneville-Carteret | `50031` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
-| Pierrelatte | `26235` | 2026-08-10 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
 | Blanquefort | `33056` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-08-10 | 🔴 Erreur interne - contactez le support |
