@@ -1,19 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/08/2026 à 16:04:33 UTC
+**Dernière mise à jour :** 11/08/2026 à 17:56:28 UTC
 
-**Dernière mise à jour du markdown :** 11/08/2026 à 16:04:33 UTC
+**Dernière mise à jour du markdown :** 11/08/2026 à 17:56:28 UTC
 
-**Total :** 80 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lesneven | `29124` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pruillé-le-Chétif | `72247` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
@@ -55,8 +56,8 @@
 | Gainneville | `76296` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
-| Hermeville | `76357` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Heuqueville | `76361` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
+| Hermeville | `76357` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
