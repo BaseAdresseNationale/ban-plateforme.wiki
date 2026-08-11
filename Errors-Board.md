@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/08/2026 à 03:44:52 UTC
+**Dernière mise à jour :** 11/08/2026 à 05:09:16 UTC
 
-**Dernière mise à jour du markdown :** 11/08/2026 à 03:44:52 UTC
+**Dernière mise à jour du markdown :** 11/08/2026 à 05:09:16 UTC
 
 **Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrelatte | `26235` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Pierrelatte | `26235` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
