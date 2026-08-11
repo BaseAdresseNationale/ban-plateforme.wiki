@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/08/2026 à 19:06:46 UTC
+**Dernière mise à jour :** 11/08/2026 à 20:44:53 UTC
 
-**Dernière mise à jour du markdown :** 11/08/2026 à 19:06:46 UTC
+**Dernière mise à jour du markdown :** 11/08/2026 à 20:44:53 UTC
 
-**Total :** 81 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Terre-de-Haut | `97131` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Lesneven | `29124` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
