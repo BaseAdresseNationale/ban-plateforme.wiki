@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/08/2026 à 16:02:27 UTC
+**Dernière mise à jour :** 12/08/2026 à 17:56:36 UTC
 
-**Dernière mise à jour du markdown :** 12/08/2026 à 16:02:27 UTC
+**Dernière mise à jour du markdown :** 12/08/2026 à 17:56:36 UTC
 
 **Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-12 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-12 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-12 | 🔴 Seuil de suppression dépassé |
@@ -78,8 +80,6 @@
 | Châteauvieux | `05037` | 2026-08-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Terre-de-Haut | `97131` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Épouville | `76238` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
