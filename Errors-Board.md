@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/08/2026 à 08:17:53 UTC
+**Dernière mise à jour :** 12/08/2026 à 10:05:51 UTC
 
-**Dernière mise à jour du markdown :** 12/08/2026 à 08:17:53 UTC
+**Dernière mise à jour du markdown :** 12/08/2026 à 10:05:51 UTC
 
-**Total :** 81 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -77,7 +77,6 @@
 | Châteauvieux | `05037` | 2026-08-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Terre-de-Haut | `97131` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
-| Lesneven | `29124` | 2026-08-11 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-11 | 🔴 Seuil de suppression dépassé |
