@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 02:03:17 UTC
+**Dernière mise à jour :** 13/08/2026 à 04:50:43 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 02:03:17 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 04:50:43 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
@@ -16,7 +17,6 @@
 | Stains | `93072` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 14e Arrondissement | `13214` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Marseille 11e Arrondissement | `13211` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Terre-de-Haut | `97131` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
