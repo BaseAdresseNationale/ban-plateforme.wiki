@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 06:16:34 UTC
+**Dernière mise à jour :** 13/08/2026 à 08:21:49 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 06:16:34 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 08:21:49 UTC
 
 **Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lespugue | `31295` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -21,7 +22,6 @@
 | Pruillé-le-Chétif | `72247` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Angerville-l'Orcher | `76014` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
-| Lespugue | `31295` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Manéglise | `76404` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
