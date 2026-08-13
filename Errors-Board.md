@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 08:21:49 UTC
+**Dernière mise à jour :** 13/08/2026 à 10:06:55 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 08:21:49 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 10:06:55 UTC
 
-**Total :** 80 erreurs
+**Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Moriviller | `54386` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Lespugue | `31295` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
