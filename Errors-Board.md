@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 11:47:15 UTC
+**Dernière mise à jour :** 13/08/2026 à 13:12:39 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 11:47:15 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 13:12:39 UTC
 
-**Total :** 81 erreurs
+**Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Gladie-Arrive-Munein | `64480` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Moriviller | `54386` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
