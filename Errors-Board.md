@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 04:50:43 UTC
+**Dernière mise à jour :** 13/08/2026 à 06:16:34 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 04:50:43 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 06:16:34 UTC
 
-**Total :** 82 erreurs
+**Total :** 80 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -15,8 +15,6 @@
 | Montivilliers | `76447` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Marseille 14e Arrondissement | `13214` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
-| Marseille 11e Arrondissement | `13211` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Terre-de-Haut | `97131` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
