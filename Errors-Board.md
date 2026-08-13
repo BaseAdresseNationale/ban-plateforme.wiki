@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/08/2026 à 16:03:06 UTC
+**Dernière mise à jour :** 13/08/2026 à 17:56:55 UTC
 
-**Dernière mise à jour du markdown :** 13/08/2026 à 16:03:06 UTC
+**Dernière mise à jour du markdown :** 13/08/2026 à 17:56:55 UTC
 
 **Total :** 82 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Moriviller | `54386` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-13 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-13 | 🔴 Seuil de suppression dépassé |
