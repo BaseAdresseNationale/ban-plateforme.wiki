@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/08/2026 à 11:43:29 UTC
+**Dernière mise à jour :** 14/08/2026 à 13:07:28 UTC
 
-**Dernière mise à jour du markdown :** 14/08/2026 à 11:43:29 UTC
+**Dernière mise à jour du markdown :** 14/08/2026 à 13:07:28 UTC
 
 **Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-14 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,7 +17,6 @@
 | Montivilliers | `76447` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
