@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/08/2026 à 16:53:26 UTC
+**Dernière mise à jour :** 14/08/2026 à 17:52:56 UTC
 
-**Dernière mise à jour du markdown :** 14/08/2026 à 16:53:26 UTC
+**Dernière mise à jour du markdown :** 14/08/2026 à 17:52:56 UTC
 
 **Total :** 81 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Stains | `93072` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-08-14 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Stains | `93072` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-08-14 | 🔴 Erreur interne - contactez le support |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
