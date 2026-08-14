@@ -1,13 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/08/2026 à 18:54:47 UTC
+**Dernière mise à jour :** 14/08/2026 à 19:48:58 UTC
 
-**Dernière mise à jour du markdown :** 14/08/2026 à 18:54:47 UTC
+**Dernière mise à jour du markdown :** 14/08/2026 à 19:48:58 UTC
 
-**Total :** 89 erreurs
+**Total :** 100 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Fulgent | `85215` | 2026-08-14 | 🔴 Erreur interne - contactez le support |
+| Yvré-l'Évêque | `72386` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Trangé | `72360` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Sargé-lès-le-Mans | `72328` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Saint-Saturnin | `72320` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Saint-Georges-du-Bois | `72280` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Ruaudin | `72260` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Rouillon | `72257` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Pruillé-le-Chétif | `72247` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Mulsanne | `72213` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| La Milesse | `72198` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Le Mans | `72181` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Coulaines | `72095` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Chaufour-Notre-Dame | `72073` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Aubin | `72065` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
@@ -29,7 +41,6 @@
 | Saint-Laurent-de-Brèvedent | `76596` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Angerville-l'Orcher | `76014` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
