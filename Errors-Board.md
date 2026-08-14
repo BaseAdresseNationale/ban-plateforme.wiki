@@ -1,13 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/08/2026 à 17:52:56 UTC
+**Dernière mise à jour :** 14/08/2026 à 18:54:47 UTC
 
-**Dernière mise à jour du markdown :** 14/08/2026 à 17:52:56 UTC
+**Dernière mise à jour du markdown :** 14/08/2026 à 18:54:47 UTC
 
-**Total :** 81 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Coulaines | `72095` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Chaufour-Notre-Dame | `72073` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| La Chapelle-Saint-Aubin | `72065` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Champagné | `72054` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Arnage | `72008` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Allonnes | `72003` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Aigné | `72001` | 2026-08-14 | 🔴 Seuil de suppression dépassé |
+| Lavau-sur-Loire | `44080` | 2026-08-14 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
