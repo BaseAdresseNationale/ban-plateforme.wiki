@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/08/2026 à 05:24:55 UTC
+**Dernière mise à jour :** 15/08/2026 à 06:38:27 UTC
 
-**Dernière mise à jour du markdown :** 15/08/2026 à 05:24:55 UTC
+**Dernière mise à jour du markdown :** 15/08/2026 à 06:38:27 UTC
 
-**Total :** 101 erreurs
+**Total :** 100 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -34,7 +34,6 @@
 | Castetner | `64179` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Marseille 12e Arrondissement | `13212` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
 | Montivilliers | `76447` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
