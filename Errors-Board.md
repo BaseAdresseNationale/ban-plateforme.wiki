@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/08/2026 à 16:24:28 UTC
+**Dernière mise à jour :** 15/08/2026 à 17:20:13 UTC
 
-**Dernière mise à jour du markdown :** 15/08/2026 à 16:24:28 UTC
+**Dernière mise à jour du markdown :** 15/08/2026 à 17:20:13 UTC
 
 **Total :** 100 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
 | Le Taillan-Médoc | `33519` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -30,8 +32,6 @@
 | Allonnes | `72003` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Arnage | `72008` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Aigné | `72001` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montivilliers | `76447` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
