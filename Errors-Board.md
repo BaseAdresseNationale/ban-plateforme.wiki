@@ -1,13 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/08/2026 à 18:29:52 UTC
+**Dernière mise à jour :** 15/08/2026 à 19:20:51 UTC
 
-**Dernière mise à jour du markdown :** 15/08/2026 à 18:29:52 UTC
+**Dernière mise à jour du markdown :** 15/08/2026 à 19:20:51 UTC
 
-**Total :** 100 erreurs
+**Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ruaudin | `72260` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Rouillon | `72257` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Le Mans | `72181` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Coulaines | `72095` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| La Chapelle-Saint-Aubin | `72065` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Champagné | `72054` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Arnage | `72008` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Allonnes | `72003` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
+| Aigné | `72001` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
@@ -19,19 +29,10 @@
 | Sargé-lès-le-Mans | `72328` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Saturnin | `72320` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Georges-du-Bois | `72280` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Ruaudin | `72260` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Rouillon | `72257` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Pruillé-le-Chétif | `72247` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Le Mans | `72181` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Mulsanne | `72213` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | La Milesse | `72198` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Chaufour-Notre-Dame | `72073` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Coulaines | `72095` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| La Chapelle-Saint-Aubin | `72065` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Champagné | `72054` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Allonnes | `72003` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Arnage | `72008` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
-| Aigné | `72001` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Le Havre | `76351` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Montivilliers | `76447` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
