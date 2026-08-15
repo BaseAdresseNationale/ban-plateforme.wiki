@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/08/2026 à 02:51:56 UTC
+**Dernière mise à jour :** 15/08/2026 à 03:39:09 UTC
 
-**Dernière mise à jour du markdown :** 15/08/2026 à 02:51:56 UTC
+**Dernière mise à jour du markdown :** 15/08/2026 à 03:39:09 UTC
 
-**Total :** 100 erreurs
+**Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
+| Le Taillan-Médoc | `33519` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Yvré-l'Évêque | `72386` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
@@ -33,7 +35,6 @@
 | Le Havre | `76351` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 12e Arrondissement | `13212` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-08-15 | 🔴 Erreur interne - contactez le support |
 | Montivilliers | `76447` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-15 | 🔴 Seuil de suppression dépassé |
