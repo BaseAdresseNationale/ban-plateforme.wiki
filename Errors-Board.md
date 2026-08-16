@@ -1,25 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/08/2026 à 18:29:14 UTC
+**Dernière mise à jour :** 16/08/2026 à 19:20:46 UTC
 
-**Dernière mise à jour du markdown :** 16/08/2026 à 18:29:14 UTC
+**Dernière mise à jour du markdown :** 16/08/2026 à 19:20:46 UTC
 
 **Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ruaudin | `72260` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
+| Rouillon | `72257` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
+| Le Mans | `72181` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
+| Aigné | `72001` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Val-de-Meuse | `52332` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Mans | `72181` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Rouillon | `72257` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Ruaudin | `72260` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Coulaines | `72095` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Champagné | `72054` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Aubin | `72065` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Aigné | `72001` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Arnage | `72008` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Allonnes | `72003` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Maurepas | `78383` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
