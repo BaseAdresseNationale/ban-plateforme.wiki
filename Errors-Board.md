@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/08/2026 à 05:29:00 UTC
+**Dernière mise à jour :** 16/08/2026 à 06:40:14 UTC
 
-**Dernière mise à jour du markdown :** 16/08/2026 à 05:29:00 UTC
+**Dernière mise à jour du markdown :** 16/08/2026 à 06:40:14 UTC
 
-**Total :** 101 erreurs
+**Total :** 100 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -21,7 +21,6 @@
 | Allonnes | `72003` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Marseille 13e Arrondissement | `13213` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Yvré-l'Évêque | `72386` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Coignières | `78168` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
