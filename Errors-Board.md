@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/08/2026 à 17:19:19 UTC
+**Dernière mise à jour :** 16/08/2026 à 18:29:14 UTC
 
-**Dernière mise à jour du markdown :** 16/08/2026 à 17:19:19 UTC
+**Dernière mise à jour du markdown :** 16/08/2026 à 18:29:14 UTC
 
-**Total :** 100 erreurs
+**Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Val-de-Meuse | `52332` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
