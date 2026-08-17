@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/08/2026 à 07:54:48 UTC
+**Dernière mise à jour :** 17/08/2026 à 08:44:04 UTC
 
-**Dernière mise à jour du markdown :** 17/08/2026 à 07:54:48 UTC
+**Dernière mise à jour du markdown :** 17/08/2026 à 08:44:04 UTC
 
-**Total :** 101 erreurs
+**Total :** 102 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sérignan | `34299` | 2026-08-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Yvré-l'Évêque | `72386` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Aubin | `72065` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Coulaines | `72095` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
