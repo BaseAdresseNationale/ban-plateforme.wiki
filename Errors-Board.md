@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/08/2026 à 12:44:30 UTC
+**Dernière mise à jour :** 17/08/2026 à 13:39:12 UTC
 
-**Dernière mise à jour du markdown :** 17/08/2026 à 12:44:30 UTC
+**Dernière mise à jour du markdown :** 17/08/2026 à 13:39:12 UTC
 
 **Total :** 102 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-08-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Yvré-l'Évêque | `72386` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Aubin | `72065` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
@@ -27,7 +28,6 @@
 | La Milesse | `72198` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Chaufour-Notre-Dame | `72073` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lespugue | `31295` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
