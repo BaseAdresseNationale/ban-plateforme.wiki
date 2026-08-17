@@ -1,14 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/08/2026 à 06:56:31 UTC
+**Dernière mise à jour :** 17/08/2026 à 07:54:48 UTC
 
-**Dernière mise à jour du markdown :** 17/08/2026 à 06:56:31 UTC
+**Dernière mise à jour du markdown :** 17/08/2026 à 07:54:48 UTC
 
-**Total :** 102 erreurs
+**Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Martignas-sur-Jalle | `33273` | 2026-08-17 | 🔴 Erreur interne - contactez le support |
 | Yvré-l'Évêque | `72386` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Saint-Aubin | `72065` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
 | Coulaines | `72095` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
