@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/08/2026 à 18:39:56 UTC
+**Dernière mise à jour :** 17/08/2026 à 19:28:12 UTC
 
-**Dernière mise à jour du markdown :** 17/08/2026 à 18:39:56 UTC
+**Dernière mise à jour du markdown :** 17/08/2026 à 19:28:12 UTC
 
-**Total :** 101 erreurs
+**Total :** 102 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Mans | `72181` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
+| Aigné | `72001` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
+| Ruillé-Froid-Fonds | `53193` | 2026-08-17 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -98,11 +102,8 @@
 | Corancy | `58082` | 2026-08-17 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ruaudin | `72260` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Rouillon | `72257` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Le Mans | `72181` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Aigné | `72001` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
