@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/08/2026 à 16:27:52 UTC
+**Dernière mise à jour :** 17/08/2026 à 17:26:50 UTC
 
-**Dernière mise à jour du markdown :** 17/08/2026 à 16:27:52 UTC
+**Dernière mise à jour du markdown :** 17/08/2026 à 17:26:50 UTC
 
-**Total :** 102 erreurs
+**Total :** 101 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-08-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Yvré-l'Évêque | `72386` | 2026-08-17 | 🔴 Seuil de suppression dépassé |
@@ -101,9 +103,6 @@
 | Rouillon | `72257` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Le Mans | `72181` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
 | Aigné | `72001` | 2026-08-16 | 🔴 Seuil de suppression dépassé |
-| Val-de-Meuse | `52332` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-16 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
