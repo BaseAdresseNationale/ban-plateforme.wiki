@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/08/2026 à 18:38:38 UTC
+**Dernière mise à jour :** 18/08/2026 à 19:27:55 UTC
 
-**Dernière mise à jour du markdown :** 18/08/2026 à 18:38:38 UTC
+**Dernière mise à jour du markdown :** 18/08/2026 à 19:27:55 UTC
 
-**Total :** 58 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Préaux | `53184` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Manéglise | `76404` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
@@ -39,7 +41,6 @@
 | Stains | `93072` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrelatte | `26235` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Ambarès-et-Lagrave | `33003` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-08-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
