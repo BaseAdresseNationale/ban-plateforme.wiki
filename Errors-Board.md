@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/08/2026 à 05:30:11 UTC
+**Dernière mise à jour :** 18/08/2026 à 06:43:42 UTC
 
-**Dernière mise à jour du markdown :** 18/08/2026 à 05:30:11 UTC
+**Dernière mise à jour du markdown :** 18/08/2026 à 06:43:42 UTC
 
-**Total :** 103 erreurs
+**Total :** 102 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -16,7 +16,6 @@
 | Castetner | `64179` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-08-18 | 🔴 districtID manquant - Consulter rapport de validation |
-| Marseille 10e Arrondissement | `13210` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Ruaudin | `72260` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Rouillon | `72257` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
