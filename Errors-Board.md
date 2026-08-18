@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/08/2026 à 02:55:42 UTC
+**Dernière mise à jour :** 18/08/2026 à 03:46:09 UTC
 
-**Dernière mise à jour du markdown :** 18/08/2026 à 02:55:42 UTC
+**Dernière mise à jour du markdown :** 18/08/2026 à 03:46:09 UTC
 
-**Total :** 102 erreurs
+**Total :** 103 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ambarès-et-Lagrave | `33003` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Mans | `72181` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Aigné | `72001` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
