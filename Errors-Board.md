@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/08/2026 à 21:24:40 UTC
+**Dernière mise à jour :** 18/08/2026 à 22:23:55 UTC
 
-**Dernière mise à jour du markdown :** 18/08/2026 à 21:24:40 UTC
+**Dernière mise à jour du markdown :** 18/08/2026 à 22:23:55 UTC
 
-**Total :** 60 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Briec | `29020` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Guilers | `29069` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Préaux | `53184` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
