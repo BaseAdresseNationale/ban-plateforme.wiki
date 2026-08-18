@@ -1,44 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/08/2026 à 11:25:18 UTC
+**Dernière mise à jour :** 18/08/2026 à 12:47:38 UTC
 
-**Dernière mise à jour du markdown :** 18/08/2026 à 11:25:18 UTC
+**Dernière mise à jour du markdown :** 18/08/2026 à 12:47:38 UTC
 
-**Total :** 101 erreurs
+**Total :** 84 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrelatte | `26235` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Ambarès-et-Lagrave | `33003` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Aigné | `72001` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sérignan | `34299` | 2026-08-18 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-08-18 | 🔴 Erreur interne - contactez le support |
-| Ruaudin | `72260` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Rouillon | `72257` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Coulaines | `72095` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Champagné | `72054` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Arnage | `72008` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| La Chapelle-Saint-Aubin | `72065` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Allonnes | `72003` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Maurepas | `78383` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Havre | `76351` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Yvré-l'Évêque | `72386` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Coignières | `78168` | 2026-08-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Trangé | `72360` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Sargé-lès-le-Mans | `72328` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Saint-Saturnin | `72320` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Saint-Georges-du-Bois | `72280` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Pruillé-le-Chétif | `72247` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Mulsanne | `72213` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| La Milesse | `72198` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Chaufour-Notre-Dame | `72073` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
-| Pierrelatte | `26235` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Bordeaux-Saint-Clair | `76117` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-18 | 🔴 Seuil de suppression dépassé |
