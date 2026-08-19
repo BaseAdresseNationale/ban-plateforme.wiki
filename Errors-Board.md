@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/08/2026 à 12:48:10 UTC
+**Dernière mise à jour :** 19/08/2026 à 13:43:57 UTC
 
-**Dernière mise à jour du markdown :** 19/08/2026 à 12:48:10 UTC
+**Dernière mise à jour du markdown :** 19/08/2026 à 13:43:57 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maubourguet | `65304` | 2026-08-19 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -39,7 +40,6 @@
 | Saint-Romain-de-Colbosc | `76647` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrelatte | `26235` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-08-19 | 🔴 Erreur interne - contactez le support |
 | Sérignan | `34299` | 2026-08-19 | 🔴 districtID manquant - Consulter rapport de validation |
