@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/08/2026 à 18:35:47 UTC
+**Dernière mise à jour :** 19/08/2026 à 19:25:42 UTC
 
-**Dernière mise à jour du markdown :** 19/08/2026 à 18:35:47 UTC
+**Dernière mise à jour du markdown :** 19/08/2026 à 19:25:42 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Maur-des-Fossés | `94068` | 2026-08-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Tilleul | `76693` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
