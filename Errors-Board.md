@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/08/2026 à 13:43:57 UTC
+**Dernière mise à jour :** 19/08/2026 à 14:34:04 UTC
 
-**Dernière mise à jour du markdown :** 19/08/2026 à 13:43:57 UTC
+**Dernière mise à jour du markdown :** 19/08/2026 à 14:34:04 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Maur-des-Fossés | `94068` | 2026-08-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Maubourguet | `65304` | 2026-08-19 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-08-19 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
