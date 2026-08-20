@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 14:36:17 UTC
+**Dernière mise à jour :** 20/08/2026 à 15:34:01 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 14:36:17 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 15:34:01 UTC
 
-**Total :** 60 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Vignoc | `35356` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
+| Fenouillet | `31182` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Vincennes | `94080` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Lespugue | `31295` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
@@ -49,7 +51,6 @@
 | Maurepas | `78383` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
-| Fenouillet | `31182` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
