@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 02:56:45 UTC
+**Dernière mise à jour :** 20/08/2026 à 03:50:16 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 02:56:45 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 03:50:16 UTC
 
-**Total :** 61 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -13,8 +13,6 @@
 | Castetner | `64179` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Maur-des-Fossés | `94068` | 2026-08-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bègles | `33039` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
-| Pessac | `33318` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
