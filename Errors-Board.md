@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 07:40:52 UTC
+**Dernière mise à jour :** 20/08/2026 à 08:39:01 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 07:40:52 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 08:39:01 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lespugue | `31295` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -49,7 +50,6 @@
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Lespugue | `31295` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
