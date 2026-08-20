@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 15:34:01 UTC
+**Dernière mise à jour :** 20/08/2026 à 16:35:30 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 15:34:01 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 16:35:30 UTC
 
-**Total :** 61 erreurs
+**Total :** 62 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Aussois | `73023` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Vignoc | `35356` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-20 | 🔴 districtID manquant - Consulter rapport de validation |
