@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 17:29:20 UTC
+**Dernière mise à jour :** 20/08/2026 à 18:39:07 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 17:29:20 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 18:39:07 UTC
 
-**Total :** 62 erreurs
+**Total :** 64 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Montézic | `12151` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
+| Crépy | `02238` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Aussois | `73023` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Vignoc | `35356` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
