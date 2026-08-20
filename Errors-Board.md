@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/08/2026 à 18:39:07 UTC
+**Dernière mise à jour :** 20/08/2026 à 19:31:32 UTC
 
-**Dernière mise à jour du markdown :** 20/08/2026 à 18:39:07 UTC
+**Dernière mise à jour du markdown :** 20/08/2026 à 19:31:32 UTC
 
-**Total :** 64 erreurs
+**Total :** 65 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Machecoul-Saint-Même | `44087` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Montézic | `12151` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
 | Crépy | `02238` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Aussois | `73023` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
@@ -16,7 +18,6 @@
 | Lieuran-lès-Béziers | `34139` | 2026-08-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Vincennes | `94080` | 2026-08-20 | 🔴 Erreur interne - contactez le support |
 | Lespugue | `31295` | 2026-08-20 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
