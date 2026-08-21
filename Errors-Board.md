@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/08/2026 à 09:36:41 UTC
+**Dernière mise à jour :** 21/08/2026 à 10:30:44 UTC
 
-**Dernière mise à jour du markdown :** 21/08/2026 à 09:36:41 UTC
+**Dernière mise à jour du markdown :** 21/08/2026 à 10:30:44 UTC
 
-**Total :** 60 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Les Brouzils | `85038` | 2026-08-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Montézic | `12151` | 2026-08-21 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-08-21 | 🔴 Seuil de suppression dépassé |
