@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/08/2026 à 02:54:21 UTC
+**Dernière mise à jour :** 22/08/2026 à 03:41:42 UTC
 
-**Dernière mise à jour du markdown :** 22/08/2026 à 02:54:21 UTC
+**Dernière mise à jour du markdown :** 22/08/2026 à 03:41:42 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Médard-en-Jalles | `33449` | 2026-08-22 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-08-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-22 | 🔴 Erreur interne - contactez le support |
