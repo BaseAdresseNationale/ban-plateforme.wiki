@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/08/2026 à 18:30:27 UTC
+**Dernière mise à jour :** 23/08/2026 à 19:21:45 UTC
 
-**Dernière mise à jour du markdown :** 23/08/2026 à 18:30:27 UTC
+**Dernière mise à jour du markdown :** 23/08/2026 à 19:21:45 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Chapelle-Heulin | `44032` | 2026-08-23 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
