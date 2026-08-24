@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/08/2026 à 08:01:25 UTC
+**Dernière mise à jour :** 24/08/2026 à 09:48:41 UTC
 
-**Dernière mise à jour du markdown :** 24/08/2026 à 08:01:25 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 09:48:41 UTC
 
-**Total :** 58 erreurs
+**Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Tampon | `97422` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
 | Pierrelatte | `26235` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
