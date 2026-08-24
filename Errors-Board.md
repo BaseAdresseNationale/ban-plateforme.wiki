@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/08/2026 à 18:40:07 UTC
+**Dernière mise à jour :** 24/08/2026 à 19:29:53 UTC
 
-**Dernière mise à jour du markdown :** 24/08/2026 à 18:40:07 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 19:29:53 UTC
 
 **Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Girouard | `85099` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ney | `39389` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Blaesheim | `67049` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
@@ -29,8 +31,6 @@
 | Goincourt | `60277` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-24 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| La Chapelle-Heulin | `44032` | 2026-08-23 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-23 | 🔴 districtID manquant - Consulter rapport de validation |
