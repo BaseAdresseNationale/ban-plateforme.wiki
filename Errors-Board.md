@@ -1,13 +1,31 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/08/2026 à 23:21:15 UTC
+**Dernière mise à jour :** 24/08/2026 à 01:20:11 UTC
 
-**Dernière mise à jour du markdown :** 23/08/2026 à 23:21:15 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 01:20:11 UTC
 
-**Total :** 60 erreurs
+**Total :** 58 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrelatte | `26235` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Sérignan | `34299` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Gladie-Arrive-Munein | `64480` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Maurepas | `78383` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coignières | `78168` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Terre-de-Haut | `97131` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Avrillé | `49015` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sète | `34301` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Verton | `62849` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Parçay-Meslay | `37179` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Uze | `26332` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Galmier | `42222` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Croutelle | `86088` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Coarraze | `64191` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Élie | `97358` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
+| Goincourt | `60277` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Châteauvieux | `05037` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Corancy | `58082` | 2026-08-24 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | La Chapelle-Heulin | `44032` | 2026-08-23 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -41,27 +59,7 @@
 | Saint-Romain-de-Colbosc | `76647` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Saint-Vigor-d'Ymonville | `76657` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Octeville-sur-Mer | `76481` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Montivilliers | `76447` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Pierrelatte | `26235` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Sérignan | `34299` | 2026-08-23 | 🔴 districtID manquant - Consulter rapport de validation |
-| Le Havre | `76351` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Maurepas | `78383` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Coignières | `78168` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Avrillé | `49015` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Terre-de-Haut | `97131` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Saint-Gladie-Arrive-Munein | `64480` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Verton | `62849` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Sète | `34301` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Uze | `26332` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Croutelle | `86088` | 2026-08-23 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Galmier | `42222` | 2026-08-23 | 🔴 districtID manquant - Consulter rapport de validation |
-| Coarraze | `64191` | 2026-08-23 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Élie | `97358` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Corancy | `58082` | 2026-08-23 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Châteauvieux | `05037` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-08-22 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
