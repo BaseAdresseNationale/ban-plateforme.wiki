@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/08/2026 à 21:29:41 UTC
+**Dernière mise à jour :** 24/08/2026 à 22:26:33 UTC
 
-**Dernière mise à jour du markdown :** 24/08/2026 à 21:29:41 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 22:26:33 UTC
 
 **Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Briec | `29020` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Le Girouard | `85099` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ney | `39389` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
@@ -37,7 +38,6 @@
 | Lespugue | `31295` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Briec | `29020` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-08-23 | 🔴 Seuil de suppression dépassé |
