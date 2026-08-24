@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/08/2026 à 09:48:41 UTC
+**Dernière mise à jour :** 24/08/2026 à 10:37:23 UTC
 
-**Dernière mise à jour du markdown :** 24/08/2026 à 09:48:41 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 10:37:23 UTC
 
 **Total :** 59 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Tampon | `97422` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
 | Pierrelatte | `26235` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -18,7 +19,6 @@
 | Avrillé | `49015` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Uze | `26332` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
 | Croutelle | `86088` | 2026-08-24 | 🔴 districtID manquant - Consulter rapport de validation |
