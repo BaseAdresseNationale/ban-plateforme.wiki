@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/08/2026 à 12:51:28 UTC
+**Dernière mise à jour :** 24/08/2026 à 13:51:50 UTC
 
-**Dernière mise à jour du markdown :** 24/08/2026 à 12:51:28 UTC
+**Dernière mise à jour du markdown :** 24/08/2026 à 13:51:50 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ney | `39389` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Tampon | `97422` | 2026-08-24 | 🔴 Erreur interne - contactez le support |
 | Pierrelatte | `26235` | 2026-08-24 | 🔴 Seuil de suppression dépassé |
