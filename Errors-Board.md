@@ -1,18 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/08/2026 à 02:58:45 UTC
+**Dernière mise à jour :** 25/08/2026 à 03:53:40 UTC
 
-**Dernière mise à jour du markdown :** 25/08/2026 à 02:58:45 UTC
+**Dernière mise à jour du markdown :** 25/08/2026 à 03:53:40 UTC
 
-**Total :** 61 erreurs
+**Total :** 66 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Orvault | `44114` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ney | `39389` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Blanquefort | `33056` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
