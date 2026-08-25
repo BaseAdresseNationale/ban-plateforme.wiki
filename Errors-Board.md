@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/08/2026 à 12:48:41 UTC
+**Dernière mise à jour :** 25/08/2026 à 13:50:35 UTC
 
-**Dernière mise à jour du markdown :** 25/08/2026 à 12:48:41 UTC
+**Dernière mise à jour du markdown :** 25/08/2026 à 13:50:35 UTC
 
 **Total :** 67 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sainte-Adresse | `76552` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
+| Épouville | `76238` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Privas | `07186` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Ney | `39389` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Orvault | `44114` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
@@ -37,8 +39,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Gainneville | `76296` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
-| Sainte-Adresse | `76552` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
-| Épouville | `76238` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Cauville-sur-Mer | `76167` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Saint-Vincent-Cramesnil | `76658` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
