@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/08/2026 à 11:27:52 UTC
+**Dernière mise à jour :** 25/08/2026 à 12:48:41 UTC
 
-**Dernière mise à jour du markdown :** 25/08/2026 à 11:27:52 UTC
+**Dernière mise à jour du markdown :** 25/08/2026 à 12:48:41 UTC
 
-**Total :** 66 erreurs
+**Total :** 67 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Privas | `07186` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Ney | `39389` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Orvault | `44114` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
