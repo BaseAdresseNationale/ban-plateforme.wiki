@@ -1,20 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/08/2026 à 18:39:44 UTC
+**Dernière mise à jour :** 25/08/2026 à 19:31:58 UTC
 
-**Dernière mise à jour du markdown :** 25/08/2026 à 18:39:44 UTC
+**Dernière mise à jour du markdown :** 25/08/2026 à 19:31:58 UTC
 
-**Total :** 60 erreurs
+**Total :** 61 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Vaas | `72364` | 2026-08-25 | 🔴 Erreur interne - contactez le support |
 | Mûrs-Erigné | `49223` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Ney | `39389` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Briec | `29020` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-25 | 🔴 districtID manquant - Consulter rapport de validation |
