@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/08/2026 à 16:37:41 UTC
+**Dernière mise à jour :** 25/08/2026 à 17:31:58 UTC
 
-**Dernière mise à jour du markdown :** 25/08/2026 à 16:37:41 UTC
+**Dernière mise à jour du markdown :** 25/08/2026 à 17:31:58 UTC
 
-**Total :** 59 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mûrs-Erigné | `49223` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-08-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-08-25 | 🔴 Seuil de suppression dépassé |
