@@ -1,16 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 11:30:03 UTC
+**Dernière mise à jour :** 26/08/2026 à 12:52:55 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 11:30:03 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 12:52:55 UTC
 
-**Total :** 94 erreurs
+**Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Loctudy | `29135` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Le Subdray | `18255` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Croutelle | `86088` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Loctudy | `29135` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
@@ -90,7 +92,6 @@
 | Terre-de-Haut | `97131` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Croutelle | `86088` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
