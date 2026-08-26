@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 16:17:42 UTC
+**Dernière mise à jour :** 26/08/2026 à 19:03:05 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 16:17:42 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 19:03:05 UTC
 
-**Total :** 95 erreurs
+**Total :** 96 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Montmirail | `72208` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
 | Stains | `93072` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -47,7 +49,6 @@
 | Saint-Louis-de-Montferrand | `33434` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Artigues-près-Bordeaux | `33013` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Bassens | `33032` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
