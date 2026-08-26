@@ -1,13 +1,46 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 03:04:59 UTC
+**Dernière mise à jour :** 26/08/2026 à 04:39:43 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 03:04:59 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 04:39:43 UTC
 
-**Total :** 60 erreurs
+**Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Le Bouscat | `33069` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Blanquefort | `33056` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Ambarès-et-Lagrave | `33003` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Villenave-d'Ornon | `33550` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Sébastien-sur-Loire | `44190` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Cenon | `33119` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Couëron | `44047` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Carbon-Blanc | `33096` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Floirac | `33167` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Bouguenais | `44020` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
+| Le Haillan | `33200` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Ambès | `33004` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Talence | `33522` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Martignas-sur-Jalle | `33273` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Le Taillan-Médoc | `33519` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Aubin-de-Médoc | `33376` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Gradignan | `33192` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Bouliac | `33065` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Parempuyre | `33312` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Mérignac | `33281` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Pessac | `33318` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Médard-en-Jalles | `33449` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Bruges | `33075` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Lormont | `33249` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Vincent-de-Paul | `33487` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Louis-de-Montferrand | `33434` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Artigues-près-Bordeaux | `33013` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
+| Bassens | `33032` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
