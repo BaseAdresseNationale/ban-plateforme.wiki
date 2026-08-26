@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 12:52:55 UTC
+**Dernière mise à jour :** 26/08/2026 à 13:54:41 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 12:52:55 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 13:54:41 UTC
 
 **Total :** 95 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Mourenx | `64410` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -54,7 +55,6 @@
 | Ney | `39389` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Briec | `29020` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Stains | `93072` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
