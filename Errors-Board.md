@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 09:41:40 UTC
+**Dernière mise à jour :** 26/08/2026 à 10:35:14 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 09:41:40 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 10:35:14 UTC
 
-**Total :** 93 erreurs
+**Total :** 94 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Loctudy | `29135` | 2026-08-26 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Bouscat | `33069` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
