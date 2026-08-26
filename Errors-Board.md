@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/08/2026 à 06:50:42 UTC
+**Dernière mise à jour :** 26/08/2026 à 07:46:50 UTC
 
-**Dernière mise à jour du markdown :** 26/08/2026 à 06:50:42 UTC
+**Dernière mise à jour du markdown :** 26/08/2026 à 07:46:50 UTC
 
 **Total :** 93 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Bouscat | `33069` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Blanquefort | `33056` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
@@ -52,8 +54,6 @@
 | Stains | `93072` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-26 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Manéglise | `76404` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
 | Le Tilleul | `76693` | 2026-08-26 | 🔴 Seuil de suppression dépassé |
