@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/08/2026 à 04:20:40 UTC
+**Dernière mise à jour :** 27/08/2026 à 16:10:04 UTC
 
-**Dernière mise à jour du markdown :** 27/08/2026 à 04:20:40 UTC
+**Dernière mise à jour du markdown :** 27/08/2026 à 16:10:04 UTC
 
-**Total :** 88 erreurs
+**Total :** 65 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Oudalle | `76489` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
+| Vergetot | `76734` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
+| Saint-Vincent-Cramesnil | `76658` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Villenave-d'Ornon | `33550` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
@@ -39,43 +44,15 @@
 | Stains | `93072` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-08-27 | 🔴 districtID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sainte-Adresse | `76552` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Épouville | `76238` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Ney | `39389` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-27 | 🔴 districtID manquant - Consulter rapport de validation |
-| Manéglise | `76404` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Harfleur | `76341` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Le Tilleul | `76693` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Sainte-Marie-au-Bosc | `76609` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Fontaine-la-Mallet | `76270` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Étretat | `76254` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Fontenay | `76275` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Gommerville | `76303` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Gainneville | `76296` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Cauville-sur-Mer | `76167` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Saint-Martin-du-Bec | `76615` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Saint-Vincent-Cramesnil | `76658` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Rolleville | `76534` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Bordeaux-Saint-Clair | `76117` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Saint-Aubin-Routot | `76563` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Sainneville | `76551` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Les Trois-Pierres | `76714` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Saint-Romain-de-Colbosc | `76647` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Octeville-sur-Mer | `76481` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Saint-Vigor-d'Ymonville | `76657` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Montivilliers | `76447` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Mannevillette | `76409` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-08-27 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-08-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Maurepas | `78383` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-08-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
