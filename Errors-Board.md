@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/08/2026 à 13:54:20 UTC
+**Dernière mise à jour :** 28/08/2026 à 23:26:53 UTC
 
-**Dernière mise à jour du markdown :** 28/08/2026 à 13:54:20 UTC
+**Dernière mise à jour du markdown :** 28/08/2026 à 23:26:53 UTC
 
-**Total :** 72 erreurs
+**Total :** 73 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Pouillé-les-Côteaux | `44134` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
+| Avrillé | `49015` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
@@ -21,9 +26,6 @@
 | Tours | `37261` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
 | Parçay-Meslay | `37179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Boulogne-sur-Mer | `62160` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
 | Mérignac | `33281` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Gradignan | `33192` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
@@ -64,7 +66,6 @@
 | Lespugue | `31295` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-08-28 | 🔴 districtID manquant - Consulter rapport de validation |
-| Avrillé | `49015` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
