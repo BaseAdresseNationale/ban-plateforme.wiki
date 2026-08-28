@@ -1,20 +1,29 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/08/2026 à 01:18:52 UTC
+**Dernière mise à jour :** 28/08/2026 à 13:54:20 UTC
 
-**Dernière mise à jour du markdown :** 28/08/2026 à 01:18:52 UTC
+**Dernière mise à jour du markdown :** 28/08/2026 à 13:54:20 UTC
 
-**Total :** 66 erreurs
+**Total :** 72 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pierrefiques | `76501` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Vergetot | `76734` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Bénouville | `76079` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Beaurepaire | `76064` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Anglesqueville-l'Esneval | `76017` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Graimbouville | `76314` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Fongueusemare | `76268` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Oudalle | `76489` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
+| Stains | `93072` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Vieux-Vy-sur-Couesnon | `35355` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
+| Tours | `37261` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
+| Parçay-Meslay | `37179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Oudalle | `76489` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
-| Vergetot | `76734` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
-| Saint-Vincent-Cramesnil | `76658` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Boulogne-sur-Mer | `62160` | 2026-08-28 | 🔴 Erreur interne - contactez le support |
 | Mérignac | `33281` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Gradignan | `33192` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
@@ -43,11 +52,9 @@
 | Parempuyre | `33312` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Saint-Vincent-de-Paul | `33487` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-08-28 | 🔴 districtID manquant - Consulter rapport de validation |
-| Parçay-Meslay | `37179` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Ney | `39389` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -55,7 +62,6 @@
 | Maurepas | `78383` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lieuran-lès-Béziers | `34139` | 2026-08-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
-| Étainhus | `76250` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-08-28 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-08-28 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-08-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
