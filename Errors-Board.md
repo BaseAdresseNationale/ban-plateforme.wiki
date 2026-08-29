@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/08/2026 à 06:02:10 UTC
+**Dernière mise à jour :** 29/08/2026 à 12:59:05 UTC
 
-**Dernière mise à jour du markdown :** 29/08/2026 à 06:02:10 UTC
+**Dernière mise à jour du markdown :** 29/08/2026 à 12:59:05 UTC
 
-**Total :** 69 erreurs
+**Total :** 70 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Assérac | `44006` | 2026-08-29 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
