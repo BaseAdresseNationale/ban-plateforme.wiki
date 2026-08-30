@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/08/2026 à 15:11:02 UTC
+**Dernière mise à jour :** 30/08/2026 à 19:05:29 UTC
 
-**Dernière mise à jour du markdown :** 30/08/2026 à 15:11:02 UTC
+**Dernière mise à jour du markdown :** 30/08/2026 à 19:05:29 UTC
 
 **Total :** 70 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-08-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Taillan-Médoc | `33519` | 2026-08-30 | 🔴 Seuil de suppression dépassé |
 | Bassens | `33032` | 2026-08-30 | 🔴 Seuil de suppression dépassé |
 | Ambès | `33004` | 2026-08-30 | 🔴 Seuil de suppression dépassé |
@@ -45,9 +48,6 @@
 | Saint-Élie | `97358` | 2026-08-30 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2026-08-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-08-30 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Les Brouzils | `85038` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Assérac | `44006` | 2026-08-29 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-08-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrefiques | `76501` | 2026-08-29 | 🔴 Seuil de suppression dépassé |
