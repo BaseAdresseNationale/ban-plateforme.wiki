@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/08/2026 à 16:46:47 UTC
+**Dernière mise à jour :** 31/08/2026 à 21:44:54 UTC
 
-**Dernière mise à jour du markdown :** 31/08/2026 à 16:46:47 UTC
+**Dernière mise à jour du markdown :** 31/08/2026 à 21:44:54 UTC
 
-**Total :** 76 erreurs
+**Total :** 77 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Riquewihr | `68277` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bischheim | `67043` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
@@ -15,9 +19,6 @@
 | Bouguenais | `44020` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mérignac | `33281` | 2026-08-31 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-08-31 | 🔴 Seuil de suppression dépassé |
