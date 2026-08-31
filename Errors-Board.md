@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/08/2026 à 08:13:29 UTC
+**Dernière mise à jour :** 31/08/2026 à 16:46:47 UTC
 
-**Dernière mise à jour du markdown :** 31/08/2026 à 08:13:29 UTC
+**Dernière mise à jour du markdown :** 31/08/2026 à 16:46:47 UTC
 
-**Total :** 75 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bischheim | `67043` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Sainte-Luce-sur-Loire | `44172` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
