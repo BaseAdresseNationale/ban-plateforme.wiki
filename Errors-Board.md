@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/08/2026 à 01:08:05 UTC
+**Dernière mise à jour :** 31/08/2026 à 08:13:29 UTC
 
-**Dernière mise à jour du markdown :** 31/08/2026 à 01:08:05 UTC
+**Dernière mise à jour du markdown :** 31/08/2026 à 08:13:29 UTC
 
-**Total :** 69 erreurs
+**Total :** 75 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Nantes | `44109` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-08-31 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-08-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
