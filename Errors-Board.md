@@ -1,19 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/09/2026 à 13:10:50 UTC
+**Dernière mise à jour :** 01/09/2026 à 17:39:21 UTC
 
-**Dernière mise à jour du markdown :** 01/09/2026 à 13:10:50 UTC
+**Dernière mise à jour du markdown :** 01/09/2026 à 17:39:21 UTC
 
-**Total :** 71 erreurs
+**Total :** 69 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Truyes | `37263` | 2026-09-01 | 🔴 Erreur interne - contactez le support |
-| Saint-Paul | `97415` | 2026-09-01 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Avrillé | `49015` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Avrillé | `49015` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Verton | `62849` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
+| Les Brouzils | `85038` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Gradignan | `33192` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
@@ -66,7 +65,6 @@
 | Sérignan | `34299` | 2026-09-01 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coignières | `78168` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
-| Verton | `62849` | 2026-09-01 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-09-01 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-09-01 | 🔴 districtID manquant - Consulter rapport de validation |
