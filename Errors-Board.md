@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 01/09/2026 à 07:23:43 UTC
+**Dernière mise à jour :** 01/09/2026 à 13:10:50 UTC
 
-**Dernière mise à jour du markdown :** 01/09/2026 à 07:23:43 UTC
+**Dernière mise à jour du markdown :** 01/09/2026 à 13:10:50 UTC
 
-**Total :** 69 erreurs
+**Total :** 71 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Truyes | `37263` | 2026-09-01 | 🔴 Erreur interne - contactez le support |
+| Saint-Paul | `97415` | 2026-09-01 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-01 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
