@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/09/2026 à 03:21:52 UTC
+**Dernière mise à jour :** 02/09/2026 à 08:29:55 UTC
 
-**Dernière mise à jour du markdown :** 02/09/2026 à 03:21:52 UTC
+**Dernière mise à jour du markdown :** 02/09/2026 à 08:29:55 UTC
 
-**Total :** 69 erreurs
+**Total :** 68 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -62,7 +62,6 @@
 | Sète | `34301` | 2026-09-02 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-09-02 | 🔴 Seuil de suppression dépassé |
 | Maurepas | `78383` | 2026-09-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sérignan | `34299` | 2026-09-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coignières | `78168` | 2026-09-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-09-02 | 🔴 Seuil de suppression dépassé |
 | Saint-Uze | `26332` | 2026-09-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
