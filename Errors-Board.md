@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/09/2026 à 03:23:31 UTC
+**Dernière mise à jour :** 03/09/2026 à 08:38:03 UTC
 
-**Dernière mise à jour du markdown :** 03/09/2026 à 03:23:31 UTC
+**Dernière mise à jour du markdown :** 03/09/2026 à 08:38:03 UTC
 
-**Total :** 43 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sarlat-la-Canéda | `24520` | 2026-09-03 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-03 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
