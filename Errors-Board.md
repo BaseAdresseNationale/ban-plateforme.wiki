@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 03/09/2026 à 17:34:53 UTC
+**Dernière mise à jour :** 03/09/2026 à 20:37:39 UTC
 
-**Dernière mise à jour du markdown :** 03/09/2026 à 17:34:53 UTC
+**Dernière mise à jour du markdown :** 03/09/2026 à 20:37:39 UTC
 
 **Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ungersheim | `68343` | 2026-09-03 | 🔴 Erreur interne - contactez le support |
 | Sarlat-la-Canéda | `24520` | 2026-09-03 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-03 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-09-03 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-09-03 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-03 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-09-03 | 🔴 Seuil de suppression dépassé |
