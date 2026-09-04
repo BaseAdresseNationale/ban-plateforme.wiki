@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/09/2026 à 13:12:33 UTC
+**Dernière mise à jour :** 04/09/2026 à 17:24:00 UTC
 
-**Dernière mise à jour du markdown :** 04/09/2026 à 13:12:33 UTC
+**Dernière mise à jour du markdown :** 04/09/2026 à 17:24:00 UTC
 
-**Total :** 42 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sospel | `06136` | 2026-09-04 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Oudalle | `76489` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
@@ -38,7 +38,6 @@
 | Maurepas | `78383` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
-| Saint-Uze | `26332` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-09-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Coarraze | `64191` | 2026-09-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
