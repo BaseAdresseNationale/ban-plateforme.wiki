@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/09/2026 à 08:33:29 UTC
+**Dernière mise à jour :** 04/09/2026 à 13:12:33 UTC
 
-**Dernière mise à jour du markdown :** 04/09/2026 à 08:33:29 UTC
+**Dernière mise à jour du markdown :** 04/09/2026 à 13:12:33 UTC
 
-**Total :** 41 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sospel | `06136` | 2026-09-04 | 🔴 Erreur interne - contactez le support |
+| Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -26,7 +28,6 @@
 | Mûrs-Erigné | `49223` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Le Subdray | `18255` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
-| Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-09-04 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fenouillet | `31182` | 2026-09-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ney | `39389` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
