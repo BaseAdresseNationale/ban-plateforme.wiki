@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/09/2026 à 18:54:00 UTC
+**Dernière mise à jour :** 06/09/2026 à 21:06:14 UTC
 
-**Dernière mise à jour du markdown :** 06/09/2026 à 18:54:00 UTC
+**Dernière mise à jour du markdown :** 06/09/2026 à 21:06:14 UTC
 
-**Total :** 43 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-06 | 🔴 Erreur interne - contactez le support |
@@ -41,8 +42,6 @@
 | Saint-Élie | `97358` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-09-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| La Chapelle-Palluau | `85055` | 2026-09-05 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sospel | `06136` | 2026-09-04 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
