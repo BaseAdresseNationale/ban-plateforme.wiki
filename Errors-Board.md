@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/09/2026 à 16:53:12 UTC
+**Dernière mise à jour :** 06/09/2026 à 18:54:00 UTC
 
-**Dernière mise à jour du markdown :** 06/09/2026 à 16:53:12 UTC
+**Dernière mise à jour du markdown :** 06/09/2026 à 18:54:00 UTC
 
 **Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-06 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
@@ -42,8 +44,6 @@
 | La Chapelle-Palluau | `85055` | 2026-09-05 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sospel | `06136` | 2026-09-04 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
