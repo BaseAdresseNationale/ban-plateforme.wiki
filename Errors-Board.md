@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/09/2026 à 00:38:55 UTC
+**Dernière mise à jour :** 06/09/2026 à 05:35:36 UTC
 
-**Dernière mise à jour du markdown :** 06/09/2026 à 00:38:55 UTC
+**Dernière mise à jour du markdown :** 06/09/2026 à 05:35:36 UTC
 
 **Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-09-06 | 🔴 Erreur interne - contactez le support |
 | Verton | `62849` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-06 | 🔴 Seuil de suppression dépassé |
@@ -43,7 +44,6 @@
 | Avrillé | `49015` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-09-05 | 🔴 Erreur interne - contactez le support |
 | Sospel | `06136` | 2026-09-04 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-09-04 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
