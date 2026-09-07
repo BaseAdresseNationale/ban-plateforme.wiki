@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/09/2026 à 03:23:38 UTC
+**Dernière mise à jour :** 07/09/2026 à 09:01:27 UTC
 
-**Dernière mise à jour du markdown :** 07/09/2026 à 03:23:38 UTC
+**Dernière mise à jour du markdown :** 07/09/2026 à 09:01:27 UTC
 
-**Total :** 45 erreurs
+**Total :** 46 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sada | `97616` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
 | Vertou | `44215` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
