@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/09/2026 à 09:01:27 UTC
+**Dernière mise à jour :** 07/09/2026 à 15:33:10 UTC
 
-**Dernière mise à jour du markdown :** 07/09/2026 à 09:01:27 UTC
+**Dernière mise à jour du markdown :** 07/09/2026 à 15:33:10 UTC
 
-**Total :** 46 erreurs
+**Total :** 49 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Paul-de-Vence | `06128` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
+| Maubourguet | `65304` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
+| Firminy | `42095` | 2026-09-07 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fenouillet | `31182` | 2026-09-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sada | `97616` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
 | Orvault | `44114` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
 | Vertou | `44215` | 2026-09-07 | 🔴 Erreur interne - contactez le support |
@@ -34,7 +38,6 @@
 | Mûrs-Erigné | `49223` | 2026-09-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-09-07 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-09-07 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fenouillet | `31182` | 2026-09-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrelatte | `26235` | 2026-09-07 | 🔴 Seuil de suppression dépassé |
 | Ney | `39389` | 2026-09-07 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-09-07 | 🔴 districtID manquant - Consulter rapport de validation |
