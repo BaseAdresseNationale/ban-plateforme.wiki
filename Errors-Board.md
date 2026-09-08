@@ -1,19 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 08/09/2026 à 10:46:17 UTC
+**Dernière mise à jour :** 08/09/2026 à 14:56:41 UTC
 
-**Dernière mise à jour du markdown :** 08/09/2026 à 10:46:17 UTC
+**Dernière mise à jour du markdown :** 08/09/2026 à 14:56:41 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-08 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Briec | `29020` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Briec | `29020` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-09-08 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fenouillet | `31182` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Verton | `62849` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
@@ -22,7 +23,6 @@
 | Beaurepaire | `76064` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-09-08 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Oudalle | `76489` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
 | Fongueusemare | `76268` | 2026-09-08 | 🔴 Seuil de suppression dépassé |
