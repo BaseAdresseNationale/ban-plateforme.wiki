@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/09/2026 à 17:38:16 UTC
+**Dernière mise à jour :** 09/09/2026 à 20:35:19 UTC
 
-**Dernière mise à jour du markdown :** 09/09/2026 à 17:38:16 UTC
+**Dernière mise à jour du markdown :** 09/09/2026 à 20:35:19 UTC
 
-**Total :** 44 erreurs
+**Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coron | `49109` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,7 +17,6 @@
 | Carquefou | `44026` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-09 | 🔴 districtID manquant - Consulter rapport de validation |
