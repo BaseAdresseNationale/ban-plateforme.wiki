@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/09/2026 à 03:34:07 UTC
+**Dernière mise à jour :** 09/09/2026 à 08:44:32 UTC
 
-**Dernière mise à jour du markdown :** 09/09/2026 à 03:34:07 UTC
+**Dernière mise à jour du markdown :** 09/09/2026 à 08:44:32 UTC
 
-**Total :** 45 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orvault | `44114` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-09 | 🔴 Erreur interne - contactez le support |
@@ -27,9 +28,7 @@
 | Beaurepaire | `76064` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fongueusemare | `76268` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
-| Oudalle | `76489` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-09-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
 | Le Subdray | `18255` | 2026-09-09 | 🔴 Seuil de suppression dépassé |
