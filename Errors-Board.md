@@ -1,20 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/09/2026 à 10:49:50 UTC
+**Dernière mise à jour :** 10/09/2026 à 14:53:56 UTC
 
-**Dernière mise à jour du markdown :** 10/09/2026 à 10:49:50 UTC
+**Dernière mise à jour du markdown :** 10/09/2026 à 14:53:56 UTC
 
 **Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Coarraze | `64191` | 2026-09-10 | 🔴 districtID manquant - Consulter rapport de validation |
+| Parçay-Meslay | `37179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Parçay-Meslay | `37179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -41,7 +42,6 @@
 | Terre-de-Haut | `97131` | 2026-09-10 | 🔴 Seuil de suppression dépassé |
 | Coignières | `78168` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-09-10 | 🔴 districtID manquant - Consulter rapport de validation |
-| Coarraze | `64191` | 2026-09-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-09-10 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
