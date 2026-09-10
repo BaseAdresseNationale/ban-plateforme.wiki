@@ -1,21 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/09/2026 à 14:53:56 UTC
+**Dernière mise à jour :** 10/09/2026 à 18:10:36 UTC
 
-**Dernière mise à jour du markdown :** 10/09/2026 à 14:53:56 UTC
+**Dernière mise à jour du markdown :** 10/09/2026 à 18:10:36 UTC
 
-**Total :** 43 erreurs
+**Total :** 47 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Compiègne | `60159` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sengouagnet | `31544` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
+| Étampes | `91223` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
+| Creys-Mépieu | `38139` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Coarraze | `64191` | 2026-09-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Parçay-Meslay | `37179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Carquefou | `44026` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Bouguenais | `44020` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
