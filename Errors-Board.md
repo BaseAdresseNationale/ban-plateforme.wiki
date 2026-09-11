@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/09/2026 à 17:35:41 UTC
+**Dernière mise à jour :** 11/09/2026 à 20:36:40 UTC
 
-**Dernière mise à jour du markdown :** 11/09/2026 à 17:35:41 UTC
+**Dernière mise à jour du markdown :** 11/09/2026 à 20:36:40 UTC
 
-**Total :** 38 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Châteauvieux | `05037` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Taillée | `85286` | 2026-09-11 | 🔴 Erreur interne - contactez le support |
+| La Meilleraie-Tillay | `85140` | 2026-09-11 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -34,9 +38,7 @@
 | Saint-Galmier | `42222` | 2026-09-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Châteauvieux | `05037` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-09-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Les Brouzils | `85038` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Compiègne | `60159` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Sengouagnet | `31544` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Étampes | `91223` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
