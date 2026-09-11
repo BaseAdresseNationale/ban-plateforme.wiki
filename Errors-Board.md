@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/09/2026 à 08:41:02 UTC
+**Dernière mise à jour :** 11/09/2026 à 13:19:54 UTC
 
-**Dernière mise à jour du markdown :** 11/09/2026 à 08:41:02 UTC
+**Dernière mise à jour du markdown :** 11/09/2026 à 13:19:54 UTC
 
-**Total :** 45 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-09-11 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -16,13 +17,6 @@
 | Firminy | `42095` | 2026-09-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Briec | `29020` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Pierrefiques | `76501` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Vergetot | `76734` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Beaurepaire | `76064` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Anglesqueville-l'Esneval | `76017` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Bénouville | `76079` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Graimbouville | `76314` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
-| Fongueusemare | `76268` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-09-11 | 🔴 Seuil de suppression dépassé |
@@ -47,7 +41,6 @@
 | Sengouagnet | `31544` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Étampes | `91223` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Creys-Mépieu | `38139` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
-| Parçay-Meslay | `37179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
