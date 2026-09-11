@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/09/2026 à 03:29:26 UTC
+**Dernière mise à jour :** 11/09/2026 à 08:41:02 UTC
 
-**Dernière mise à jour du markdown :** 11/09/2026 à 03:29:26 UTC
+**Dernière mise à jour du markdown :** 11/09/2026 à 08:41:02 UTC
 
 **Total :** 45 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Coarraze | `64191` | 2026-09-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-09-11 | 🔴 Erreur interne - contactez le support |
 | Avrillé | `49015` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -46,7 +47,6 @@
 | Sengouagnet | `31544` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Étampes | `91223` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Creys-Mépieu | `38139` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
-| Coarraze | `64191` | 2026-09-10 | 🔴 districtID manquant - Consulter rapport de validation |
 | Parçay-Meslay | `37179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
