@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 11/09/2026 à 13:19:54 UTC
+**Dernière mise à jour :** 11/09/2026 à 17:35:41 UTC
 
-**Dernière mise à jour du markdown :** 11/09/2026 à 13:19:54 UTC
+**Dernière mise à jour du markdown :** 11/09/2026 à 17:35:41 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-09-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-11 | 🔴 districtID manquant - Consulter rapport de validation |
 | Bordeaux | `33063` | 2026-09-11 | 🔴 Erreur interne - contactez le support |
@@ -36,8 +38,6 @@
 | Corancy | `58082` | 2026-09-11 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Compiègne | `60159` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sengouagnet | `31544` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Étampes | `91223` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
 | Creys-Mépieu | `38139` | 2026-09-10 | 🔴 Erreur interne - contactez le support |
