@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/09/2026 à 16:02:47 UTC
+**Dernière mise à jour :** 12/09/2026 à 18:59:19 UTC
 
-**Dernière mise à jour du markdown :** 12/09/2026 à 16:02:47 UTC
+**Dernière mise à jour du markdown :** 12/09/2026 à 18:59:19 UTC
 
-**Total :** 87 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Pavace | `72310` | 2026-09-12 | 🔴 Erreur interne - contactez le support |
+| Villeneuve-en-Perseigne | `72137` | 2026-09-12 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bénouville | `76079` | 2026-09-12 | 🔴 Seuil de suppression dépassé |
 | Beaurepaire | `76064` | 2026-09-12 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-12 | 🔴 Seuil de suppression dépassé |
@@ -63,9 +68,6 @@
 | Montivilliers | `76447` | 2026-09-12 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-12 | 🔴 Erreur interne - contactez le support |
 | Châteauvieux | `05037` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Les Brouzils | `85038` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-09-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
