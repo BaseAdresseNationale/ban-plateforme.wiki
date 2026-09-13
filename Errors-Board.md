@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/09/2026 à 17:57:04 UTC
+**Dernière mise à jour :** 13/09/2026 à 20:36:27 UTC
 
-**Dernière mise à jour du markdown :** 13/09/2026 à 17:57:04 UTC
+**Dernière mise à jour du markdown :** 13/09/2026 à 20:36:27 UTC
 
-**Total :** 87 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sarcé | `72327` | 2026-09-13 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beaurepaire | `76064` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
@@ -30,7 +32,6 @@
 | Saint-Romain-de-Colbosc | `76647` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Criquetot-l'Esneval | `76196` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-13 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bénouville | `76079` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
