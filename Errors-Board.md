@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/09/2026 à 14:07:41 UTC
+**Dernière mise à jour :** 13/09/2026 à 17:57:04 UTC
 
-**Dernière mise à jour du markdown :** 13/09/2026 à 14:07:41 UTC
+**Dernière mise à jour du markdown :** 13/09/2026 à 17:57:04 UTC
 
 **Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beaurepaire | `76064` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | La Poterie-Cap-d'Antifer | `76508` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
@@ -29,8 +31,6 @@
 | Criquetot-l'Esneval | `76196` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-13 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bénouville | `76079` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-13 | 🔴 Seuil de suppression dépassé |
