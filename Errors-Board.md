@@ -1,19 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/09/2026 à 12:03:41 UTC
+**Dernière mise à jour :** 14/09/2026 à 18:22:56 UTC
 
-**Dernière mise à jour du markdown :** 14/09/2026 à 12:03:41 UTC
+**Dernière mise à jour du markdown :** 14/09/2026 à 18:22:56 UTC
 
 **Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Verton | `62849` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Clermont-Ferrand | `63113` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
-| Parçay-Meslay | `37179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Couëron | `44047` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beaurepaire | `76064` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
@@ -21,20 +15,26 @@
 | La Poterie-Cap-d'Antifer | `76508` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Les Trois-Pierres | `76714` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Gommerville | `76303` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Bec | `76615` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Villainville | `76741` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Heuqueville | `76361` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Gommerville | `76303` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Sainte-Marie-au-Bosc | `76609` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Heuqueville | `76361` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | La Remuée | `76522` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Angerville-l'Orcher | `76014` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | La Cerlangue | `76169` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Vergetot | `76734` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Saint-Jouin-Bruneval | `76595` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Sainneville | `76551` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Saint-Jouin-Bruneval | `76595` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Graimbouville | `76314` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Saint-Romain-de-Colbosc | `76647` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Criquetot-l'Esneval | `76196` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Verton | `62849` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Clermont-Ferrand | `63113` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
+| Parçay-Meslay | `37179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Couëron | `44047` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
