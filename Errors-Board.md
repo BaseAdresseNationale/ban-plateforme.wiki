@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/09/2026 à 18:22:56 UTC
+**Dernière mise à jour :** 14/09/2026 à 22:18:11 UTC
 
-**Dernière mise à jour du markdown :** 14/09/2026 à 18:22:56 UTC
+**Dernière mise à jour du markdown :** 14/09/2026 à 22:18:11 UTC
 
-**Total :** 89 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Planquery | `14506` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Les Brouzils | `85038` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Chaudefonds-sur-Layon | `49082` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beaurepaire | `76064` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
@@ -33,7 +36,6 @@
 | Clermont-Ferrand | `63113` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Parçay-Meslay | `37179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Couëron | `44047` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Pierrefiques | `76501` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Bénouville | `76079` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
