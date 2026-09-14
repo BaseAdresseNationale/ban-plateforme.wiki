@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/09/2026 à 05:52:56 UTC
+**Dernière mise à jour :** 14/09/2026 à 12:03:41 UTC
 
-**Dernière mise à jour du markdown :** 14/09/2026 à 05:52:56 UTC
+**Dernière mise à jour du markdown :** 14/09/2026 à 12:03:41 UTC
 
-**Total :** 88 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Verton | `62849` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
+| Clermont-Ferrand | `63113` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
+| Parçay-Meslay | `37179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Couëron | `44047` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-14 | 🔴 Erreur interne - contactez le support |
@@ -66,7 +69,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Châteauvieux | `05037` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -74,7 +76,6 @@
 | Firminy | `42095` | 2026-09-14 | 🔴 districtID manquant - Consulter rapport de validation |
 | Fenouillet | `31182` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
-| Verton | `62849` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Le Subdray | `18255` | 2026-09-14 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-09-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
