@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/09/2026 à 17:58:46 UTC
+**Dernière mise à jour :** 15/09/2026 à 21:12:16 UTC
 
-**Dernière mise à jour du markdown :** 15/09/2026 à 17:58:46 UTC
+**Dernière mise à jour du markdown :** 15/09/2026 à 21:12:16 UTC
 
-**Total :** 91 erreurs
+**Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -19,7 +20,6 @@
 | Briec | `29020` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Planquery | `14506` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Marie-au-Bosc | `76609` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Beaurepaire | `76064` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
@@ -75,7 +75,6 @@
 | Gonfreville-l'Orcher | `76305` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Sainte-Adresse | `76552` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Châteauvieux | `05037` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
