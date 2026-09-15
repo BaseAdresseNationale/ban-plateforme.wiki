@@ -1,16 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/09/2026 à 07:19:25 UTC
+**Dernière mise à jour :** 15/09/2026 à 13:13:17 UTC
 
-**Dernière mise à jour du markdown :** 15/09/2026 à 07:19:25 UTC
+**Dernière mise à jour du markdown :** 15/09/2026 à 13:13:17 UTC
 
-**Total :** 88 erreurs
+**Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
+| Léguevin | `31291` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
+| Limay | `78335` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Paul | `97415` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
+| Briec | `29020` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Planquery | `14506` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -75,7 +79,6 @@
 | Coarraze | `64191` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Stains | `93072` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Briec | `29020` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
