@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/09/2026 à 13:13:17 UTC
+**Dernière mise à jour :** 15/09/2026 à 17:58:46 UTC
 
-**Dernière mise à jour du markdown :** 15/09/2026 à 13:13:17 UTC
+**Dernière mise à jour du markdown :** 15/09/2026 à 17:58:46 UTC
 
 **Total :** 91 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Avrillé | `49015` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Léguevin | `31291` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Limay | `78335` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -17,8 +20,6 @@
 | Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Planquery | `14506` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Marie-au-Bosc | `76609` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Beaurepaire | `76064` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
@@ -73,7 +74,6 @@
 | Saint-Vigor-d'Ymonville | `76657` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Gonfreville-l'Orcher | `76305` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Montivilliers | `76447` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Avrillé | `49015` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sainte-Adresse | `76552` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Châteauvieux | `05037` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
