@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/09/2026 à 01:14:01 UTC
+**Dernière mise à jour :** 15/09/2026 à 07:19:25 UTC
 
-**Dernière mise à jour du markdown :** 15/09/2026 à 01:14:01 UTC
+**Dernière mise à jour du markdown :** 15/09/2026 à 07:19:25 UTC
 
 **Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Planquery | `14506` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
@@ -35,7 +36,6 @@
 | Criquetot-l'Esneval | `76196` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Bénouville | `76079` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Pierrefiques | `76501` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Anglesqueville-l'Esneval | `76017` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
