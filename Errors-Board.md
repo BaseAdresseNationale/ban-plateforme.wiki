@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/09/2026 à 15:23:24 UTC
+**Dernière mise à jour :** 16/09/2026 à 19:24:07 UTC
 
-**Dernière mise à jour du markdown :** 16/09/2026 à 15:23:24 UTC
+**Dernière mise à jour du markdown :** 16/09/2026 à 19:24:07 UTC
 
 **Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lespugue | `31295` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-16 | 🔴 Erreur interne - contactez le support |
 | Planquery | `14506` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
@@ -83,10 +86,7 @@
 | Goincourt | `60277` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Élie | `97358` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-09-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Léguevin | `31291` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Limay | `78335` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
