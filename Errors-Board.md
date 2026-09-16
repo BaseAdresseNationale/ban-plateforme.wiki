@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/09/2026 à 05:41:21 UTC
+**Dernière mise à jour :** 16/09/2026 à 10:59:19 UTC
 
-**Dernière mise à jour du markdown :** 16/09/2026 à 05:41:21 UTC
+**Dernière mise à jour du markdown :** 16/09/2026 à 10:59:19 UTC
 
-**Total :** 90 erreurs
+**Total :** 89 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lespugue | `31295` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-16 | 🔴 Erreur interne - contactez le support |
 | Planquery | `14506` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Étainhus | `76250` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
@@ -77,7 +78,6 @@
 | Ney | `39389` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pierrelatte | `26235` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
-| Lespugue | `31295` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
 | Saint-Galmier | `42222` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -91,7 +91,6 @@
 | Limay | `78335` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coignières | `78168` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Paul | `97415` | 2026-09-15 | 🔴 Erreur interne - contactez le support |
 | Briec | `29020` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
