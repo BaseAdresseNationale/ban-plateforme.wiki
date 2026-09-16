@@ -1,13 +1,40 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/09/2026 à 21:12:16 UTC
+**Dernière mise à jour :** 16/09/2026 à 00:00:40 UTC
 
-**Dernière mise à jour du markdown :** 15/09/2026 à 21:12:16 UTC
+**Dernière mise à jour du markdown :** 16/09/2026 à 00:00:40 UTC
 
-**Total :** 90 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Fontenay | `76275` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Octeville-sur-Mer | `76481` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Saint-Laurent-de-Brèvedent | `76596` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Hermeville | `76357` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Saint-Vigor-d'Ymonville | `76657` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Le Tilleul | `76693` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Gonfreville-l'Orcher | `76305` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Montivilliers | `76447` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Sainte-Adresse | `76552` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Stains | `93072` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Coarraze | `64191` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
+| Fenouillet | `31182` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
+| Mûrs-Erigné | `49223` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Gladie-Arrive-Munein | `64480` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Le Subdray | `18255` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Croutelle | `86088` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
+| Sète | `34301` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Ney | `39389` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Lieuran-lès-Béziers | `34139` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
+| Pierrelatte | `26235` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Lespugue | `31295` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Terre-de-Haut | `97131` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Saint-Galmier | `42222` | 2026-09-16 | 🔴 districtID manquant - Consulter rapport de validation |
+| Goincourt | `60277` | 2026-09-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Élie | `97358` | 2026-09-16 | 🔴 Seuil de suppression dépassé |
+| Corancy | `58082` | 2026-09-16 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -58,41 +85,12 @@
 | Saint-Martin-du-Manoir | `76616` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Notre-Dame-du-Bec | `76477` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Manéglise | `76404` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Le Havre | `76351` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Saint-Vincent-Cramesnil | `76658` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Épouville | `76238` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Fontaine-la-Mallet | `76270` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Rolleville | `76534` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Harfleur | `76341` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
 | Mannevillette | `76409` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Gonneville-la-Mallet | `76307` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Fontenay | `76275` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Octeville-sur-Mer | `76481` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Laurent-de-Brèvedent | `76596` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Hermeville | `76357` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Le Tilleul | `76693` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Vigor-d'Ymonville | `76657` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Gonfreville-l'Orcher | `76305` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Montivilliers | `76447` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Sainte-Adresse | `76552` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Coarraze | `64191` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Stains | `93072` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fenouillet | `31182` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Subdray | `18255` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Saint-Gladie-Arrive-Munein | `64480` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Croutelle | `86088` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Mûrs-Erigné | `49223` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ney | `39389` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Pierrelatte | `26235` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Lespugue | `31295` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Lieuran-lès-Béziers | `34139` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sète | `34301` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Terre-de-Haut | `97131` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Goincourt | `60277` | 2026-09-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Galmier | `42222` | 2026-09-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Élie | `97358` | 2026-09-15 | 🔴 Seuil de suppression dépassé |
-| Corancy | `58082` | 2026-09-15 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
