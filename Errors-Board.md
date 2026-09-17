@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/09/2026 à 07:16:27 UTC
+**Dernière mise à jour :** 17/09/2026 à 13:06:43 UTC
 
-**Dernière mise à jour du markdown :** 17/09/2026 à 07:16:27 UTC
+**Dernière mise à jour du markdown :** 17/09/2026 à 13:06:43 UTC
 
-**Total :** 87 erreurs
+**Total :** 88 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Paul | `97415` | 2026-09-17 | 🔴 Erreur interne - contactez le support |
 | Firminy | `42095` | 2026-09-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
