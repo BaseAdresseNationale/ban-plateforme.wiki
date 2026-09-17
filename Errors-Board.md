@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/09/2026 à 01:06:42 UTC
+**Dernière mise à jour :** 17/09/2026 à 07:16:27 UTC
 
-**Dernière mise à jour du markdown :** 17/09/2026 à 01:06:42 UTC
+**Dernière mise à jour du markdown :** 17/09/2026 à 07:16:27 UTC
 
 **Total :** 87 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Firminy | `42095` | 2026-09-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -76,7 +77,6 @@
 | Stains | `93072` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-09-17 | 🔴 districtID manquant - Consulter rapport de validation |
-| Firminy | `42095` | 2026-09-17 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-17 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-09-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-09-17 | 🔴 Seuil de suppression dépassé |
