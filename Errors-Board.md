@@ -1,18 +1,32 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/09/2026 à 16:18:35 UTC
+**Dernière mise à jour :** 19/09/2026 à 19:12:34 UTC
 
-**Dernière mise à jour du markdown :** 19/09/2026 à 16:18:35 UTC
+**Dernière mise à jour du markdown :** 19/09/2026 à 19:12:34 UTC
 
-**Total :** 33 erreurs
+**Total :** 47 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-09-19 | 🔴 Erreur interne - contactez le support |
-| Maurepas | `78383` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Tiercé | `49347` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Sermaise | `49334` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Morannes sur Sarthe-Daumeray | `49220` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Montreuil-sur-Loir | `49216` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Montigné-lès-Rairies | `49209` | 2026-09-19 | 🔴 Erreur interne - contactez le support |
+| Marcé | `49188` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Huillé-Lézigné | `49174` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Jarzé Villages | `49163` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Étriché | `49132` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Corzé | `49110` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Cornillé-les-Caves | `49107` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Cheffes | `49090` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| La Chapelle-Saint-Laud | `49076` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
+| Baracé | `49017` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-09-19 | 🔴 Erreur interne - contactez le support |
+| Maurepas | `78383` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-09-19 | 🔴 Seuil de suppression dépassé |
