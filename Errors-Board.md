@@ -1,15 +1,13 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/09/2026 à 16:16:43 UTC
+**Dernière mise à jour :** 21/09/2026 à 20:49:45 UTC
 
-**Dernière mise à jour du markdown :** 21/09/2026 à 16:16:43 UTC
+**Dernière mise à jour du markdown :** 21/09/2026 à 20:49:45 UTC
 
 **Total :** 48 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Marolles-en-Brie | `94048` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2026-09-21 | 🔴 Seuil de suppression dépassé |
 | Sermaise | `49334` | 2026-09-21 | 🔴 Seuil de suppression dépassé |
@@ -27,6 +25,8 @@
 | Baracé | `49017` | 2026-09-21 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-09-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Marolles-en-Brie | `94048` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
 | Maurepas | `78383` | 2026-09-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-21 | 🔴 districtID manquant - Consulter rapport de validation |
 | Briec | `29020` | 2026-09-21 | 🔴 Seuil de suppression dépassé |
