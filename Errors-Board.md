@@ -1,15 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/09/2026 à 09:42:29 UTC
+**Dernière mise à jour :** 21/09/2026 à 16:16:43 UTC
 
-**Dernière mise à jour du markdown :** 21/09/2026 à 09:42:29 UTC
+**Dernière mise à jour du markdown :** 21/09/2026 à 16:16:43 UTC
 
-**Total :** 49 erreurs
+**Total :** 48 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Marolles-en-Brie | `94048` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
-| Saint-Pierre | `97416` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-09-21 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Tiercé | `49347` | 2026-09-21 | 🔴 Seuil de suppression dépassé |
