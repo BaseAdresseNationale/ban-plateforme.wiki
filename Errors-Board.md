@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/09/2026 à 10:57:05 UTC
+**Dernière mise à jour :** 23/09/2026 à 15:22:49 UTC
 
-**Dernière mise à jour du markdown :** 23/09/2026 à 10:57:05 UTC
+**Dernière mise à jour du markdown :** 23/09/2026 à 15:22:49 UTC
 
-**Total :** 34 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Ventes-de-Bourse | `61499` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sète | `34301` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | La Possession | `97408` | 2026-09-23 | 🔴 Erreur interne - contactez le support |
 | Valréas | `84138` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-23 | 🔴 Erreur interne - contactez le support |
@@ -27,7 +29,6 @@
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Le Subdray | `18255` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-09-23 | 🔴 districtID manquant - Consulter rapport de validation |
-| Sète | `34301` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Pierrelatte | `26235` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Ney | `39389` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
