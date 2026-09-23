@@ -1,27 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/09/2026 à 05:34:32 UTC
+**Dernière mise à jour :** 23/09/2026 à 10:57:05 UTC
 
-**Dernière mise à jour du markdown :** 23/09/2026 à 05:34:32 UTC
+**Dernière mise à jour du markdown :** 23/09/2026 à 10:57:05 UTC
 
-**Total :** 44 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| La Possession | `97408` | 2026-09-23 | 🔴 Erreur interne - contactez le support |
+| Valréas | `84138` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-23 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Tiercé | `49347` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Sermaise | `49334` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Morannes sur Sarthe-Daumeray | `49220` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Montreuil-sur-Loir | `49216` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Montigné-lès-Rairies | `49209` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Marcé | `49188` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Huillé-Lézigné | `49174` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Étriché | `49132` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Cornillé-les-Caves | `49107` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Cheffes | `49090` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| La Chapelle-Saint-Laud | `49076` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
-| Baracé | `49017` | 2026-09-23 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
