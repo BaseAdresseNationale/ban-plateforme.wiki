@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/09/2026 à 18:16:18 UTC
+**Dernière mise à jour :** 24/09/2026 à 22:02:41 UTC
 
-**Dernière mise à jour du markdown :** 24/09/2026 à 18:16:18 UTC
+**Dernière mise à jour du markdown :** 24/09/2026 à 22:02:41 UTC
 
-**Total :** 38 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-André-Goule-d'Oie | `85196` | 2026-09-24 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-09-24 | 🔴 Seuil de suppression dépassé |
@@ -16,7 +18,6 @@
 | Parçay-Meslay | `37179` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marsannay-le-Bois | `21391` | 2026-09-24 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-09-24 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Ventes-de-Bourse | `61499` | 2026-09-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mannevillette | `76409` | 2026-09-24 | 🔴 Erreur interne - contactez le support |
 | Sète | `34301` | 2026-09-24 | 🔴 Seuil de suppression dépassé |
