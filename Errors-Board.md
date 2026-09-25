@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/09/2026 à 07:14:38 UTC
+**Dernière mise à jour :** 25/09/2026 à 13:19:45 UTC
 
-**Dernière mise à jour du markdown :** 25/09/2026 à 07:14:38 UTC
+**Dernière mise à jour du markdown :** 25/09/2026 à 13:19:45 UTC
 
-**Total :** 35 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Eusèbe | `74231` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
+| Cherbourg-en-Cotentin | `50129` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Montpon-Ménestérol | `24294` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
