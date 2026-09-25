@@ -1,19 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/09/2026 à 13:19:45 UTC
+**Dernière mise à jour :** 25/09/2026 à 18:16:28 UTC
 
-**Dernière mise à jour du markdown :** 25/09/2026 à 13:19:45 UTC
+**Dernière mise à jour du markdown :** 25/09/2026 à 18:16:28 UTC
 
-**Total :** 37 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Clérac | `17110` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Eusèbe | `74231` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Cherbourg-en-Cotentin | `50129` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Montpon-Ménestérol | `24294` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
