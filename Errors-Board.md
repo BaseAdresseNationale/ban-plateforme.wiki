@@ -1,20 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/09/2026 à 18:16:28 UTC
+**Dernière mise à jour :** 25/09/2026 à 22:00:59 UTC
 
-**Dernière mise à jour du markdown :** 25/09/2026 à 18:16:28 UTC
+**Dernière mise à jour du markdown :** 25/09/2026 à 22:00:59 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Terre-de-Haut | `97131` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
+| Les Brouzils | `85038` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Clérac | `17110` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Eusèbe | `74231` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Cherbourg-en-Cotentin | `50129` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
 | Montpon-Ménestérol | `24294` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-25 | 🔴 Erreur interne - contactez le support |
@@ -36,7 +37,6 @@
 | Croutelle | `86088` | 2026-09-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ney | `39389` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-09-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Terre-de-Haut | `97131` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
 | Goincourt | `60277` | 2026-09-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Galmier | `42222` | 2026-09-25 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-09-25 | 🔴 Seuil de suppression dépassé |
