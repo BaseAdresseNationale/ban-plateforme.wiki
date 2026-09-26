@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/09/2026 à 16:53:38 UTC
+**Dernière mise à jour :** 26/09/2026 à 19:33:29 UTC
 
-**Dernière mise à jour du markdown :** 26/09/2026 à 16:53:38 UTC
+**Dernière mise à jour du markdown :** 26/09/2026 à 19:33:29 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-09-26 | 🔴 Erreur interne - contactez le support |
-| Bassens | `33032` | 2026-09-26 | 🔴 Erreur interne - contactez le support |
-| Terre-de-Haut | `97131` | 2026-09-26 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-09-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-09-26 | 🔴 Erreur interne - contactez le support |
+| Bassens | `33032` | 2026-09-26 | 🔴 Erreur interne - contactez le support |
+| Terre-de-Haut | `97131` | 2026-09-26 | 🔴 Seuil de suppression dépassé |
 | Saint-Eusèbe | `74231` | 2026-09-26 | 🔴 Seuil de suppression dépassé |
 | Parçay-Meslay | `37179` | 2026-09-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-09-26 | 🔴 Seuil de suppression dépassé |
