@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/09/2026 à 01:07:16 UTC
+**Dernière mise à jour :** 27/09/2026 à 07:42:05 UTC
 
-**Dernière mise à jour du markdown :** 27/09/2026 à 01:07:16 UTC
+**Dernière mise à jour du markdown :** 27/09/2026 à 07:42:05 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 9e Arrondissement | `13209` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -37,7 +39,6 @@
 | Goincourt | `60277` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Élie | `97358` | 2026-09-27 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-09-27 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Bordeaux | `33063` | 2026-09-26 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
