@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/09/2026 à 13:35:02 UTC
+**Dernière mise à jour :** 27/09/2026 à 18:04:28 UTC
 
-**Dernière mise à jour du markdown :** 27/09/2026 à 13:35:02 UTC
+**Dernière mise à jour du markdown :** 27/09/2026 à 18:04:28 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 9e Arrondissement | `13209` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-09-27 | 🔴 Seuil de suppression dépassé |
 | Saint-Eusèbe | `74231` | 2026-09-27 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-09-27 | 🔴 Seuil de suppression dépassé |
