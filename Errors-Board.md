@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/09/2026 à 00:20:27 UTC
+**Dernière mise à jour :** 28/09/2026 à 06:22:40 UTC
 
-**Dernière mise à jour du markdown :** 28/09/2026 à 00:20:27 UTC
+**Dernière mise à jour du markdown :** 28/09/2026 à 06:22:40 UTC
 
 **Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-09-28 | 🔴 Erreur interne - contactez le support |
 | Sète | `34301` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
 | Saint-Eusèbe | `74231` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
@@ -39,7 +40,6 @@
 | Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 9e Arrondissement | `13209` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
