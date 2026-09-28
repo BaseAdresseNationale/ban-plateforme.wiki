@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/09/2026 à 06:22:40 UTC
+**Dernière mise à jour :** 28/09/2026 à 15:01:06 UTC
 
-**Dernière mise à jour du markdown :** 28/09/2026 à 06:22:40 UTC
+**Dernière mise à jour du markdown :** 28/09/2026 à 15:01:06 UTC
 
-**Total :** 37 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -39,7 +39,6 @@
 | Cordemais | `44045` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Marseille 9e Arrondissement | `13209` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
