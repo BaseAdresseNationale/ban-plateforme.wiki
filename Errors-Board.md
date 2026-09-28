@@ -1,18 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/09/2026 à 15:01:06 UTC
+**Dernière mise à jour :** 28/09/2026 à 21:37:22 UTC
 
-**Dernière mise à jour du markdown :** 28/09/2026 à 15:01:06 UTC
+**Dernière mise à jour du markdown :** 28/09/2026 à 21:37:22 UTC
 
 **Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-09-28 | 🔴 Erreur interne - contactez le support |
 | Sète | `34301` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
 | Saint-Eusèbe | `74231` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-09-28 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-09-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -37,8 +39,6 @@
 | Corancy | `58082` | 2026-09-28 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cordemais | `44045` | 2026-09-27 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
