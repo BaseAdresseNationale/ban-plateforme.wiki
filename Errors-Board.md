@@ -1,21 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/09/2026 à 07:58:47 UTC
+**Dernière mise à jour :** 29/09/2026 à 14:47:42 UTC
 
-**Dernière mise à jour du markdown :** 29/09/2026 à 07:58:47 UTC
+**Dernière mise à jour du markdown :** 29/09/2026 à 14:47:42 UTC
 
 **Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Le Val-Saint-Père | `50616` | 2026-09-29 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-09-29 | 🔴 Erreur interne - contactez le support |
 | Terre-de-Haut | `97131` | 2026-09-29 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-09-29 | 🔴 Seuil de suppression dépassé |
-| Le Val-Saint-Père | `50616` | 2026-09-29 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-29 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-09-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
