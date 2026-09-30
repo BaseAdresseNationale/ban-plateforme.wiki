@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/09/2026 à 04:28:05 UTC
+**Dernière mise à jour :** 30/09/2026 à 10:56:57 UTC
 
-**Dernière mise à jour du markdown :** 30/09/2026 à 04:28:05 UTC
+**Dernière mise à jour du markdown :** 30/09/2026 à 10:56:57 UTC
 
-**Total :** 34 erreurs
+**Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Janzé | `35136` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
+| Le Morne-Vert | `97233` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
+| Angoulême | `16015` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
+| Le Tampon | `97422` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
