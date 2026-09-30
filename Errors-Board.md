@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/09/2026 à 16:44:54 UTC
+**Dernière mise à jour :** 30/09/2026 à 21:15:56 UTC
 
-**Dernière mise à jour du markdown :** 30/09/2026 à 16:44:54 UTC
+**Dernière mise à jour du markdown :** 30/09/2026 à 21:15:56 UTC
 
 **Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Parçay-Meslay | `37179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cadenet | `84026` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
@@ -18,9 +21,6 @@
 | Angoulême | `16015` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Le Tampon | `97422` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Le Val-Saint-Père | `50616` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
