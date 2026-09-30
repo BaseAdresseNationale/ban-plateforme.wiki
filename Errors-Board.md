@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/09/2026 à 10:56:57 UTC
+**Dernière mise à jour :** 30/09/2026 à 16:44:54 UTC
 
-**Dernière mise à jour du markdown :** 30/09/2026 à 10:56:57 UTC
+**Dernière mise à jour du markdown :** 30/09/2026 à 16:44:54 UTC
 
-**Total :** 38 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Parçay-Meslay | `37179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Stains | `93072` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Cadenet | `84026` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
+| Saint-Cyr-les-Vignes | `42214` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
+| Pourrières | `83097` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Janzé | `35136` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Le Morne-Vert | `97233` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
 | Angoulême | `16015` | 2026-09-30 | 🔴 Erreur interne - contactez le support |
@@ -18,12 +23,10 @@
 | Castetner | `64179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Le Val-Saint-Père | `50616` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
-| Parçay-Meslay | `37179` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Ventes-de-Bourse | `61499` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Stains | `93072` | 2026-09-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-09-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
 | Planquery | `14506` | 2026-09-30 | 🔴 Seuil de suppression dépassé |
