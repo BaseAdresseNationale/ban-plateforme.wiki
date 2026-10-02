@@ -1,34 +1,34 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/10/2026 à 15:27:22 UTC
+**Dernière mise à jour :** 02/10/2026 à 20:24:25 UTC
 
-**Dernière mise à jour du markdown :** 02/10/2026 à 15:27:22 UTC
+**Dernière mise à jour du markdown :** 02/10/2026 à 20:24:25 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-10-02 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-10-02 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Val-Saint-Père | `50616` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Briec | `29020` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
+| Le Val-Saint-Père | `50616` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Sète | `34301` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-10-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-10-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Planquery | `14506` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-10-02 | 🔴 districtID manquant - Consulter rapport de validation |
-| Pierrelatte | `26235` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
-| Mûrs-Erigné | `49223` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Subdray | `18255` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
+| Mûrs-Erigné | `49223` | 2026-10-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Pierrelatte | `26235` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-10-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ney | `39389` | 2026-10-02 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-10-02 | 🔴 districtID manquant - Consulter rapport de validation |
