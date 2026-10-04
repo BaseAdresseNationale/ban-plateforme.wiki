@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/10/2026 à 10:57:36 UTC
+**Dernière mise à jour :** 04/10/2026 à 15:43:38 UTC
 
-**Dernière mise à jour du markdown :** 04/10/2026 à 10:57:36 UTC
+**Dernière mise à jour du markdown :** 04/10/2026 à 15:43:38 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sète | `34301` | 2026-10-04 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-04 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,7 +16,6 @@
 | Stains | `93072` | 2026-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-04 | 🔴 Seuil de suppression dépassé |
-| Sète | `34301` | 2026-10-04 | 🔴 Seuil de suppression dépassé |
 | Le Val-Saint-Père | `50616` | 2026-10-04 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-04 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-10-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
