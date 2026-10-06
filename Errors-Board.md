@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/10/2026 à 00:37:18 UTC
+**Dernière mise à jour :** 06/10/2026 à 07:15:34 UTC
 
-**Dernière mise à jour du markdown :** 06/10/2026 à 00:37:18 UTC
+**Dernière mise à jour du markdown :** 06/10/2026 à 07:15:34 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-10-06 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -35,7 +36,6 @@
 | Fay | `72130` | 2026-10-05 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Bordeaux | `33063` | 2026-10-05 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
