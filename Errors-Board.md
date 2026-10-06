@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/10/2026 à 14:48:24 UTC
+**Dernière mise à jour :** 06/10/2026 à 20:00:29 UTC
 
-**Dernière mise à jour du markdown :** 06/10/2026 à 14:48:24 UTC
+**Dernière mise à jour du markdown :** 06/10/2026 à 20:00:29 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mûrs-Erigné | `49223` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-06 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -24,7 +27,6 @@
 | Le Subdray | `18255` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Coarraze | `64191` | 2026-10-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Pierrelatte | `26235` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
-| Mûrs-Erigné | `49223` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Croutelle | `86088` | 2026-10-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Ney | `39389` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-10-06 | 🔴 districtID manquant - Consulter rapport de validation |
@@ -33,9 +35,6 @@
 | Goincourt | `60277` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-10-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Fay | `72130` | 2026-10-05 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
