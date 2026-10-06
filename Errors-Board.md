@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/10/2026 à 07:15:34 UTC
+**Dernière mise à jour :** 06/10/2026 à 14:48:24 UTC
 
-**Dernière mise à jour du markdown :** 06/10/2026 à 07:15:34 UTC
+**Dernière mise à jour du markdown :** 06/10/2026 à 14:48:24 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Briec | `29020` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-06 | 🔴 Erreur interne - contactez le support |
 | Fenouillet | `31182` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Briec | `29020` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-06 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-10-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Avrillé | `49015` | 2026-10-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
