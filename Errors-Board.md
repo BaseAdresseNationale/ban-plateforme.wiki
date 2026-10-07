@@ -1,16 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/10/2026 à 06:54:35 UTC
+**Dernière mise à jour :** 07/10/2026 à 14:16:02 UTC
 
-**Dernière mise à jour du markdown :** 07/10/2026 à 06:54:35 UTC
+**Dernière mise à jour du markdown :** 07/10/2026 à 14:16:02 UTC
 
-**Total :** 33 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rochefort-du-Gard | `30217` | 2026-10-07 | 🔴 Erreur interne - contactez le support |
+| Sète | `34301` | 2026-10-07 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-07 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-10-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sète | `34301` | 2026-10-07 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-10-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-10-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-10-07 | 🔴 Seuil de suppression dépassé |
