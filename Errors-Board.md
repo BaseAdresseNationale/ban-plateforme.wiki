@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/10/2026 à 13:19:41 UTC
+**Dernière mise à jour :** 10/10/2026 à 18:14:45 UTC
 
-**Dernière mise à jour du markdown :** 10/10/2026 à 13:19:41 UTC
+**Dernière mise à jour du markdown :** 10/10/2026 à 18:14:45 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mûrs-Erigné | `49223` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sète | `34301` | 2026-10-10 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-10 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mûrs-Erigné | `49223` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-10 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-10-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
