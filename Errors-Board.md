@@ -1,24 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/10/2026 à 04:48:07 UTC
+**Dernière mise à jour :** 12/10/2026 à 12:49:04 UTC
 
-**Dernière mise à jour du markdown :** 12/10/2026 à 04:48:07 UTC
+**Dernière mise à jour du markdown :** 12/10/2026 à 12:49:04 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Firminy | `42095` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
+| Le Val-Saint-Père | `50616` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-12 | 🔴 Erreur interne - contactez le support |
 | Mûrs-Erigné | `49223` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sète | `34301` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Le Val-Saint-Père | `50616` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-10-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lespugue | `31295` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Verton | `62849` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
