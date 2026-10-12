@@ -1,15 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/10/2026 à 12:49:04 UTC
+**Dernière mise à jour :** 12/10/2026 à 21:35:39 UTC
 
-**Dernière mise à jour du markdown :** 12/10/2026 à 12:49:04 UTC
+**Dernière mise à jour du markdown :** 12/10/2026 à 21:35:39 UTC
 
-**Total :** 32 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Firminy | `42095` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
+| Auberville | `14024` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Les Brouzils | `85038` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Monétay-sur-Loire | `03177` | 2026-10-12 | 🔴 Erreur interne - contactez le support |
+| Bastia | `2B033` | 2026-10-12 | 🔴 Erreur interne - contactez le support |
 | Le Val-Saint-Père | `50616` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
+| Firminy | `42095` | 2026-10-12 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-12 | 🔴 Erreur interne - contactez le support |
 | Mûrs-Erigné | `49223` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -32,9 +38,6 @@
 | Saint-Galmier | `42222` | 2026-10-12 | 🔴 districtID manquant - Consulter rapport de validation |
 | Goincourt | `60277` | 2026-10-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Corancy | `58082` | 2026-10-12 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Les Brouzils | `85038` | 2026-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-11 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
