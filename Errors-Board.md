@@ -1,22 +1,22 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/10/2026 à 10:13:04 UTC
+**Dernière mise à jour :** 13/10/2026 à 17:59:28 UTC
 
-**Dernière mise à jour du markdown :** 13/10/2026 à 10:13:04 UTC
+**Dernière mise à jour du markdown :** 13/10/2026 à 17:59:28 UTC
 
 **Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mûrs-Erigné | `49223` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-10-13 | 🔴 Erreur interne - contactez le support |
 | Auberville | `14024` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Derval | `44051` | 2026-10-13 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Le Val-Saint-Père | `50616` | 2026-10-13 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-10-13 | 🔴 Seuil de suppression dépassé |
-| Mûrs-Erigné | `49223` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fenouillet | `31182` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-13 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-10-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
