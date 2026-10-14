@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2026 à 18:21:04 UTC
+**Dernière mise à jour :** 14/10/2026 à 22:05:33 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2026 à 18:21:04 UTC
+**Dernière mise à jour du markdown :** 14/10/2026 à 22:05:33 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Ayssènes | `12017` | 2026-10-14 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Dommartin | `69076` | 2026-10-14 | 🔴 Erreur interne - contactez le support |
