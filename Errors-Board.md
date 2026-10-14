@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 14/10/2026 à 07:12:38 UTC
+**Dernière mise à jour :** 14/10/2026 à 13:22:59 UTC
 
-**Dernière mise à jour du markdown :** 14/10/2026 à 07:12:38 UTC
+**Dernière mise à jour du markdown :** 14/10/2026 à 13:22:59 UTC
 
-**Total :** 33 erreurs
+**Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Pierre | `97416` | 2026-10-14 | 🔴 Erreur interne - contactez le support |
 | Auberville | `14024` | 2026-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-10-14 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
