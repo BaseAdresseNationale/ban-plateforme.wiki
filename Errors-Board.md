@@ -1,15 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/10/2026 à 07:04:16 UTC
+**Dernière mise à jour :** 15/10/2026 à 13:08:20 UTC
 
-**Dernière mise à jour du markdown :** 15/10/2026 à 07:04:16 UTC
+**Dernière mise à jour du markdown :** 15/10/2026 à 13:08:20 UTC
 
 **Total :** 34 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Pierre | `97416` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
-| Ayssènes | `12017` | 2026-10-15 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Auberville | `14024` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
