@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/10/2026 à 18:03:09 UTC
+**Dernière mise à jour :** 15/10/2026 à 21:58:31 UTC
 
-**Dernière mise à jour du markdown :** 15/10/2026 à 18:03:09 UTC
+**Dernière mise à jour du markdown :** 15/10/2026 à 21:58:31 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Pouilly-sur-Meuse | `55408` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
 | Leschaux | `74148` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
 | Goincourt | `60277` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Pierre | `97416` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
