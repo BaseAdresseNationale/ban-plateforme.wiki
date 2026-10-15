@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/10/2026 à 13:08:20 UTC
+**Dernière mise à jour :** 15/10/2026 à 18:03:09 UTC
 
-**Dernière mise à jour du markdown :** 15/10/2026 à 13:08:20 UTC
+**Dernière mise à jour du markdown :** 15/10/2026 à 18:03:09 UTC
 
-**Total :** 34 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Leschaux | `74148` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
+| Goincourt | `60277` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Pierre | `97416` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-10-15 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -34,7 +36,6 @@
 | Croutelle | `86088` | 2026-10-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lieuran-lès-Béziers | `34139` | 2026-10-15 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-10-15 | 🔴 districtID manquant - Consulter rapport de validation |
-| Goincourt | `60277` | 2026-10-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Élie | `97358` | 2026-10-15 | 🔴 Seuil de suppression dépassé |
 | Corancy | `58082` | 2026-10-15 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
