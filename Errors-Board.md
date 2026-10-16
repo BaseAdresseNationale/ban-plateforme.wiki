@@ -1,14 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/10/2026 à 05:32:33 UTC
+**Dernière mise à jour :** 16/10/2026 à 10:53:39 UTC
 
-**Dernière mise à jour du markdown :** 16/10/2026 à 05:32:33 UTC
+**Dernière mise à jour du markdown :** 16/10/2026 à 10:53:39 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Goincourt | `60277` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Fouquerolles | `60251` | 2026-10-16 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-16 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
