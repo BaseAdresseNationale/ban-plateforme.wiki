@@ -1,19 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/10/2026 à 15:15:56 UTC
+**Dernière mise à jour :** 16/10/2026 à 19:23:20 UTC
 
-**Dernière mise à jour du markdown :** 16/10/2026 à 15:15:56 UTC
+**Dernière mise à jour du markdown :** 16/10/2026 à 19:23:20 UTC
 
 **Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mûrs-Erigné | `49223` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fouquerolles | `60251` | 2026-10-16 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-16 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mûrs-Erigné | `49223` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Auberville | `14024` | 2026-10-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-10-16 | 🔴 Seuil de suppression dépassé |
 | Le Val-Saint-Père | `50616` | 2026-10-16 | 🔴 Seuil de suppression dépassé |
