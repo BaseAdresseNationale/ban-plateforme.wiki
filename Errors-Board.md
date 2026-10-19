@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/10/2026 à 19:04:39 UTC
+**Dernière mise à jour :** 19/10/2026 à 23:23:18 UTC
 
-**Dernière mise à jour du markdown :** 19/10/2026 à 19:04:39 UTC
+**Dernière mise à jour du markdown :** 19/10/2026 à 23:23:18 UTC
 
-**Total :** 33 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -21,7 +21,6 @@
 | Le Val-Saint-Père | `50616` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Planquery | `14506` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lespugue | `31295` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
