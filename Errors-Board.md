@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/10/2026 à 12:24:41 UTC
+**Dernière mise à jour :** 19/10/2026 à 19:04:39 UTC
 
-**Dernière mise à jour du markdown :** 19/10/2026 à 12:24:41 UTC
+**Dernière mise à jour du markdown :** 19/10/2026 à 19:04:39 UTC
 
-**Total :** 34 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Bordeaux | `33063` | 2026-10-19 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-10-19 | 🔴 Erreur interne - contactez le support |
-| Castetner | `64179` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Auberville | `14024` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -32,7 +32,6 @@
 | Coarraze | `64191` | 2026-10-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Le Subdray | `18255` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-10-19 | 🔴 districtID manquant - Consulter rapport de validation |
-| Ney | `39389` | 2026-10-19 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-10-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-10-19 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-10-19 | 🔴 mainTopoID manquant - Consulter rapport de validation |
