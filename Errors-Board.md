@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/10/2026 à 14:44:57 UTC
+**Dernière mise à jour :** 20/10/2026 à 18:58:45 UTC
 
-**Dernière mise à jour du markdown :** 20/10/2026 à 14:44:57 UTC
+**Dernière mise à jour du markdown :** 20/10/2026 à 18:58:45 UTC
 
-**Total :** 39 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Garat | `16146` | 2026-10-20 | 🔴 Seuil de suppression dépassé |
+| Mûrs-Erigné | `49223` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Cabannes | `13018` | 2026-10-20 | 🔴 Erreur interne - contactez le support |
 | Villeneuve | `33551` | 2026-10-20 | 🔴 Seuil de suppression dépassé |
 | Belval | `50044` | 2026-10-20 | 🔴 Seuil de suppression dépassé |
@@ -18,7 +22,6 @@
 | Fenouillet | `31182` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 8e Arrondissement | `13208` | 2026-10-20 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-10-20 | 🔴 Erreur interne - contactez le support |
-| Mûrs-Erigné | `49223` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Auberville | `14024` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-10-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-10-20 | 🔴 Seuil de suppression dépassé |
@@ -40,8 +43,6 @@
 | Lieuran-lès-Béziers | `34139` | 2026-10-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-10-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-10-20 | 🔴 districtID manquant - Consulter rapport de validation |
-| Mourenx | `64410` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
