@@ -1,18 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/10/2026 à 13:31:34 UTC
+**Dernière mise à jour :** 21/10/2026 à 18:26:27 UTC
 
-**Dernière mise à jour du markdown :** 21/10/2026 à 13:31:34 UTC
+**Dernière mise à jour du markdown :** 21/10/2026 à 18:26:27 UTC
 
-**Total :** 35 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Royan | `17306` | 2026-10-21 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-10-21 | 🔴 Erreur interne - contactez le support |
 | Garat | `16146` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | Belval | `50044` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Urée | `50124` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
