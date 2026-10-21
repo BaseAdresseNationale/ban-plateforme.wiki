@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/10/2026 à 18:26:27 UTC
+**Dernière mise à jour :** 21/10/2026 à 22:09:38 UTC
 
-**Dernière mise à jour du markdown :** 21/10/2026 à 18:26:27 UTC
+**Dernière mise à jour du markdown :** 21/10/2026 à 22:09:38 UTC
 
-**Total :** 36 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bellevigne-en-Layon | `49345` | 2026-10-21 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Royan | `17306` | 2026-10-21 | 🔴 Erreur interne - contactez le support |
@@ -21,7 +23,6 @@
 | Le Val-Saint-Père | `50616` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | Auberville | `14024` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fouquerolles | `60251` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-10-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
 | Briec | `29020` | 2026-10-21 | 🔴 Seuil de suppression dépassé |
