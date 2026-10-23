@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/10/2026 à 01:17:01 UTC
+**Dernière mise à jour :** 23/10/2026 à 07:04:54 UTC
 
-**Dernière mise à jour du markdown :** 23/10/2026 à 01:17:01 UTC
+**Dernière mise à jour du markdown :** 23/10/2026 à 07:04:54 UTC
 
-**Total :** 37 erreurs
+**Total :** 36 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -39,7 +39,6 @@
 | Castetner | `64179` | 2026-10-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Beaucaire | `30032` | 2026-10-22 | 🔴 Erreur interne - contactez le support |
 | Fondettes | `37109` | 2026-10-22 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-10-22 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
