@@ -1,25 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 30/10/2026 à 16:57:20 UTC
+**Dernière mise à jour :** 30/10/2026 à 21:25:06 UTC
 
-**Dernière mise à jour du markdown :** 30/10/2026 à 16:57:20 UTC
+**Dernière mise à jour du markdown :** 30/10/2026 à 21:25:06 UTC
 
 **Total :** 38 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebillière | `06103` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-10-30 | 🔴 Erreur interne - contactez le support |
 | Mûrs-Erigné | `49223` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-10-30 | 🔴 districtID manquant - Consulter rapport de validation |
 | Guebwiller | `68112` | 2026-10-30 | 🔴 Erreur interne - contactez le support |
 | Garat | `16146` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Belval | `50044` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-10-30 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Chapelle-Urée | `50124` | 2026-10-30 | 🔴 Seuil de suppression dépassé |
