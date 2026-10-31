@@ -1,17 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 31/10/2026 à 15:08:24 UTC
+**Dernière mise à jour :** 31/10/2026 à 19:45:35 UTC
 
-**Dernière mise à jour du markdown :** 31/10/2026 à 15:08:24 UTC
+**Dernière mise à jour du markdown :** 31/10/2026 à 19:45:35 UTC
 
 **Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-10-31 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-10-31 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebillière | `06103` | 2026-10-31 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-10-31 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-10-31 | 🔴 Seuil de suppression dépassé |
