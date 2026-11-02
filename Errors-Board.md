@@ -1,27 +1,30 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/11/2026 à 08:58:37 UTC
+**Dernière mise à jour :** 02/11/2026 à 19:25:51 UTC
 
-**Dernière mise à jour du markdown :** 02/11/2026 à 08:58:37 UTC
+**Dernière mise à jour du markdown :** 02/11/2026 à 19:25:51 UTC
 
-**Total :** 39 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Garat | `16146` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
+| Fenouillet | `31182` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ars-sur-Moselle | `57032` | 2026-11-02 | 🔴 Erreur interne - contacter le support |
+| Verton | `62849` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
+| Saint-Paul | `97415` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
 | Nantes | `44109` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Roquebillière | `06103` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Pierrelatte | `26235` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Terre-de-Haut | `97131` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
-| Garat | `16146` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-11-02 | 🔴 districtID manquant - Consulter rapport de validation |
-| Fenouillet | `31182` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Belval | `50044` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | La Chapelle-Urée | `50124` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Auberville | `14024` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -32,7 +35,6 @@
 | Stains | `93072` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Ventes-de-Bourse | `61499` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Verton | `62849` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Saint-Gladie-Arrive-Munein | `64480` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Croutelle | `86088` | 2026-11-02 | 🔴 districtID manquant - Consulter rapport de validation |
