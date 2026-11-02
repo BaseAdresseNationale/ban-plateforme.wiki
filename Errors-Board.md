@@ -1,14 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/11/2026 à 01:19:45 UTC
+**Dernière mise à jour :** 02/11/2026 à 08:58:37 UTC
 
-**Dernière mise à jour du markdown :** 02/11/2026 à 01:19:45 UTC
+**Dernière mise à jour du markdown :** 02/11/2026 à 08:58:37 UTC
 
-**Total :** 37 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Bordeaux | `33063` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-11-02 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-11-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -38,8 +40,8 @@
 | Le Subdray | `18255` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
 | Lieuran-lès-Béziers | `34139` | 2026-11-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saint-Élie | `97358` | 2026-11-02 | 🔴 Seuil de suppression dépassé |
-| Corancy | `58082` | 2026-11-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-11-02 | 🔴 districtID manquant - Consulter rapport de validation |
+| Corancy | `58082` | 2026-11-02 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
