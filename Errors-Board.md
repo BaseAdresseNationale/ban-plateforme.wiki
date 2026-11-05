@@ -1,23 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/11/2026 à 01:20:20 UTC
+**Dernière mise à jour :** 05/11/2026 à 17:53:03 UTC
 
-**Dernière mise à jour du markdown :** 05/11/2026 à 01:20:20 UTC
+**Dernière mise à jour du markdown :** 05/11/2026 à 17:53:03 UTC
 
 **Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Villers-Bretonneux | `80799` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-11-05 | 🔴 Erreur interne - contacter le support |
+| Stains | `93072` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bordeaux | `33063` | 2026-11-05 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-11-05 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Vézins-de-Lévézou | `12294` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
-| Ars-sur-Moselle | `57032` | 2026-11-05 | 🔴 Erreur interne - contacter le support |
-| Bordeaux | `33063` | 2026-11-05 | 🔴 Erreur interne - contactez le support |
 | Alloue | `16007` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Terre-de-Haut | `97131` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
-| Pierrelatte | `26235` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
 | Fenouillet | `31182` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
 | Belval | `50044` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
@@ -29,7 +30,6 @@
 | Fouquerolles | `60251` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Briec | `29020` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lespugue | `31295` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
 | Les Ventes-de-Bourse | `61499` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Coarraze | `64191` | 2026-11-05 | 🔴 districtID manquant - Consulter rapport de validation |
