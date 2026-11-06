@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/11/2026 à 13:52:18 UTC
+**Dernière mise à jour :** 06/11/2026 à 20:16:14 UTC
 
-**Dernière mise à jour du markdown :** 06/11/2026 à 13:52:18 UTC
+**Dernière mise à jour du markdown :** 06/11/2026 à 20:16:14 UTC
 
-**Total :** 39 erreurs
+**Total :** 41 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bédarieux | `34028` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
+| Villers-Bretonneux | `80799` | 2026-11-06 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-11-06 | 🔴 Erreur interne - contacter le support |
+| Plappeville | `57545` | 2026-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-André | `97409` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
 | Tourcoing | `59599` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
 | Narbonne | `11262` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
@@ -37,10 +43,6 @@
 | Corancy | `58082` | 2026-11-06 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Saint-Galmier | `42222` | 2026-11-06 | 🔴 districtID manquant - Consulter rapport de validation |
 | Les Brouzils | `85038` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Villers-Bretonneux | `80799` | 2026-11-05 | 🔴 Seuil de suppression dépassé |
-| Ars-sur-Moselle | `57032` | 2026-11-05 | 🔴 Erreur interne - contacter le support |
 | Stains | `93072` | 2026-11-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
