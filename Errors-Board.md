@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/11/2026 à 05:30:31 UTC
+**Dernière mise à jour :** 06/11/2026 à 13:52:18 UTC
 
-**Dernière mise à jour du markdown :** 06/11/2026 à 05:30:31 UTC
+**Dernière mise à jour du markdown :** 06/11/2026 à 13:52:18 UTC
 
-**Total :** 36 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-André | `97409` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
+| Tourcoing | `59599` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
+| Narbonne | `11262` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-06 | 🔴 Erreur interne - contactez le support |
 | Alloue | `16007` | 2026-11-06 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-11-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
