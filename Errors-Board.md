@@ -1,17 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 09/11/2026 à 07:42:09 UTC
+**Dernière mise à jour :** 09/11/2026 à 18:26:16 UTC
 
-**Dernière mise à jour du markdown :** 09/11/2026 à 07:42:09 UTC
+**Dernière mise à jour du markdown :** 09/11/2026 à 18:26:16 UTC
 
-**Total :** 36 erreurs
+**Total :** 37 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-11-09 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ars-sur-Moselle | `57032` | 2026-11-09 | 🔴 Erreur interne - contacter le support |
+| Briec | `29020` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
+| Saulce-sur-Rhône | `26337` | 2026-11-09 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-11-09 | 🔴 Erreur interne - contactez le support |
 | Stains | `93072` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villers-Bretonneux | `80799` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -26,7 +28,6 @@
 | Firminy | `42095` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
 | Auberville | `14024` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Fouquerolles | `60251` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
-| Briec | `29020` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
 | Le Val-Saint-Père | `50616` | 2026-11-09 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Ventes-de-Bourse | `61499` | 2026-11-09 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
