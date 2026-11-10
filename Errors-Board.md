@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 10/11/2026 à 17:32:02 UTC
+**Dernière mise à jour :** 10/11/2026 à 22:56:12 UTC
 
-**Dernière mise à jour du markdown :** 10/11/2026 à 17:32:02 UTC
+**Dernière mise à jour du markdown :** 10/11/2026 à 22:56:12 UTC
 
-**Total :** 31 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-10 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-11-10 | 🔴 Erreur interne - contacter le support |
 | Saint-Élie | `97358` | 2026-11-10 | 🔴 Seuil de suppression dépassé |
 | Lespugue | `31295` | 2026-11-10 | 🔴 Seuil de suppression dépassé |
@@ -17,7 +19,6 @@
 | Villeneuve | `33551` | 2026-11-10 | 🔴 Seuil de suppression dépassé |
 | La Possession | `97408` | 2026-11-10 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-10 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Stains | `93072` | 2026-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-11-10 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
