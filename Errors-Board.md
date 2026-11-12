@@ -1,16 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 12/11/2026 à 17:57:29 UTC
+**Dernière mise à jour :** 12/11/2026 à 23:27:10 UTC
 
-**Dernière mise à jour du markdown :** 12/11/2026 à 17:57:29 UTC
+**Dernière mise à jour du markdown :** 12/11/2026 à 23:27:10 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ars-sur-Moselle | `57032` | 2026-11-12 | 🔴 Erreur interne - contacter le support |
 | Mourenx | `64410` | 2026-11-12 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-12 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-11-12 | 🔴 Erreur interne - contacter le support |
 | Lespugue | `31295` | 2026-11-12 | 🔴 Seuil de suppression dépassé |
 | Belval | `50044` | 2026-11-12 | 🔴 Seuil de suppression dépassé |
 | Villeneuve | `33551` | 2026-11-12 | 🔴 Seuil de suppression dépassé |
