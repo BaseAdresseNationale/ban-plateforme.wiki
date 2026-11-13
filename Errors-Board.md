@@ -1,21 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 13/11/2026 à 14:04:07 UTC
+**Dernière mise à jour :** 13/11/2026 à 21:13:54 UTC
 
-**Dernière mise à jour du markdown :** 13/11/2026 à 14:04:07 UTC
+**Dernière mise à jour du markdown :** 13/11/2026 à 21:13:54 UTC
 
-**Total :** 31 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-11-13 | 🔴 Erreur interne - contactez le support |
-| Nantes | `44109` | 2026-11-13 | 🔴 Erreur interne - contactez le support |
-| Couëron | `44047` | 2026-11-13 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-13 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-11-13 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-13 | 🔴 Erreur interne - contacter le support |
-| Belval | `50044` | 2026-11-13 | 🔴 Seuil de suppression dépassé |
-| Lespugue | `31295` | 2026-11-13 | 🔴 Seuil de suppression dépassé |
+| Couëron | `44047` | 2026-11-13 | 🔴 Erreur interne - contactez le support |
 | Saint-Élie | `97358` | 2026-11-13 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-11-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villeneuve | `33551` | 2026-11-13 | 🔴 Seuil de suppression dépassé |
