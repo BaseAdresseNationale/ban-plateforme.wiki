@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/11/2026 à 11:14:07 UTC
+**Dernière mise à jour :** 19/11/2026 à 20:04:29 UTC
 
-**Dernière mise à jour du markdown :** 19/11/2026 à 11:14:07 UTC
+**Dernière mise à jour du markdown :** 19/11/2026 à 20:04:29 UTC
 
-**Total :** 42 erreurs
+**Total :** 44 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Sables-d'Olonne | `85194` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Les Brouzils | `85038` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mourenx | `64410` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Ars-sur-Moselle | `57032` | 2026-11-19 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
@@ -26,10 +32,6 @@
 | Thouaré-sur-Loire | `44204` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
 | Le Pellerin | `44120` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
 | Bruges | `33075` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
-| Les Brouzils | `85038` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
-| Ars-sur-Moselle | `57032` | 2026-11-19 | 🔴 Erreur interne - contacter le support |
 | Saugues | `43234` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
 | Buc | `90020` | 2026-11-19 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
 | Stains | `93072` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
