@@ -1,13 +1,31 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/11/2026 à 02:19:39 UTC
+**Dernière mise à jour :** 19/11/2026 à 11:14:07 UTC
 
-**Dernière mise à jour du markdown :** 19/11/2026 à 02:19:39 UTC
+**Dernière mise à jour du markdown :** 19/11/2026 à 11:14:07 UTC
 
-**Total :** 24 erreurs
+**Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Neuvic | `19148` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
+| Bègles | `33039` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Talence | `33522` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-de-Médoc | `33376` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Rezé | `44143` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Le Pellerin | `44120` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-19 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-19 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-19 | 🔴 Seuil de suppression dépassé |
