@@ -1,19 +1,46 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/11/2026 à 02:03:09 UTC
+**Dernière mise à jour :** 20/11/2026 à 10:59:12 UTC
 
-**Dernière mise à jour du markdown :** 20/11/2026 à 02:03:09 UTC
+**Dernière mise à jour du markdown :** 20/11/2026 à 10:59:12 UTC
 
-**Total :** 26 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bordeaux | `33063` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Bègles | `33039` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Thouaré-sur-Loire | `44204` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Floirac | `33167` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Martignas-sur-Jalle | `33273` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Bouliac | `33065` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Jean-de-Boiseau | `44166` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Sautron | `44194` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-de-Médoc | `33376` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Parempuyre | `33312` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Herblain | `44162` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Sainte-Luce-sur-Loire | `44172` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Gradignan | `33192` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Indre | `44074` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| La Chapelle-sur-Erdre | `44035` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Mauves-sur-Loire | `44094` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Carquefou | `44026` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-11-20 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Stains | `93072` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saugues | `43234` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Buc | `90020` | 2026-11-20 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
