@@ -1,14 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/11/2026 à 10:59:12 UTC
+**Dernière mise à jour :** 20/11/2026 à 19:02:27 UTC
 
-**Dernière mise à jour du markdown :** 20/11/2026 à 10:59:12 UTC
+**Dernière mise à jour du markdown :** 20/11/2026 à 19:02:27 UTC
 
-**Total :** 53 erreurs
+**Total :** 54 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Bordeaux | `33063` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Célerin | `72271` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Le Bouscat | `33069` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Bègles | `33039` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Thouaré-sur-Loire | `44204` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
@@ -37,8 +40,6 @@
 | Bruges | `33075` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Pessac | `33318` | 2026-11-20 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-11-20 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-20 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-11-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
