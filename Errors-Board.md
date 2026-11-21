@@ -1,17 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 21/11/2026 à 01:08:10 UTC
+**Dernière mise à jour :** 21/11/2026 à 09:18:38 UTC
 
-**Dernière mise à jour du markdown :** 21/11/2026 à 01:08:10 UTC
+**Dernière mise à jour du markdown :** 21/11/2026 à 09:18:38 UTC
 
-**Total :** 26 erreurs
+**Total :** 32 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Hilaire-du-Maine | `53226` | 2026-11-21 | 🔴 Seuil de suppression dépassé |
+| Bordeaux | `33063` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
+| Blanquefort | `33056` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-21 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-21 | 🔴 Seuil de suppression dépassé |
-| Bordeaux | `33063` | 2026-11-21 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-21 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-21 | 🔴 Seuil de suppression dépassé |
 | Saugues | `43234` | 2026-11-21 | 🔴 Seuil de suppression dépassé |
