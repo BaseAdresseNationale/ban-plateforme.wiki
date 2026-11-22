@@ -1,21 +1,21 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/11/2026 à 10:48:35 UTC
+**Dernière mise à jour :** 22/11/2026 à 18:16:59 UTC
 
-**Dernière mise à jour du markdown :** 22/11/2026 à 10:48:35 UTC
+**Dernière mise à jour du markdown :** 22/11/2026 à 18:16:59 UTC
 
 **Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-11-22 | 🔴 Seuil de suppression dépassé |
 | Bègles | `33039` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Le Bouscat | `33069` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Blanquefort | `33056` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Mérignac | `33281` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mourenx | `64410` | 2026-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-22 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-11-22 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-22 | 🔴 Seuil de suppression dépassé |
 | Saugues | `43234` | 2026-11-22 | 🔴 Seuil de suppression dépassé |
