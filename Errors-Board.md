@@ -1,13 +1,23 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/11/2026 à 00:00:31 UTC
+**Dernière mise à jour :** 23/11/2026 à 08:38:48 UTC
 
-**Dernière mise à jour du markdown :** 23/11/2026 à 00:00:31 UTC
+**Dernière mise à jour du markdown :** 23/11/2026 à 08:38:48 UTC
 
-**Total :** 30 erreurs
+**Total :** 35 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bègles | `33039` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Nantes | `44109` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Orvault | `44114` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Couëron | `44047` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Bouguenais | `44020` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Mérignac | `33281` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-11-23 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-23 | 🔴 Erreur interne - contacter le support |
 | Neuvic | `19148` | 2026-11-23 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-11-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -28,11 +38,6 @@
 | Les Brouzils | `85038` | 2026-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-22 | 🔴 Seuil de suppression dépassé |
-| Bègles | `33039` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
-| Le Bouscat | `33069` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
-| Bordeaux | `33063` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
-| Blanquefort | `33056` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
-| Mérignac | `33281` | 2026-11-22 | 🔴 Erreur interne - contactez le support |
 | Amorots-Succos | `64019` | 2026-01-20 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Monmarvès | `24279` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Orliac | `24313` | 2026-01-13 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
