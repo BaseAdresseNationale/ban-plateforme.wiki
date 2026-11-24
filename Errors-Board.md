@@ -1,16 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/11/2026 à 14:42:40 UTC
+**Dernière mise à jour :** 24/11/2026 à 17:05:50 UTC
 
-**Dernière mise à jour du markdown :** 24/11/2026 à 14:42:40 UTC
+**Dernière mise à jour du markdown :** 24/11/2026 à 17:05:50 UTC
 
-**Total :** 26 erreurs
+**Total :** 24 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Ars-sur-Moselle | `57032` | 2026-11-24 | 🔴 Erreur interne - contacter le support |
-| Bègles | `33039` | 2026-11-24 | 🔴 Erreur interne - contactez le support |
-| Ambarès-et-Lagrave | `33003` | 2026-11-24 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-24 | 🔴 Seuil de suppression dépassé |
