@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/11/2026 à 01:57:57 UTC
+**Dernière mise à jour :** 25/11/2026 à 11:07:11 UTC
 
-**Dernière mise à jour du markdown :** 25/11/2026 à 01:57:57 UTC
+**Dernière mise à jour du markdown :** 25/11/2026 à 11:07:11 UTC
 
-**Total :** 24 erreurs
+**Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Bègles | `33039` | 2026-11-25 | 🔴 Erreur interne - contactez le support |
+| Le Bouscat | `33069` | 2026-11-25 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-25 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-11-25 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-25 | 🔴 Seuil de suppression dépassé |
