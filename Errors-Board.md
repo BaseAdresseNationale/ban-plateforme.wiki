@@ -1,14 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/11/2026 à 03:58:27 UTC
+**Dernière mise à jour :** 26/11/2026 à 13:44:26 UTC
 
-**Dernière mise à jour du markdown :** 26/11/2026 à 03:58:27 UTC
+**Dernière mise à jour du markdown :** 26/11/2026 à 13:44:26 UTC
 
-**Total :** 25 erreurs
+**Total :** 29 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
 | Rochecorbon | `37203` | 2026-11-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Bègles | `33039` | 2026-11-26 | 🔴 Erreur interne - contactez le support |
+| Ambarès-et-Lagrave | `33003` | 2026-11-26 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-26 | 🔴 Erreur interne - contactez le support |
+| Talence | `33522` | 2026-11-26 | 🔴 Erreur interne - contactez le support |
 | Les Brouzils | `85038` | 2026-11-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-11-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-26 | 🔴 Seuil de suppression dépassé |
