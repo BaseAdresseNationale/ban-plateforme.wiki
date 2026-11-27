@@ -1,21 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/11/2026 à 04:50:21 UTC
+**Dernière mise à jour :** 27/11/2026 à 10:41:05 UTC
 
-**Dernière mise à jour du markdown :** 27/11/2026 à 04:50:21 UTC
+**Dernière mise à jour du markdown :** 27/11/2026 à 10:41:05 UTC
 
-**Total :** 27 erreurs
+**Total :** 26 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Bordeaux | `33063` | 2026-11-27 | 🔴 Erreur interne - contactez le support |
+| Ars-sur-Moselle | `57032` | 2026-11-27 | 🔴 Erreur interne - contacter le support |
+| Rochecorbon | `37203` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Neuvic | `19148` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
-| Rochecorbon | `37203` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Ars-sur-Moselle | `57032` | 2026-11-27 | 🔴 Erreur interne - contacter le support |
 | Stains | `93072` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saugues | `43234` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
