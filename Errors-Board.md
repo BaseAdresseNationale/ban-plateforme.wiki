@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 27/11/2026 à 10:41:05 UTC
+**Dernière mise à jour :** 27/11/2026 à 14:45:13 UTC
 
-**Dernière mise à jour du markdown :** 27/11/2026 à 10:41:05 UTC
+**Dernière mise à jour du markdown :** 27/11/2026 à 14:45:13 UTC
 
 **Total :** 26 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Stains | `93072` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-11-27 | 🔴 Erreur interne - contacter le support |
 | Rochecorbon | `37203` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -15,11 +17,9 @@
 | Mourenx | `64410` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Neuvic | `19148` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
-| Stains | `93072` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saugues | `43234` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Buc | `90020` | 2026-11-27 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
-| Firminy | `42095` | 2026-11-27 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-11-27 | 🔴 districtID manquant - Consulter rapport de validation |
 | Auberville | `14024` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-11-27 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
