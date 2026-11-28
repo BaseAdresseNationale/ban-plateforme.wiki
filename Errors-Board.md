@@ -1,13 +1,42 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/11/2026 à 15:58:53 UTC
+**Dernière mise à jour :** 28/11/2026 à 22:26:56 UTC
 
-**Dernière mise à jour du markdown :** 28/11/2026 à 15:58:53 UTC
+**Dernière mise à jour du markdown :** 28/11/2026 à 22:26:56 UTC
 
-**Total :** 39 erreurs
+**Total :** 64 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Les Brouzils | `85038` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Sablé-sur-Sarthe | `72264` | 2026-11-28 | 🔴 Seuil de suppression dépassé |
+| Orthez | `64430` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Boès | `64471` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Lanneplaà | `64312` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Mesplède | `64382` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Sault-de-Navailles | `64510` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Loubieng | `64349` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard | `64491` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Salles-Mongiscard | `64500` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Sallespisse | `64501` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Maslacq | `64367` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Lucq-de-Béarn | `64359` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Os-Marsillon | `64431` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Lagor | `64301` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Lahourcade | `64306` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Casteide-Candau | `64172` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Boumourt | `64144` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Bésingrand | `64117` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Baigts-de-Béarn | `64087` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Laà-Mondrans | `64286` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Cuqueron | `64197` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Castillon (Canton d'Arthez-de-Béarn) | `64181` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Castetner | `64179` | 2026-11-28 | 🔴 Seuil de suppression dépassé |
+| Doazon | `64200` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Labeyrie | `64295` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Artix | `64061` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Castétis | `64177` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Marseille 12e Arrondissement | `13212` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Marseille 13e Arrondissement | `13213` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Marseille 8e Arrondissement | `13208` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
@@ -22,10 +51,6 @@
 | Plérin | `22187` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-28 | 🔴 Erreur interne - contacter le support |
-| Les Brouzils | `85038` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Sablé-sur-Sarthe | `72264` | 2026-11-28 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-11-28 | 🔴 Seuil de suppression dépassé |
 | Stains | `93072` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Firminy | `42095` | 2026-11-28 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-11-28 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
