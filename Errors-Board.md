@@ -1,13 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 28/11/2026 à 06:42:51 UTC
+**Dernière mise à jour :** 28/11/2026 à 15:58:53 UTC
 
-**Dernière mise à jour du markdown :** 28/11/2026 à 06:42:51 UTC
+**Dernière mise à jour du markdown :** 28/11/2026 à 15:58:53 UTC
 
-**Total :** 28 erreurs
+**Total :** 39 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 12e Arrondissement | `13212` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Marseille 13e Arrondissement | `13213` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Marseille 8e Arrondissement | `13208` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Marseille 6e Arrondissement | `13206` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Marseille 1er Arrondissement | `13201` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Saint-Brieuc | `22278` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Plœuc-L'Hermitage | `22203` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Binic-Étables-sur-Mer | `22055` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Yffiniac | `22389` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Pordic | `22251` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
+| Trégueux | `22360` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Plérin | `22187` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Bordeaux | `33063` | 2026-11-28 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-28 | 🔴 Erreur interne - contacter le support |
