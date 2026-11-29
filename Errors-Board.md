@@ -1,13 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 29/11/2026 à 03:31:10 UTC
+**Dernière mise à jour :** 29/11/2026 à 12:59:19 UTC
 
-**Dernière mise à jour du markdown :** 29/11/2026 à 03:31:10 UTC
+**Dernière mise à jour du markdown :** 29/11/2026 à 12:59:19 UTC
 
-**Total :** 26 erreurs
+**Total :** 40 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 13e Arrondissement | `13213` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Marseille 16e Arrondissement | `13216` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Marseille 5e Arrondissement | `13205` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Marseille 2e Arrondissement | `13202` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Bègles | `33039` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Villenave-d'Ornon | `33550` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-de-Médoc | `33376` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Cenon | `33119` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Bruges | `33075` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
+| Bordeaux | `33063` | 2026-11-29 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-11-29 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-11-29 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-11-29 | 🔴 Seuil de suppression dépassé |
