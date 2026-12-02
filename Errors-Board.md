@@ -1,19 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 02/12/2026 à 01:28:33 UTC
+**Dernière mise à jour :** 02/12/2026 à 23:57:53 UTC
 
-**Dernière mise à jour du markdown :** 02/12/2026 à 01:28:33 UTC
+**Dernière mise à jour du markdown :** 02/12/2026 à 23:57:53 UTC
 
-**Total :** 26 erreurs
+**Total :** 33 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ars-sur-Moselle | `57032` | 2026-12-02 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-12-02 | 🔴 Seuil de suppression dépassé |
+| Labastide-Cézéracq | `64288` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
+| Puyoô | `64461` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
+| Sallespisse | `64501` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
+| Loubieng | `64349` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
+| Boumourt | `64144` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-02 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Inzinzac-Lochrist | `56090` | 2026-12-02 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Koné | `98811` | 2026-12-02 | 🔴 Erreur interne - contactez le support |
+| Ars-sur-Moselle | `57032` | 2026-12-02 | 🔴 Erreur interne - contacter le support |
 | Firminy | `42095` | 2026-12-02 | 🔴 districtID manquant - Consulter rapport de validation |
 | Neuvic | `19148` | 2026-12-02 | 🔴 Seuil de suppression dépassé |
 | Saugues | `43234` | 2026-12-02 | 🔴 Seuil de suppression dépassé |
