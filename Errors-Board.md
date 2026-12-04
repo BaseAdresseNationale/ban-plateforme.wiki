@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 04/12/2026 à 13:29:58 UTC
+**Dernière mise à jour :** 04/12/2026 à 21:50:06 UTC
 
-**Dernière mise à jour du markdown :** 04/12/2026 à 13:29:58 UTC
+**Dernière mise à jour du markdown :** 04/12/2026 à 21:50:06 UTC
 
 **Total :** 27 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ars-sur-Moselle | `57032` | 2026-12-04 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-12-04 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-12-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-04 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-12-04 | 🔴 Erreur interne - contacter le support |
 | Rochecorbon | `37203` | 2026-12-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-04 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sochaux | `25547` | 2026-12-04 | 🔴 Seuil de suppression dépassé |
