@@ -1,27 +1,27 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 05/12/2026 à 12:59:57 UTC
+**Dernière mise à jour :** 05/12/2026 à 21:15:04 UTC
 
-**Dernière mise à jour du markdown :** 05/12/2026 à 12:59:57 UTC
+**Dernière mise à jour du markdown :** 05/12/2026 à 21:15:04 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ars-sur-Moselle | `57032` | 2026-12-05 | 🔴 Erreur interne - contacter le support |
-| Saint-Jean-Soleymieux | `42240` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Brouzils | `85038` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-12-05 | 🔴 Seuil de suppression dépassé |
+| Avrillé | `49015` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mûrs-Erigné | `49223` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-05 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-12-05 | 🔴 Erreur interne - contacter le support |
+| Saint-Jean-Soleymieux | `42240` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rochecorbon | `37203` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-12-05 | 🔴 Seuil de suppression dépassé |
 | Sochaux | `25547` | 2026-12-05 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-12-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Saugues | `43234` | 2026-12-05 | 🔴 Seuil de suppression dépassé |
-| Avrillé | `49015` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mûrs-Erigné | `49223` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Buc | `90020` | 2026-12-05 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
 | Sérignan | `34299` | 2026-12-05 | 🔴 districtID manquant - Consulter rapport de validation |
 | Auberville | `14024` | 2026-12-05 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
