@@ -1,20 +1,20 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 06/12/2026 à 12:56:33 UTC
+**Dernière mise à jour :** 06/12/2026 à 21:09:36 UTC
 
-**Dernière mise à jour du markdown :** 06/12/2026 à 12:56:33 UTC
+**Dernière mise à jour du markdown :** 06/12/2026 à 21:09:36 UTC
 
 **Total :** 28 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Ars-sur-Moselle | `57032` | 2026-12-06 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-12-06 | 🔴 Seuil de suppression dépassé |
-| Mûrs-Erigné | `49223` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Avrillé | `49015` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-06 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-12-06 | 🔴 Erreur interne - contacter le support |
+| Mûrs-Erigné | `49223` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Avrillé | `49015` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Rochecorbon | `37203` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Jean-Soleymieux | `42240` | 2026-12-06 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
