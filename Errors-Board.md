@@ -1,13 +1,16 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 07/12/2026 à 03:03:06 UTC
+**Dernière mise à jour :** 07/12/2026 à 14:47:02 UTC
 
-**Dernière mise à jour du markdown :** 07/12/2026 à 03:03:06 UTC
+**Dernière mise à jour du markdown :** 07/12/2026 à 14:47:02 UTC
 
-**Total :** 28 erreurs
+**Total :** 30 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rochecorbon | `37203` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Saint-Coutant | `16310` | 2026-12-07 | 🔴 Seuil de suppression dépassé |
+| Serres-Sainte-Marie | `64521` | 2026-12-07 | 🔴 Seuil de suppression dépassé |
 | Ars-sur-Moselle | `57032` | 2026-12-07 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Sablé-sur-Sarthe | `72264` | 2026-12-07 | 🔴 Seuil de suppression dépassé |
@@ -15,7 +18,6 @@
 | Castetner | `64179` | 2026-12-07 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Rochecorbon | `37203` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Jean-Soleymieux | `42240` | 2026-12-07 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-12-07 | 🔴 Seuil de suppression dépassé |
