@@ -1,18 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 15/12/2026 à 16:25:57 UTC
+**Dernière mise à jour :** 15/12/2026 à 16:50:51 UTC
 
-**Dernière mise à jour du markdown :** 15/12/2026 à 16:25:57 UTC
+**Dernière mise à jour du markdown :** 15/12/2026 à 16:50:51 UTC
 
 **Total :** 42 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Lamentin | `97115` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
 | Serres-Sainte-Marie | `64521` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
 | Vannes | `56260` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
 | La Salvetat-Peyralès | `12258` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
-| Lamentin | `97115` | 2026-12-15 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Ars-sur-Moselle | `57032` | 2026-12-15 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-15 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
