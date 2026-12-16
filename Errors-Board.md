@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 16/12/2026 à 07:52:35 UTC
+**Dernière mise à jour :** 16/12/2026 à 18:41:16 UTC
 
-**Dernière mise à jour du markdown :** 16/12/2026 à 07:52:35 UTC
+**Dernière mise à jour du markdown :** 16/12/2026 à 18:41:16 UTC
 
-**Total :** 43 erreurs
+**Total :** 48 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rochecorbon | `37203` | 2026-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Marseille 13e Arrondissement | `13213` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
+| Marseille 15e Arrondissement | `13215` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
+| Marseille 8e Arrondissement | `13208` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
+| Marseille 6e Arrondissement | `13206` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
 | Vannes | `56260` | 2026-12-16 | 🔴 Seuil de suppression dépassé |
 | Koné | `98811` | 2026-12-16 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-16 | 🔴 Erreur interne - contacter le support |
@@ -17,7 +23,6 @@
 | Laigné-Saint-Gervais | `72155` | 2026-12-16 | 🔴 Seuil de suppression dépassé |
 | Serres-Sainte-Marie | `64521` | 2026-12-16 | 🔴 Seuil de suppression dépassé |
 | La Salvetat-Peyralès | `12258` | 2026-12-16 | 🔴 Seuil de suppression dépassé |
-| Rochecorbon | `37203` | 2026-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mourenx | `64410` | 2026-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-16 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-16 | 🔴 Seuil de suppression dépassé |
