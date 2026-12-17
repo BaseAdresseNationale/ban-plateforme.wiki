@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2026 à 18:56:23 UTC
+**Dernière mise à jour :** 17/12/2026 à 22:42:00 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2026 à 18:56:23 UTC
+**Dernière mise à jour du markdown :** 17/12/2026 à 22:42:00 UTC
 
 **Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sablé-sur-Sarthe | `72264` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Saint-Martin-du-Vieux-Bellême | `61426` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Maurs | `15122` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
@@ -20,7 +21,6 @@
 | Rochecorbon | `37203` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Koné | `98811` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-17 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Vannes | `56260` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lamentin | `97115` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
