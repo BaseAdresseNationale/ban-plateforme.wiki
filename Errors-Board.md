@@ -1,13 +1,15 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2026 à 13:59:56 UTC
+**Dernière mise à jour :** 17/12/2026 à 18:56:23 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2026 à 13:59:56 UTC
+**Dernière mise à jour du markdown :** 17/12/2026 à 18:56:23 UTC
 
-**Total :** 49 erreurs
+**Total :** 51 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Martin-du-Vieux-Bellême | `61426` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Maurs | `15122` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Marseille 13e Arrondissement | `13213` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
 | Marseille 16e Arrondissement | `13216` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
 | Marseille 12e Arrondissement | `13212` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
