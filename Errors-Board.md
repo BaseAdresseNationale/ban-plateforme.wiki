@@ -1,17 +1,24 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2026 à 06:54:52 UTC
+**Dernière mise à jour :** 17/12/2026 à 13:59:56 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2026 à 06:54:52 UTC
+**Dernière mise à jour du markdown :** 17/12/2026 à 13:59:56 UTC
 
-**Total :** 43 erreurs
+**Total :** 49 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 13e Arrondissement | `13213` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 16e Arrondissement | `13216` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 12e Arrondissement | `13212` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 9e Arrondissement | `13209` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Marseille 3e Arrondissement | `13203` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Rochecorbon | `37203` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Koné | `98811` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-17 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
-| Rochecorbon | `37203` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vannes | `56260` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lamentin | `97115` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
@@ -22,7 +29,6 @@
 | La Salvetat-Peyralès | `12258` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Castetner | `64179` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Avrillé | `49015` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Neufmoutiers-en-Brie | `77336` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Mûrs-Erigné | `49223` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Jean-Soleymieux | `42240` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Neuvic | `19148` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
