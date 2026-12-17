@@ -1,17 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 17/12/2026 à 00:45:30 UTC
+**Dernière mise à jour :** 17/12/2026 à 06:54:52 UTC
 
-**Dernière mise à jour du markdown :** 17/12/2026 à 00:45:30 UTC
+**Dernière mise à jour du markdown :** 17/12/2026 à 06:54:52 UTC
 
-**Total :** 42 erreurs
+**Total :** 43 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Koné | `98811` | 2026-12-17 | 🔴 Erreur interne - contactez le support |
+| Ars-sur-Moselle | `57032` | 2026-12-17 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vannes | `56260` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
-| Ars-sur-Moselle | `57032` | 2026-12-17 | 🔴 Erreur interne - contacter le support |
 | Les Brouzils | `85038` | 2026-12-17 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Lamentin | `97115` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-17 | 🔴 Seuil de suppression dépassé |
