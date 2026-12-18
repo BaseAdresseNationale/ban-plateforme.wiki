@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 18/12/2026 à 19:32:21 UTC
+**Dernière mise à jour :** 18/12/2026 à 23:24:00 UTC
 
-**Dernière mise à jour du markdown :** 18/12/2026 à 19:32:21 UTC
+**Dernière mise à jour du markdown :** 18/12/2026 à 23:24:00 UTC
 
 **Total :** 49 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sablé-sur-Sarthe | `72264` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
 | Saint-Michel-de-Rieufret | `33452` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
 | Marseille 12e Arrondissement | `13212` | 2026-12-18 | 🔴 Erreur interne - contactez le support |
@@ -16,7 +17,6 @@
 | Marseille 2e Arrondissement | `13202` | 2026-12-18 | 🔴 Erreur interne - contactez le support |
 | Koné | `98811` | 2026-12-18 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-18 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
 | Maurs | `15122` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-18 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Vannes | `56260` | 2026-12-18 | 🔴 Seuil de suppression dépassé |
