@@ -1,13 +1,33 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2026 à 04:14:08 UTC
+**Dernière mise à jour :** 19/12/2026 à 10:29:35 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2026 à 04:14:08 UTC
+**Dernière mise à jour du markdown :** 19/12/2026 à 10:29:35 UTC
 
-**Total :** 44 erreurs
+**Total :** 64 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 16e Arrondissement | `13216` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 15e Arrondissement | `13215` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 13e Arrondissement | `13213` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 14e Arrondissement | `13214` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 8e Arrondissement | `13208` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 4e Arrondissement | `13204` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 7e Arrondissement | `13207` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 5e Arrondissement | `13205` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Marseille 1er Arrondissement | `13201` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Le Haillan | `33200` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Cenon | `33119` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-de-Médoc | `33376` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Plaintel | `22171` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Yffiniac | `22389` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| La Méaugon | `22144` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
+| Artigues-près-Bordeaux | `33013` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-19 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Michel-de-Rieufret | `33452` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
