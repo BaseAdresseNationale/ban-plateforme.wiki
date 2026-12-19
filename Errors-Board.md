@@ -1,13 +1,14 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 19/12/2026 à 19:34:32 UTC
+**Dernière mise à jour :** 19/12/2026 à 22:49:50 UTC
 
-**Dernière mise à jour du markdown :** 19/12/2026 à 19:34:32 UTC
+**Dernière mise à jour du markdown :** 19/12/2026 à 22:49:50 UTC
 
 **Total :** 64 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Marseille 16e Arrondissement | `13216` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Marseille 15e Arrondissement | `13215` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Marseille 10e Arrondissement | `13210` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
@@ -29,7 +30,6 @@
 | La Méaugon | `22144` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Artigues-près-Bordeaux | `33013` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-19 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Saint-Michel-de-Rieufret | `33452` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Vannes | `56260` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
