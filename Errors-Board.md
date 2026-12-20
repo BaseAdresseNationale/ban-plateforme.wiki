@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2026 à 14:07:50 UTC
+**Dernière mise à jour :** 20/12/2026 à 18:09:01 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2026 à 14:07:50 UTC
+**Dernière mise à jour du markdown :** 20/12/2026 à 18:09:01 UTC
 
-**Total :** 56 erreurs
+**Total :** 55 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -50,7 +50,6 @@
 | Lieuran-lès-Béziers | `34139` | 2026-12-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-12-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
-| Le Torquesne | `14694` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Ouézy | `14482` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Amfreville | `14009` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Villy-lez-Falaise | `14759` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
