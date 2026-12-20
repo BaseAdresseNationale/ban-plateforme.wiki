@@ -1,10 +1,10 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2026 à 01:42:53 UTC
+**Dernière mise à jour :** 20/12/2026 à 07:41:15 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2026 à 01:42:53 UTC
+**Dernière mise à jour du markdown :** 20/12/2026 à 07:41:15 UTC
 
-**Total :** 60 erreurs
+**Total :** 53 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
@@ -47,13 +47,6 @@
 | Marseille 8e Arrondissement | `13208` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Marseille 4e Arrondissement | `13204` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Marseille 7e Arrondissement | `13207` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 5e Arrondissement | `13205` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 1er Arrondissement | `13201` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Eysines | `33162` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Le Haillan | `33200` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Pessac | `33318` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Saint-Aubin-de-Médoc | `33376` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Artigues-près-Bordeaux | `33013` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Le Torquesne | `14694` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Ouézy | `14482` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Amfreville | `14009` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
