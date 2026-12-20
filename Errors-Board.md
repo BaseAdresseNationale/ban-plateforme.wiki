@@ -1,13 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2026 à 07:41:15 UTC
+**Dernière mise à jour :** 20/12/2026 à 14:07:50 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2026 à 07:41:15 UTC
+**Dernière mise à jour du markdown :** 20/12/2026 à 14:07:50 UTC
 
-**Total :** 53 erreurs
+**Total :** 56 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 15e Arrondissement | `13215` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 16e Arrondissement | `13216` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 13e Arrondissement | `13213` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 14e Arrondissement | `13214` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 8e Arrondissement | `13208` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 9e Arrondissement | `13209` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 7e Arrondissement | `13207` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 6e Arrondissement | `13206` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 4e Arrondissement | `13204` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Marseille 2e Arrondissement | `13202` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-20 | 🔴 Erreur interne - contacter le support |
 | Vannes | `56260` | 2026-12-20 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-20 | 🔴 Seuil de suppression dépassé |
@@ -38,15 +50,6 @@
 | Lieuran-lès-Béziers | `34139` | 2026-12-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-12-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
-| Marseille 16e Arrondissement | `13216` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 15e Arrondissement | `13215` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 10e Arrondissement | `13210` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 13e Arrondissement | `13213` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 14e Arrondissement | `13214` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 11e Arrondissement | `13211` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 8e Arrondissement | `13208` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 4e Arrondissement | `13204` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
-| Marseille 7e Arrondissement | `13207` | 2026-12-19 | 🔴 Erreur interne - contactez le support |
 | Le Torquesne | `14694` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Ouézy | `14482` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Amfreville | `14009` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
