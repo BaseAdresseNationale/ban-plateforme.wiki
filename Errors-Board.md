@@ -1,13 +1,19 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 20/12/2026 à 19:06:28 UTC
+**Dernière mise à jour :** 20/12/2026 à 23:08:25 UTC
 
-**Dernière mise à jour du markdown :** 20/12/2026 à 19:06:28 UTC
+**Dernière mise à jour du markdown :** 20/12/2026 à 23:08:25 UTC
 
-**Total :** 55 erreurs
+**Total :** 60 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Alexain | `53002` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Yzernay | `49381` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Sainte-Reine-de-Bretagne | `44189` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Saint-Hilaire-de-Chaléons | `44164` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Bouée | `44019` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
+| Sablé-sur-Sarthe | `72264` | 2026-12-20 | 🔴 Seuil de suppression dépassé |
 | Marseille 15e Arrondissement | `13215` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
 | Marseille 16e Arrondissement | `13216` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
 | Marseille 13e Arrondissement | `13213` | 2026-12-20 | 🔴 Erreur interne - contactez le support |
@@ -49,7 +55,6 @@
 | Saint-Galmier | `42222` | 2026-12-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Lieuran-lès-Béziers | `34139` | 2026-12-20 | 🔴 districtID manquant - Consulter rapport de validation |
 | Corancy | `58082` | 2026-12-20 | 🔴 mainTopoID manquant - Consulter rapport de validation |
-| Sablé-sur-Sarthe | `72264` | 2026-12-19 | 🔴 Seuil de suppression dépassé |
 | Ouézy | `14482` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Amfreville | `14009` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
 | Villy-lez-Falaise | `14759` | 2026-12-09 | 🔴 Erreur interne - contactez le support |
