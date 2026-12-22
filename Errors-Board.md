@@ -1,13 +1,28 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2026 à 03:04:24 UTC
+**Dernière mise à jour :** 22/12/2026 à 11:04:27 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2026 à 03:04:24 UTC
+**Dernière mise à jour du markdown :** 22/12/2026 à 11:04:27 UTC
 
-**Total :** 52 erreurs
+**Total :** 67 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Marseille 15e Arrondissement | `13215` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 14e Arrondissement | `13214` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 13e Arrondissement | `13213` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 9e Arrondissement | `13209` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 8e Arrondissement | `13208` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 5e Arrondissement | `13205` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 3e Arrondissement | `13203` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Marseille 2e Arrondissement | `13202` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Le Mont-Dore | `98817` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard-en-Jalles | `33449` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Talence | `33522` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Gradignan | `33192` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Orthez | `64430` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-22 | 🔴 Erreur interne - contacter le support |
 | Thury-Harcourt-le-Hom | `14689` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
