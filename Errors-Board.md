@@ -1,13 +1,18 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 22/12/2026 à 11:04:27 UTC
+**Dernière mise à jour :** 22/12/2026 à 18:52:08 UTC
 
-**Dernière mise à jour du markdown :** 22/12/2026 à 11:04:27 UTC
+**Dernière mise à jour du markdown :** 22/12/2026 à 18:52:08 UTC
 
-**Total :** 67 erreurs
+**Total :** 70 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
+| Païta | `98821` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Dumbéa | `98805` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Villiers-Charlemagne | `53273` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Marseille 15e Arrondissement | `13215` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Marseille 14e Arrondissement | `13214` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Marseille 13e Arrondissement | `13213` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
@@ -36,8 +41,6 @@
 | Saint-Germain-du-Pert | `14586` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ouffières | `14483` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Les Ventes-de-Bourse | `61499` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -53,8 +56,8 @@
 | Mûrs-Erigné | `49223` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Jean-Soleymieux | `42240` | 2026-12-22 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saugues | `43234` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
-| Neuvic | `19148` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Firminy | `42095` | 2026-12-22 | 🔴 districtID manquant - Consulter rapport de validation |
+| Neuvic | `19148` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Sochaux | `25547` | 2026-12-22 | 🔴 Seuil de suppression dépassé |
 | Sérignan | `34299` | 2026-12-22 | 🔴 districtID manquant - Consulter rapport de validation |
 | Buc | `90020` | 2026-12-22 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
