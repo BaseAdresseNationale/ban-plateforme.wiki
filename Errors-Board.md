@@ -1,13 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 23/12/2026 à 19:47:52 UTC
+**Dernière mise à jour :** 23/12/2026 à 23:58:53 UTC
 
-**Dernière mise à jour du markdown :** 23/12/2026 à 19:47:52 UTC
+**Dernière mise à jour du markdown :** 23/12/2026 à 23:58:53 UTC
 
-**Total :** 114 erreurs
+**Total :** 117 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Nouméa | `98818` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
+| Yzernay | `49381` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
+| Joué-sur-Erdre | `44077` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
+| Sablé-sur-Sarthe | `72264` | 2026-12-23 | 🔴 Seuil de suppression dépassé |
 | Pardies | `64443` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Saint-Médard | `64491` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Saint-Boès | `64471` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
@@ -16,8 +20,8 @@
 | Os-Marsillon | `64431` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Casteide-Cami | `64171` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Labastide-Monréjeau | `64290` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
-| Lagor | `64301` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Lucq-de-Béarn | `64359` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
+| Lagor | `64301` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Lanneplaà | `64312` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Sault-de-Navailles | `64510` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Castétis | `64177` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
@@ -75,7 +79,6 @@
 | Saint-Jean-de-Braye | `45284` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Orléans | `45234` | 2026-12-23 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-23 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-23 | 🔴 Seuil de suppression dépassé |
 | Villiers-Charlemagne | `53273` | 2026-12-23 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-23 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-23 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
