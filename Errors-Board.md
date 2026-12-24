@@ -1,13 +1,51 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/12/2026 à 13:24:27 UTC
+**Dernière mise à jour :** 24/12/2026 à 19:49:07 UTC
 
-**Dernière mise à jour du markdown :** 24/12/2026 à 13:24:27 UTC
+**Dernière mise à jour du markdown :** 24/12/2026 à 19:49:07 UTC
 
-**Total :** 69 erreurs
+**Total :** 104 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Saint-Boès | `64471` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Salles-Mongiscard | `64500` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Sarpourenx | `64505` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Viellenave-d'Arthez | `64554` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Os-Marsillon | `64431` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Lucq-de-Béarn | `64359` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Puyoô | `64461` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Pardies | `64443` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Saint-Médard | `64491` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Orthez | `64430` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Monein | `64393` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Lanneplaà | `64312` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Sault-de-Navailles | `64510` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Sallespisse | `64501` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Lagor | `64301` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Castétis | `64177` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Loubieng | `64349` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Mesplède | `64382` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Ozenx-Montestrucq | `64440` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Arthez-de-Béarn | `64057` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Cescau | `64184` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Laà-Mondrans | `64286` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Boumourt | `64144` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Labastide-Monréjeau | `64290` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Labastide-Cézéracq | `64288` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Biron | `64131` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Bésingrand | `64117` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Baigts-de-Béarn | `64087` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Casteide-Cami | `64171` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Argagnon | `64042` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Casteide-Candau | `64172` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Mourenx | `64410` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
+| Étretat | `76254` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| La Cerlangue | `76169` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Saint-Jouin-Bruneval | `76595` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Ploemeur | `56162` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Dumbéa | `98805` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Rochecorbon | `37203` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Marseille 15e Arrondissement | `13215` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
@@ -28,11 +66,8 @@
 | Koné | `98811` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
-| Orthez | `64430` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-24 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Villiers-Charlemagne | `53273` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
