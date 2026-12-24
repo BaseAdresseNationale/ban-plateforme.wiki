@@ -1,22 +1,26 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/12/2026 à 19:49:07 UTC
+**Dernière mise à jour :** 24/12/2026 à 23:56:47 UTC
 
-**Dernière mise à jour du markdown :** 24/12/2026 à 19:49:07 UTC
+**Dernière mise à jour du markdown :** 24/12/2026 à 23:56:47 UTC
 
-**Total :** 104 erreurs
+**Total :** 107 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Riaillé | `44144` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Fay-de-Bretagne | `44056` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| La Bernerie-en-Retz | `44012` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Sablé-sur-Sarthe | `72264` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Saint-Boès | `64471` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Salles-Mongiscard | `64500` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Sarpourenx | `64505` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Viellenave-d'Arthez | `64554` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Os-Marsillon | `64431` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
-| Lucq-de-Béarn | `64359` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Puyoô | `64461` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
-| Pardies | `64443` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Lucq-de-Béarn | `64359` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Médard | `64491` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Pardies | `64443` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Orthez | `64430` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Monein | `64393` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Lanneplaà | `64312` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
@@ -37,13 +41,13 @@
 | Bésingrand | `64117` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Baigts-de-Béarn | `64087` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Casteide-Cami | `64171` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
-| Argagnon | `64042` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Casteide-Candau | `64172` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Argagnon | `64042` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Étretat | `76254` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
-| La Cerlangue | `76169` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Jouin-Bruneval | `76595` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| La Cerlangue | `76169` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Ploemeur | `56162` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Dumbéa | `98805` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Rochecorbon | `37203` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
@@ -67,7 +71,6 @@
 | Saint-Herblain | `44162` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-24 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Villiers-Charlemagne | `53273` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
@@ -95,8 +98,8 @@
 | Manneville-la-Pipard | `14399` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Sainte-Honorine-du-Fay | `14592` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Montillières-sur-Orne | `14713` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
-| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Le Mesnil-sur-Blangy | `14426` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Julien-sur-Calonne | `14601` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Germain-du-Pert | `14586` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ouffières | `14483` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
