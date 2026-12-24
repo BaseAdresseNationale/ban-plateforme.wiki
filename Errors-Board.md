@@ -1,13 +1,31 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 24/12/2026 à 05:51:37 UTC
+**Dernière mise à jour :** 24/12/2026 à 13:24:27 UTC
 
-**Dernière mise à jour du markdown :** 24/12/2026 à 05:51:37 UTC
+**Dernière mise à jour du markdown :** 24/12/2026 à 13:24:27 UTC
 
-**Total :** 53 erreurs
+**Total :** 69 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Rochecorbon | `37203` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Inzinzac-Lochrist | `56090` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Marseille 15e Arrondissement | `13215` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 16e Arrondissement | `13216` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 12e Arrondissement | `13212` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 14e Arrondissement | `13214` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 13e Arrondissement | `13213` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 11e Arrondissement | `13211` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 10e Arrondissement | `13210` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 9e Arrondissement | `13209` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 7e Arrondissement | `13207` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 6e Arrondissement | `13206` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 5e Arrondissement | `13205` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 3e Arrondissement | `13203` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 1er Arrondissement | `13201` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Marseille 2e Arrondissement | `13202` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Le Mont-Dore | `98817` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
+| Koné | `98811` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Saint-Herblain | `44162` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Couëron | `44047` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
 | Orthez | `64430` | 2026-12-24 | 🔴 Erreur interne - contactez le support |
@@ -15,7 +33,6 @@
 | Sablé-sur-Sarthe | `72264` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
-| Rochecorbon | `37203` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Villiers-Charlemagne | `53273` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Laigné-Saint-Gervais | `72155` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Ustaritz | `64547` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
@@ -25,7 +42,6 @@
 | Maurs | `15122` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
 | Les Brouzils | `85038` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | La Salvetat-Peyralès | `12258` | 2026-12-24 | 🔴 Seuil de suppression dépassé |
-| Inzinzac-Lochrist | `56090` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Avrillé | `49015` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Mûrs-Erigné | `49223` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Saint-Jean-Soleymieux | `42240` | 2026-12-24 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
