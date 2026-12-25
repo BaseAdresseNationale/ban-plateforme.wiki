@@ -1,13 +1,28 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/12/2026 à 19:36:20 UTC
+**Dernière mise à jour :** 25/12/2026 à 23:44:36 UTC
 
-**Dernière mise à jour du markdown :** 25/12/2026 à 19:36:20 UTC
+**Dernière mise à jour du markdown :** 25/12/2026 à 23:44:36 UTC
 
-**Total :** 76 erreurs
+**Total :** 90 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Guémené-Penfao | `44067` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Sablé-sur-Sarthe | `72264` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
+| Sault-de-Navailles | `64510` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Puyoô | `64461` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Labastide-Cézéracq | `64288` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Castétis | `64177` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Lacommande | `64299` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Loubieng | `64349` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Lagor | `64301` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Sallespisse | `64501` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Casteide-Cami | `64171` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Baigts-de-Béarn | `64087` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Boumourt | `64144` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Bésingrand | `64117` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Arthez-de-Béarn | `64057` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Mourenx | `64410` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Monein | `64393` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Maslacq | `64367` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
@@ -37,7 +52,6 @@
 | Coulounieix-Chamiers | `24138` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Orthez | `64430` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-25 | 🔴 Erreur interne - contacter le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laigné-Saint-Gervais | `72155` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
