@@ -1,15 +1,29 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/12/2026 à 05:25:33 UTC
+**Dernière mise à jour :** 25/12/2026 à 13:13:08 UTC
 
-**Dernière mise à jour du markdown :** 25/12/2026 à 05:25:33 UTC
+**Dernière mise à jour du markdown :** 25/12/2026 à 13:13:08 UTC
 
-**Total :** 52 erreurs
+**Total :** 66 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Cenon | `33119` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Eysines | `33162` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Saint-Aubin-de-Médoc | `33376` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Pessac | `33318` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Mareuil en Périgord | `24253` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Trélissac | `24557` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Le Buisson-de-Cadouin | `24068` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Les Eyzies | `24172` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Montcaret | `24289` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Champniers-et-Reilhac | `24100` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Agonac | `24002` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Saint-Saud-Lacoussière | `24498` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Montpon-Ménestérol | `24294` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Salignac-Eyvigues | `24516` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Coulounieix-Chamiers | `24138` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Orthez | `64430` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Marseille 12e Arrondissement | `13212` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-25 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
