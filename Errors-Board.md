@@ -1,13 +1,25 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/12/2026 à 13:13:08 UTC
+**Dernière mise à jour :** 25/12/2026 à 19:36:20 UTC
 
-**Dernière mise à jour du markdown :** 25/12/2026 à 13:13:08 UTC
+**Dernière mise à jour du markdown :** 25/12/2026 à 19:36:20 UTC
 
-**Total :** 66 erreurs
+**Total :** 76 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
+| Mourenx | `64410` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Monein | `64393` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Maslacq | `64367` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Saint-Boès | `64471` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Pardies | `64443` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Ozenx-Montestrucq | `64440` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Lanneplaà | `64312` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Salles-Mongiscard | `64500` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Hagetaubin | `64254` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Cescau | `64184` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Cardesse | `64165` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
+| Castetner | `64179` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Cenon | `33119` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Eysines | `33162` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Saint-Aubin-de-Médoc | `33376` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
@@ -26,8 +38,6 @@
 | Orthez | `64430` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
 | Ars-sur-Moselle | `57032` | 2026-12-25 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Mourenx | `64410` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Castetner | `64179` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
 | Rochecorbon | `37203` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laigné-Saint-Gervais | `72155` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
@@ -57,8 +67,8 @@
 | Manneville-la-Pipard | `14399` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Sainte-Honorine-du-Fay | `14592` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Montillières-sur-Orne | `14713` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
-| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Le Mesnil-sur-Blangy | `14426` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Julien-sur-Calonne | `14601` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Germain-du-Pert | `14586` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ouffières | `14483` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
