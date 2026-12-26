@@ -1,88 +1,50 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 25/12/2026 à 23:44:36 UTC
+**Dernière mise à jour :** 26/12/2026 à 11:29:12 UTC
 
-**Dernière mise à jour du markdown :** 25/12/2026 à 23:44:36 UTC
+**Dernière mise à jour du markdown :** 26/12/2026 à 11:29:12 UTC
 
-**Total :** 90 erreurs
+**Total :** 52 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Guémené-Penfao | `44067` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Sablé-sur-Sarthe | `72264` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Sault-de-Navailles | `64510` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Puyoô | `64461` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Labastide-Cézéracq | `64288` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Castétis | `64177` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Lacommande | `64299` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Loubieng | `64349` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Lagor | `64301` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Sallespisse | `64501` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Casteide-Cami | `64171` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Baigts-de-Béarn | `64087` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Boumourt | `64144` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Bésingrand | `64117` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Arthez-de-Béarn | `64057` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Mourenx | `64410` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Monein | `64393` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Maslacq | `64367` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Saint-Boès | `64471` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Pardies | `64443` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Ozenx-Montestrucq | `64440` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Lanneplaà | `64312` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Salles-Mongiscard | `64500` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Hagetaubin | `64254` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Cescau | `64184` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Cardesse | `64165` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Castetner | `64179` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Cenon | `33119` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Eysines | `33162` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Saint-Aubin-de-Médoc | `33376` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Pessac | `33318` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Mareuil en Périgord | `24253` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Trélissac | `24557` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Le Buisson-de-Cadouin | `24068` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Les Eyzies | `24172` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Montcaret | `24289` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Champniers-et-Reilhac | `24100` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Agonac | `24002` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Saint-Saud-Lacoussière | `24498` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Montpon-Ménestérol | `24294` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Salignac-Eyvigues | `24516` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Coulounieix-Chamiers | `24138` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Orthez | `64430` | 2026-12-25 | 🔴 Erreur interne - contactez le support |
-| Ars-sur-Moselle | `57032` | 2026-12-25 | 🔴 Erreur interne - contacter le support |
-| Rochecorbon | `37203` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Inzinzac-Lochrist | `56090` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Laigné-Saint-Gervais | `72155` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Villiers-Charlemagne | `53273` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Ustaritz | `64547` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Les Ventes-de-Bourse | `61499` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Saint-Michel-de-Rieufret | `33452` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Lamentin | `97115` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Maurs | `15122` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Les Brouzils | `85038` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Avrillé | `49015` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Mûrs-Erigné | `49223` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| La Salvetat-Peyralès | `12258` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Saint-Jean-Soleymieux | `42240` | 2026-12-25 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
-| Firminy | `42095` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saugues | `43234` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Sochaux | `25547` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Neuvic | `19148` | 2026-12-25 | 🔴 Seuil de suppression dépassé |
-| Buc | `90020` | 2026-12-25 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
-| Sérignan | `34299` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Croutelle | `86088` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Coarraze | `64191` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Saint-Galmier | `42222` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Lieuran-lès-Béziers | `34139` | 2026-12-25 | 🔴 districtID manquant - Consulter rapport de validation |
-| Corancy | `58082` | 2026-12-25 | 🔴 mainTopoID manquant - Consulter rapport de validation |
+| Orthez | `64430` | 2026-12-26 | 🔴 Erreur interne - contactez le support |
+| Laà-Mondrans | `64286` | 2026-12-26 | 🔴 Erreur interne - contactez le support |
+| Ars-sur-Moselle | `57032` | 2026-12-26 | 🔴 Erreur interne - contacter le support |
+| Sablé-sur-Sarthe | `72264` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Mourenx | `64410` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Castetner | `64179` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Rochecorbon | `37203` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Inzinzac-Lochrist | `56090` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Laigné-Saint-Gervais | `72155` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Villiers-Charlemagne | `53273` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Les Ventes-de-Bourse | `61499` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Ustaritz | `64547` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Michel-de-Rieufret | `33452` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Lamentin | `97115` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Maurs | `15122` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Les Brouzils | `85038` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Avrillé | `49015` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Mûrs-Erigné | `49223` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| La Salvetat-Peyralès | `12258` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Saint-Jean-Soleymieux | `42240` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
+| Firminy | `42095` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Neuvic | `19148` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Sochaux | `25547` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Saugues | `43234` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Buc | `90020` | 2026-12-26 | 🔴 Buc (90020 / 61f7c86e-3bed-4abc-b6ba-53abd90e398b) |
+| Sérignan | `34299` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Coarraze | `64191` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Saint-Galmier | `42222` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Croutelle | `86088` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Lieuran-lès-Béziers | `34139` | 2026-12-26 | 🔴 districtID manquant - Consulter rapport de validation |
+| Corancy | `58082` | 2026-12-26 | 🔴 mainTopoID manquant - Consulter rapport de validation |
 | Osmanville | `14480` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Manneville-la-Pipard | `14399` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Sainte-Honorine-du-Fay | `14592` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Montillières-sur-Orne | `14713` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
-| Le Mesnil-sur-Blangy | `14426` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Le Mesnil-sur-Blangy | `14426` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Julien-sur-Calonne | `14601` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Germain-du-Pert | `14586` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ouffières | `14483` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
