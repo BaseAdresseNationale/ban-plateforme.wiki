@@ -1,19 +1,17 @@
 # 🚨 Errors Board
 
-**Dernière mise à jour :** 26/12/2026 à 17:25:58 UTC
+**Dernière mise à jour :** 26/12/2026 à 21:28:35 UTC
 
-**Dernière mise à jour du markdown :** 26/12/2026 à 17:25:58 UTC
+**Dernière mise à jour du markdown :** 26/12/2026 à 21:28:35 UTC
 
-**Total :** 52 erreurs
+**Total :** 50 erreurs
 
 | Commune | COG | Date | Message d'erreur |
 |---------|-----|------|------------------|
-| Orthez | `64430` | 2026-12-26 | 🔴 Erreur interne - contactez le support |
-| Laà-Mondrans | `64286` | 2026-12-26 | 🔴 Erreur interne - contactez le support |
-| Ars-sur-Moselle | `57032` | 2026-12-26 | 🔴 Erreur interne - contacter le support |
 | Sablé-sur-Sarthe | `72264` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
 | Mourenx | `64410` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Castetner | `64179` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
+| Ars-sur-Moselle | `57032` | 2026-12-26 | 🔴 Erreur interne - contacter le support |
 | Rochecorbon | `37203` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Inzinzac-Lochrist | `56090` | 2026-12-26 | 🔴 Opération non autorisée - Identifiants déjà utilisés |
 | Laigné-Saint-Gervais | `72155` | 2026-12-26 | 🔴 Seuil de suppression dépassé |
@@ -43,8 +41,8 @@
 | Manneville-la-Pipard | `14399` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Sainte-Honorine-du-Fay | `14592` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Montillières-sur-Orne | `14713` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
-| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Le Mesnil-sur-Blangy | `14426` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
+| Monfréville | `14439` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Julien-sur-Calonne | `14601` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Saint-Germain-du-Pert | `14586` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
 | Ouffières | `14483` | 2026-12-22 | 🔴 Erreur interne - contactez le support |
